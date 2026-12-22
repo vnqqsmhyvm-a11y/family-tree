@@ -1,0 +1,4106 @@
+{
+ "meta": {
+  "title": "Leach & Caffey Family Tree",
+  "root": "P-MAX",
+  "generated": "2026-12-22",
+  "privacy": "Living relatives (and relatives whose living status is unknown) appear by name and family relationship only.",
+  "howToAdd": {
+   "artifacts": "Add an object to 'artifacts' with id, title, type (Obituary, Cemetery, Marriage, RootsWeb/Genealogy, Personal Note, Historical, Photo), year, date, place, excerpt, text, url, people [ids], and optionally image (path to a scanned file in an images/ folder).",
+   "photos": "Add photo artifacts with type 'Photo' and an 'image' path; they show in the gallery and on the tagged people's Story tab.",
+   "stories": "Add an object to 'stories' with year, title, text, people, places and sources.",
+   "people": "Add a person to 'people' and link them with parents/spouses/children ids."
+  }
+ },
+ "branches": {
+  "leach": {
+   "label": "Leach"
+  },
+  "caffey": {
+   "label": "Caffey"
+  },
+  "kepley": {
+   "label": "Kepley"
+  },
+  "spell": {
+   "label": "Spell / Buchanan / Davis"
+  },
+  "collateral": {
+   "label": "Family members"
+  }
+ },
+ "fan": {
+  "slots": {
+   "1": "P-MAX",
+   "2": "P-ROBERT",
+   "4": "P-JOHN",
+   "5": "P-ORA",
+   "10": "P-JIM",
+   "11": "P-MYRTLE",
+   "20": "P-AJ",
+   "21": "P-ALICE",
+   "22": "P-RPK",
+   "23": "P-EW",
+   "40": "P-WHC",
+   "41": "P-MS",
+   "42": "P-WSPELL",
+   "43": "P-EDAVIS",
+   "80": "P-JC7",
+   "81": "P-MB"
+  },
+  "leadSlots": {
+   "160": "P-JC8",
+   "161": "P-SOPHIA"
+  },
+  "unknownSlots": {
+   "8": "Parents of John S. Leach unknown",
+   "9": "Parents of John S. Leach unknown",
+   "6": "Max's mother's line (not traced)",
+   "7": "Max's mother's line (not traced)"
+  }
+ },
+ "people": [
+  {
+   "id": "P-MAX",
+   "name": "Max Andrew Leach",
+   "short": "Max Leach",
+   "generation": 1,
+   "relation": "self",
+   "branch": "leach",
+   "living": true,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [
+    "P-ROBERT",
+    "P-CAROL"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "Max asked for this family tree, tracing his father's line back through his grandparents John S. Leach and Ora Bell Caffey. His paper records, stories and pictures can be added here after Christmas.",
+   "sources": [
+    "S-MAX",
+    "S-CAROL"
+   ],
+   "notes": [],
+   "questions": [],
+   "events": [],
+   "years": "",
+   "siblings": [
+    "P-JENNIFER"
+   ],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-ROBERT",
+   "name": "Robert Andrew Leach",
+   "short": "Robert A. Leach",
+   "generation": 2,
+   "relation": "father",
+   "branch": "leach",
+   "living": true,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [
+    "P-JOHN",
+    "P-ORA"
+   ],
+   "spouses": [
+    "P-CAROL"
+   ],
+   "children": [
+    "P-MAX",
+    "P-JENNIFER"
+   ],
+   "bio": "Max's father and the son of John S. Leach and Ora Bell Caffey. He is named \"Robert Andrew Leach\" in his wife Carol's obituary and on the RootsWeb John S. Leach family page, and he appears among the grandchildren (\"Fred and Robert Leach\") in his grandmother Myrtle Caffey's 1971 obituary.",
+   "sources": [
+    "S-MAX",
+    "S-CAROL",
+    "S-RW-JL",
+    "S-MYRTLE"
+   ],
+   "notes": [],
+   "questions": [
+    "What do you remember of your parents, John and Ora?",
+    "Are there Leach-side photos, a Bible, or obituaries in the family?"
+   ],
+   "events": [],
+   "years": "",
+   "siblings": [
+    "P-FRED",
+    "P-JYMAY"
+   ],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-JENNIFER",
+   "name": "Jennifer Joan Leach",
+   "short": "Jennifer Joan Leach",
+   "generation": 1,
+   "relation": "sister (Robert's daughter)",
+   "branch": "collateral",
+   "living": true,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": false,
+   "parents": [
+    "P-ROBERT",
+    "P-CAROL"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "Max's sister, named with him in their mother Carol's obituary (\"two children, Jennifer Joan and Max Andrew\").",
+   "sources": [
+    "S-CAROL"
+   ],
+   "notes": [],
+   "questions": [],
+   "events": [],
+   "years": "",
+   "siblings": [
+    "P-MAX"
+   ],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-JOHN",
+   "name": "John S. Leach",
+   "short": "John S. Leach",
+   "generation": 3,
+   "relation": "paternal grandfather",
+   "branch": "leach",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [
+    "P-ORA"
+   ],
+   "children": [
+    "P-FRED",
+    "P-ROBERT",
+    "P-JYMAY"
+   ],
+   "bio": "Max's paternal grandfather. John S. Leach was born June 9, 1921 and married Ora Bell Caffey in 1939 in Roger Mills County, Oklahoma. He was a World War II veteran; his stone in Strong City Cemetery reads \"Hus of Ora Belle Vet WW II\". A RootsWeb family page notes he was \"Sheriff in Cheyenne, Ok, at one time.\" He was called \"Johnny\": Jim Caffey's 1950 obituary names \"Mrs. Johnny Leach of Strong City\". He died April 2, 1984 and is buried in Strong City Cemetery. His birthplace and parents have not been found in the records read so far.",
+   "sources": [
+    "S-RW-JL",
+    "S-SC-CEM",
+    "S-SC-CEM2",
+    "S-MARR-G",
+    "S-MARR-B",
+    "S-JIM-OBIT",
+    "S-MYRTLE",
+    "S-WT-ORA"
+   ],
+   "notes": [
+    "Called 'Johnny Leach' in Jim Caffey's 1950 obituary ('Mrs. Johnny Leach of Strong City') and 'John Leach' in Myrtle's 1971 obituary.",
+    "Middle name possibly Spencer: son Fred's middle name is Spencer, and WikiTree calls Ora's husband 'John Spencer Leach'. Not confirmed by a primary record.",
+    "Birthplace and parents not found in sources read."
+   ],
+   "questions": [
+    "Who were John's parents, and where was he born?",
+    "Was John's middle name Spencer?",
+    "What were his WW II service details?"
+   ],
+   "events": [
+    "E37",
+    "E40",
+    "E42",
+    "E47"
+   ],
+   "birth": {
+    "date": "Jun 9, 1921",
+    "place": null
+   },
+   "death": {
+    "date": "Apr 2, 1984",
+    "place": null,
+    "note": null
+   },
+   "burial": "Strong City Cemetery, Roger Mills County, Oklahoma",
+   "years": "1921–1984",
+   "military": "WW II veteran (Strong City listing: 'LEACH, John S. 09JUN1921 - 04-02-1984 Hus of Ora Belle Vet WW II')",
+   "occupation": "'Sheriff in Cheyenne, Ok, at one time' (RootsWeb)",
+   "nickname": "Johnny / Johnnie",
+   "marriages": [
+    {
+     "date": "1939",
+     "place": "Roger Mills County, Oklahoma",
+     "spouse": "Ora Bell Caffey"
+    }
+   ],
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-ORA",
+   "name": "Ora Bell (Caffey) Leach",
+   "short": "Ora Bell Caffey",
+   "generation": 3,
+   "relation": "paternal grandmother",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [
+    "P-JIM",
+    "P-MYRTLE"
+   ],
+   "spouses": [
+    "P-JOHN"
+   ],
+   "children": [
+    "P-FRED",
+    "P-ROBERT",
+    "P-JYMAY"
+   ],
+   "bio": "Max's paternal grandmother. Ora Bell Caffey was born December 3, 1920 in Strong City, Roger Mills County, Oklahoma, the daughter of Jim and Myrtle Caffey. She married John S. Leach in 1939. She lived in Strong City (1950) and later in Hollis (1971), and died November 8, 2011 in Wellston, Lincoln County, Oklahoma. A 2012 blog by a Strong City cousin remembers her decorating family graves every Memorial Day.",
+   "sources": [
+    "S-WT-ORA",
+    "S-MD-ORA",
+    "S-RW-JL",
+    "S-RW-JIM",
+    "S-KB",
+    "S-MYRTLE",
+    "S-JIM-OBIT",
+    "S-BLOG",
+    "S-MARR-B"
+   ],
+   "notes": [
+    "Decorated family graves at Strong City for Memorial Day. A 2012 blog records a story from her family: at 'one small country cemetery, where her grandfather was buried, she could not find his stone, so she just decorated every grave there'.",
+    "Per Nelda Davis (quoted in blog), Ora Bell 'had placed three stones for persons who did not have a marker.'"
+   ],
+   "questions": [
+    "Where is Ora buried?",
+    "Does the family have her obituary text?"
+   ],
+   "events": [
+    "E36",
+    "E40",
+    "E49"
+   ],
+   "birth": {
+    "date": "Dec 3, 1920",
+    "place": "Strong City, Roger Mills County, Oklahoma"
+   },
+   "death": {
+    "date": "Nov 8, 2011",
+    "place": "Wellston, Lincoln County, Oklahoma (WikiTree)",
+    "note": null
+   },
+   "burial": "Probably Strong City Cemetery (2012 blog photo captioned 'Ora Bells family grave stones' at Strong City; Find a Grave not read directly)",
+   "years": "1920–2011",
+   "residences": [
+    "Strong City, OK (1950 obituary: 'Mrs. Johnny Leach of Strong City')",
+    "Hollis, OK (1971 obituary: 'Ora Bell Leach of Hollis')"
+   ],
+   "alt_spellings": [
+    "Ora Belle"
+   ],
+   "maiden": "Caffey",
+   "marriages": [
+    {
+     "date": "1939",
+     "place": "Roger Mills County, Oklahoma",
+     "spouse": "John S. Leach"
+    }
+   ],
+   "siblings": [
+    "P-ETHEL",
+    "P-INFANT"
+   ],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-FRED",
+   "name": "Fred Spencer Leach",
+   "short": "Fred Spencer Leach",
+   "generation": 3,
+   "relation": "paternal uncle",
+   "branch": "leach",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": false,
+   "parents": [
+    "P-JOHN",
+    "P-ORA"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "Robert's brother and Max's uncle, son of John and Ora Bell. He served in the US Navy. His Strong City Cemetery listing reads \"Son of John & Ora Bell\".",
+   "sources": [
+    "S-SC-CEM2",
+    "S-FRED",
+    "S-RW-JL",
+    "S-MYRTLE"
+   ],
+   "notes": [
+    "Listing reads 'Son of John & Ora Bell'."
+   ],
+   "questions": [],
+   "events": [
+    "E41",
+    "E48"
+   ],
+   "birth": {
+    "date": "Jan 28, 1940",
+    "place": null
+   },
+   "death": {
+    "date": "Mar 18, 2000",
+    "place": null,
+    "note": null
+   },
+   "burial": "Strong City Cemetery, Roger Mills County, Oklahoma",
+   "years": "1940–2000",
+   "military": "US Navy (FindGrave.org)",
+   "siblings": [
+    "P-ROBERT",
+    "P-JYMAY"
+   ],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-JYMAY",
+   "name": "Jymay Marie (Leach) Davis",
+   "short": "Jymay Marie (Leach) Davis",
+   "generation": 3,
+   "relation": "paternal aunt (Robert's sister)",
+   "branch": "leach",
+   "living": true,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": false,
+   "parents": [
+    "P-JOHN",
+    "P-ORA"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "Robert's sister and Max's aunt, daughter of John and Ora Bell. She is probably the aunt Max wants to share this archive with; that still needs confirming. She married Billie Leroy Davis.",
+   "sources": [
+    "S-RW-JL",
+    "S-RW-DAVIS",
+    "S-MYRTLE"
+   ],
+   "notes": [],
+   "questions": [
+    "Is Jymay the aunt this archive is meant to be shared with?"
+   ],
+   "events": [],
+   "years": "",
+   "spouseNames": [
+    "Billie Leroy Davis"
+   ],
+   "livingNote": "Living status unknown; shown by name only.",
+   "siblings": [
+    "P-FRED",
+    "P-ROBERT"
+   ],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-JIM",
+   "name": "Andrew Jackson \"Jim\" Caffey Jr.",
+   "short": "Jim Caffey",
+   "generation": 4,
+   "relation": "great-grandfather (Ora's father)",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [
+    "P-AJ",
+    "P-ALICE"
+   ],
+   "spouses": [
+    "P-MYRTLE"
+   ],
+   "children": [
+    "P-ETHEL",
+    "P-ORA",
+    "P-INFANT"
+   ],
+   "bio": "Ora Bell's father. Andrew Jackson \"Jim\" Caffey Jr. was born August 3, 1868 in Keatchie, DeSoto Parish, Louisiana. Around 1873, at age five, he moved with his family to Comanche County, Texas. He worked as a cowboy on the NVN, Turkey Track, Adobe and N Bar N ranches and helped drive herds to the Texas panhandle and to Montana. On April 19, 1892 he took part in the Cheyenne-Arapaho Land Run and claimed land in Roger Mills County between his half-brothers John and Shell. In 1903-1904 he made a trip to Argentina. He married Myrtle Mae Kepley on December 8, 1904 in Cheyenne. The couple first lived in a half-dugout (sod) house and later built a two-room house. He died at home near Strong City on April 23, 1950 after an illness of 4 1/2 years, and is buried in Strong City Cemetery.",
+   "sources": [
+    "S-KB",
+    "S-RW-JIM",
+    "S-JIM-OBIT",
+    "S-SC-CEM",
+    "S-RUN",
+    "S-MYRTLE"
+   ],
+   "notes": [
+    "First lived in a half-dugout (sod) house, later built a two-room house.",
+    "Ill for 4 1/2 years before death.",
+    "Obituary: 'Mr. Caffey came to Roger Mills County in 1892 and had resided in this county most of the time since.'"
+   ],
+   "questions": [],
+   "events": [
+    "E21",
+    "E22",
+    "E26",
+    "E28",
+    "E29",
+    "E30",
+    "E31",
+    "E43"
+   ],
+   "birth": {
+    "date": "Aug 3, 1868",
+    "place": "Keatchie, DeSoto Parish, Louisiana"
+   },
+   "death": {
+    "date": "Apr 23, 1950",
+    "place": "at home near Strong City, Roger Mills County, Oklahoma",
+    "note": null
+   },
+   "burial": "Strong City Cemetery, Roger Mills County, Oklahoma",
+   "years": "1868–1950",
+   "occupation": "Cowboy/rancher and homesteader; worked NVN, Turkey Track, Adobe and N Bar N ranches; drove herds to the Texas panhandle and to Montana",
+   "migration": [
+    "c.1873 moved with family from Louisiana to Comanche County, Texas (age 5)",
+    "1892 Cheyenne-Arapaho Land Run; claimed land in Roger Mills County between half-brothers John and Shell",
+    "1902 visited parents at Eden, Texas",
+    "1903-1904 trip to Argentina"
+   ],
+   "nickname": "Jim",
+   "marriages": [
+    {
+     "date": "Dec 8, 1904",
+     "place": "Cheyenne, Roger Mills County, Oklahoma (RootsWeb); county index: 'CAFFEY, James J. & KEPLEY, Myrtle - 1904'",
+     "spouse": "Myrtle Mae Kepley"
+    }
+   ],
+   "siblings": [],
+   "halfSiblings": [
+    "P-JDC",
+    "P-SHELL"
+   ]
+  },
+  {
+   "id": "P-MYRTLE",
+   "name": "Myrtle Mae (Kepley) Caffey",
+   "short": "Myrtle Kepley",
+   "generation": 4,
+   "relation": "great-grandmother",
+   "branch": "kepley",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [
+    "P-RPK",
+    "P-EW"
+   ],
+   "spouses": [
+    "P-JIM"
+   ],
+   "children": [
+    "P-ETHEL",
+    "P-ORA",
+    "P-INFANT"
+   ],
+   "bio": "Ora Bell's mother. Myrtle Mae Kepley was born December 4, 1882 in Bolivar, Polk County, Missouri, to Robert P. and Elizabeth Kepley. She married Jim Caffey on December 8, 1904. Her obituary calls her \"a pioneer of Roger Mills County which she and her husband helped develop\" and notes she was a charter member of the Cheyenne Rebekah Lodge for 69 years. She died January 17, 1971 at Community Hospital in Elk City, aged 88, and is buried in Strong City Cemetery.",
+   "sources": [
+    "S-MYRTLE",
+    "S-RW-JIM",
+    "S-SC-CEM",
+    "S-KB"
+   ],
+   "notes": [
+    "Born to Robert P. and Elizabeth Kepley.",
+    "Charter member of the Cheyenne Rebekah Lodge for 69 years.",
+    "'Myrtle was a pioneer of Roger Mills County which she and her husband helped develop.'",
+    "Funeral at the Baptist Church, Strong City, Jan 19, 1971."
+   ],
+   "questions": [],
+   "events": [
+    "E24",
+    "E31",
+    "E45"
+   ],
+   "birth": {
+    "date": "Dec 4, 1882",
+    "place": "Bolivar, Polk County, Missouri"
+   },
+   "death": {
+    "date": "Jan 17, 1971",
+    "place": "Community Hospital, Elk City, Oklahoma, age 88",
+    "note": null
+   },
+   "burial": "Strong City Cemetery, Roger Mills County, Oklahoma",
+   "years": "1882–1971",
+   "maiden": "Kepley",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-ETHEL",
+   "name": "Ethel Alice (Caffey) Horstkoetter",
+   "short": "Ethel Alice (Caffey) Horstkoetter",
+   "generation": 4,
+   "relation": "great-aunt (Ora's sister)",
+   "branch": "collateral",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": false,
+   "parents": [
+    "P-JIM",
+    "P-MYRTLE"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "Ora Bell's older sister, born October 24, 1909. She married John Joseph Herman Horstkoetter. She died September 29, 1975 in Strong City and is buried in Strong City Cemetery.",
+   "sources": [
+    "S-KB",
+    "S-RW-JIM",
+    "S-SC-CEM"
+   ],
+   "notes": [],
+   "questions": [],
+   "events": [
+    "E34",
+    "E46"
+   ],
+   "birth": {
+    "date": "Oct 24, 1909",
+    "place": null
+   },
+   "death": {
+    "date": "Sep 29, 1975",
+    "place": "Strong City, Oklahoma",
+    "note": null
+   },
+   "burial": "Strong City Cemetery",
+   "years": "1909–1975",
+   "siblings": [
+    "P-ORA",
+    "P-INFANT"
+   ],
+   "halfSiblings": [],
+   "spouseNames": [
+    "John Joseph Herman Horstkoetter"
+   ]
+  },
+  {
+   "id": "P-INFANT",
+   "name": "Infant son of Jim and Myrtle Caffey",
+   "short": "Infant son of Jim and Myrtle Caffey",
+   "generation": 4,
+   "relation": "great-uncle",
+   "branch": "collateral",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": false,
+   "parents": [
+    "P-JIM",
+    "P-MYRTLE"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "A son of Jim and Myrtle Caffey who died in infancy. The RootsWeb family page says: \"This baby only lived one hour and thirty minutes. He was not named.\" The cemetery listing reads \"CAFFEY, Baby ... Son of Jim and Myrtle\".",
+   "sources": [
+    "S-RW-JIM",
+    "S-SC-CEM2",
+    "S-KB"
+   ],
+   "notes": [
+    "'This baby only lived one hour and thirty minutes. He was not named.' Cemetery listing: 'CAFFEY, Baby ... Son of Jim and Myrtle'."
+   ],
+   "questions": [],
+   "events": [],
+   "birth": null,
+   "death": null,
+   "burial": null,
+   "years": "",
+   "siblings": [
+    "P-ETHEL",
+    "P-ORA"
+   ],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-AJ",
+   "name": "Andrew Jackson Caffey",
+   "short": "A.J. Caffey",
+   "generation": 5,
+   "relation": "2nd great-grandfather",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [
+    "P-WHC",
+    "P-MS"
+   ],
+   "spouses": [
+    "P-ALICE",
+    "P-CAROLINE"
+   ],
+   "children": [
+    "P-JDC",
+    "P-SHELL",
+    "P-JIM"
+   ],
+   "bio": "Jim Caffey's father. Andrew Jackson Caffey was born August 21, 1826 in Lowndesboro, Alabama. He married Caroline Cornelia Graves on December 6, 1849 in Lowndes County, Alabama; after her death in 1864 he married Alice Spell on October 17, 1865 in Louisiana. He farmed in Comanche County, Texas. He died in 1905 in Brownwood, Texas (the day is disputed: May 14 in Max's note, April 14 on RootsWeb) and is buried in Caffey Cemetery, Mercer's Gap, Comanche County.",
+   "sources": [
+    "S-KB",
+    "S-RW-AJ",
+    "S-RW-AJ1"
+   ],
+   "notes": [],
+   "questions": [],
+   "events": [
+    "E12",
+    "E15",
+    "E20",
+    "E32"
+   ],
+   "birth": {
+    "date": "Aug 21, 1826",
+    "place": "Lowndesboro, Alabama (Max's note; RootsWeb: Alabama)"
+   },
+   "death": {
+    "date": "1905",
+    "place": "Brownwood, Brown County, Texas",
+    "note": "Day conflict: Max's note says May 14, 1905; RootsWeb says 14 Apr 1905."
+   },
+   "burial": "Caffey Cemetery, Mercer's Gap, Comanche County, Texas",
+   "years": "1826–1905",
+   "occupation": "Farmer, Comanche County, Texas (Max's note)",
+   "nickname": "A.J.",
+   "marriages": [
+    {
+     "date": "Dec 6, 1849",
+     "place": "Lowndes County, Alabama",
+     "spouse": "Caroline Cornelia Graves (abt 1829-1864)"
+    },
+    {
+     "date": "Oct 17, 1865",
+     "place": "Louisiana",
+     "spouse": "Alice Spell"
+    }
+   ],
+   "siblings": [],
+   "halfSiblings": [],
+   "spouseIds": [
+    "P-CAROLINE",
+    "P-ALICE"
+   ]
+  },
+  {
+   "id": "P-ALICE",
+   "name": "Alice (Spell) Caffey",
+   "short": "Alice Spell",
+   "generation": 5,
+   "relation": "2nd great-grandmother",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [
+    "P-WSPELL"
+   ],
+   "spouses": [
+    "P-AJ"
+   ],
+   "children": [
+    "P-JIM"
+   ],
+   "bio": "Jim Caffey's mother and A.J. Caffey's second wife. Alice Spell was born April 18, 1844 in Louisiana (Max's note: Keatchie, LA). She married A.J. Caffey on October 17, 1865. In 1907 she moved into her son William Spell Caffey's home and lived there until her death on October 31, 1934 in Hermleigh, Scurry County, Texas, at age 90. She is buried in Hermleigh Cemetery.",
+   "sources": [
+    "S-KB",
+    "S-RW-AJ",
+    "S-RW-SPELL"
+   ],
+   "notes": [
+    "Second wife of A.J. Caffey.",
+    "Moved into son William Spell Caffey's home in 1907 and lived there until her death at 90."
+   ],
+   "questions": [],
+   "events": [
+    "E14",
+    "E20",
+    "E38"
+   ],
+   "birth": {
+    "date": "Apr 18, 1844",
+    "place": "Louisiana (Max's note: Keatchie, LA)"
+   },
+   "death": {
+    "date": "Oct 31, 1934",
+    "place": "Hermleigh, Scurry County, Texas",
+    "note": null
+   },
+   "burial": "Hermleigh Cemetery",
+   "years": "1844–1934",
+   "maiden": "Spell",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-CAROLINE",
+   "name": "Caroline Cornelia (Graves) Caffey",
+   "short": "Caroline Cornelia (Graves) Caffey",
+   "generation": 5,
+   "relation": "A.J.'s first wife (not Max's ancestor)",
+   "branch": "collateral",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": false,
+   "parents": [],
+   "spouses": [
+    "P-AJ"
+   ],
+   "children": [
+    "P-JDC",
+    "P-SHELL"
+   ],
+   "bio": "A.J. Caffey's first wife, born about 1829 in Alabama. She was the mother of his older children, including John Durham and James Rochelle \"Shell\" Caffey. RootsWeb records that she \"died of a rattlesnake bite on July 10, 1864. She was 35 years old.\" She is not Max's ancestor.",
+   "sources": [
+    "S-RW-AJ1"
+   ],
+   "notes": [
+    "Mother of A.J.'s older children, including half-brothers John Durham and James Rochelle 'Shell' Caffey, who settled in Roger Mills County."
+   ],
+   "questions": [],
+   "events": [
+    "E19"
+   ],
+   "birth": {
+    "date": "abt 1829",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "Jul 10, 1864",
+    "place": null,
+    "note": "'died of a rattlesnake bite ... She was 35 years old.'"
+   },
+   "burial": null,
+   "years": "1829–1864",
+   "siblings": [],
+   "halfSiblings": [],
+   "spouseIds": [
+    "P-AJ"
+   ]
+  },
+  {
+   "id": "P-JDC",
+   "name": "John Durham Caffey",
+   "short": "John Durham Caffey",
+   "generation": 5,
+   "relation": "half-great-granduncle (Jim's half-brother)",
+   "branch": "collateral",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": false,
+   "parents": [
+    "P-AJ",
+    "P-CAROLINE"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "Jim Caffey's half-brother, born August 8, 1858 in Montgomery County, Alabama. The OKGenWeb land-run list names \"Caffey, Andrew Jackson, Jr., John Durham, Rochelle 'Shell'\". He died June 1, 1934 in Strong City and is buried in Strong City Cemetery.",
+   "sources": [
+    "S-RW-AJ1",
+    "S-SC-CEM",
+    "S-RUN"
+   ],
+   "notes": [],
+   "questions": [],
+   "events": [
+    "E16",
+    "E39"
+   ],
+   "birth": {
+    "date": "Aug 8, 1858",
+    "place": "Montgomery County, Alabama"
+   },
+   "death": {
+    "date": "Jun 1, 1934",
+    "place": "Strong City, Oklahoma",
+    "note": null
+   },
+   "burial": "Strong City Cemetery",
+   "years": "1858–1934",
+   "siblings": [
+    "P-SHELL"
+   ],
+   "halfSiblings": [
+    "P-JIM"
+   ]
+  },
+  {
+   "id": "P-SHELL",
+   "name": "James Rochelle \"Shell\" Caffey",
+   "short": "James Rochelle \"Shell\" Caffey",
+   "generation": 5,
+   "relation": "half-great-granduncle (Jim's half-brother)",
+   "branch": "collateral",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": false,
+   "parents": [
+    "P-AJ",
+    "P-CAROLINE"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "Jim Caffey's half-brother, born August 10, 1860 in Louisiana. His 1913 Cheyenne Star obituary says he \"was among the early settlers in Roger Mills County and has been a resident of this county ever since the opening\" and that \"He leaves a wife and seven children and two brothers, John and Jim Caffey\". RootsWeb places his burial at Snakey Bend Cemetery; the obituary says funeral services were held at Custer Bend Cemetery.",
+   "sources": [
+    "S-RW-AJ1",
+    "S-SHELL",
+    "S-KB",
+    "S-RUN"
+   ],
+   "notes": [
+    "'He leaves a wife and seven children and two brothers, John and Jim Caffey'"
+   ],
+   "questions": [],
+   "events": [
+    "E18",
+    "E35"
+   ],
+   "birth": {
+    "date": "Aug 10, 1860",
+    "place": "Louisiana"
+   },
+   "death": {
+    "date": "1913",
+    "place": null,
+    "note": "Cheyenne Star obituary 23 Oct 1913; 'He was 54 years old'"
+   },
+   "burial": "RootsWeb: Snakey Bend Cemetery, Roger Mills Co.; obituary says funeral services at Custer Bend Cemetery",
+   "years": "1860–1913",
+   "siblings": [
+    "P-JDC"
+   ],
+   "halfSiblings": [
+    "P-JIM"
+   ]
+  },
+  {
+   "id": "P-WHC",
+   "name": "William Hooper Caffey",
+   "short": "Wm. Hooper Caffey",
+   "generation": 6,
+   "relation": "3rd great-grandfather",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "probable",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [
+    "P-JC7",
+    "P-MB"
+   ],
+   "spouses": [
+    "P-MS"
+   ],
+   "children": [
+    "P-AJ"
+   ],
+   "bio": "A.J. Caffey's father, per RootsWeb. William Hooper Caffey was born January 1, 1793 in Rockingham, Guilford County, North Carolina, and married Mary (Shellcoat) Shelcott in 1818 in North Carolina. A quoted history describes the couple as \"both natives of North Carolina who removed to Montgomery County, the former a wealthy planter and owner of the paper that was afterwards merged into the 'Montgomery Advertiser'\". He died December 30, 1836 in Lowndesboro, Montgomery County, Alabama.",
+   "sources": [
+    "S-RW-WHC"
+   ],
+   "notes": [
+    "'both natives of North Carolina who removed to Montgomery County, the former a wealthy planter and owner of the paper that was afterwards merged into the \"Montgomery Advertiser\"'",
+    "Estate in Record of Estates, Vol. 3, pp. 354-357, Montgomery Co., AL; his brother John was guardian to his children.",
+    "Confidence: Compiled genealogy only; no record image read."
+   ],
+   "questions": [],
+   "events": [
+    "E04",
+    "E09",
+    "E13"
+   ],
+   "birth": {
+    "date": "Jan 1, 1793",
+    "place": "Rockingham, Guilford County, North Carolina"
+   },
+   "death": {
+    "date": "Dec 30, 1836",
+    "place": "Lowndesboro, Montgomery County, Alabama",
+    "note": null
+   },
+   "burial": null,
+   "years": "1793–1836",
+   "marriages": [
+    {
+     "date": "1818",
+     "place": "North Carolina",
+     "spouse": "Mary (Shellcoat) Shelcott"
+    }
+   ],
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-MS",
+   "name": "Mary (Shellcoat/Shelcott) Caffey",
+   "short": "Mary Shellcoat",
+   "generation": 6,
+   "relation": "3rd great-grandmother",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "probable",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [
+    "P-WHC"
+   ],
+   "children": [
+    "P-AJ"
+   ],
+   "bio": "A.J. Caffey's mother, per RootsWeb. Mary (Shellcoat/Shelcott) Caffey was born May 3, 1796 in Rockingham, Guilford County, North Carolina, and married William Hooper Caffey in 1818.",
+   "sources": [
+    "S-RW-WHC"
+   ],
+   "notes": [],
+   "questions": [],
+   "events": [
+    "E06"
+   ],
+   "birth": {
+    "date": "May 3, 1796",
+    "place": "Rockingham, Guilford County, North Carolina"
+   },
+   "death": null,
+   "burial": null,
+   "years": "1796–",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-JC7",
+   "name": "John Caffey (Revolutionary War soldier)",
+   "short": "John Caffey",
+   "generation": 7,
+   "relation": "4th great-grandfather",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "probable",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [
+    "P-MB"
+   ],
+   "children": [
+    "P-WHC"
+   ],
+   "bio": "William Hooper Caffey's father, per RootsWeb: a Revolutionary War soldier. John Caffey was born in 1752 (an Alabama archives extract says 1751 or 1752) in Cambridge, Dorchester County, Maryland. He enlisted as a private in Capt. Thomas Woolford's 6th Independent Maryland Company on February 23, 1776 at Cambridge. He married Mary Buchanan in 1778. The family moved to Guilford County, North Carolina (the narrative says 1795), and in 1817 to Montgomery County, Alabama. In 1825 he was among the old veterans who greeted Lafayette in Montgomery. He died on August 19; the year is given as 1826 on the family page and 1828 in the archives extract quoted on the same page.",
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "notes": [
+    "Confidence: Compiled page quoting a 1934 SAR application and Alabama Archives; death year inconsistent on the page."
+   ],
+   "questions": [],
+   "events": [
+    "E01",
+    "E02",
+    "E03",
+    "E05",
+    "E07",
+    "E10",
+    "E11"
+   ],
+   "birth": {
+    "date": "1752 (Alabama archives extract: 1751 or 1752)",
+    "place": "Cambridge, Dorchester County, Maryland"
+   },
+   "death": {
+    "date": "August 19; year 1826 (family page) or 1828 (Alabama archives extract on same page)",
+    "place": "Montgomery County, Alabama",
+    "note": null
+   },
+   "burial": "Family burying ground on Woodley Road, Montgomery Co., AL; later moved to Oakwood Cemetery, Montgomery (Masonic Section); DAR marker",
+   "years": "1752–1826",
+   "military": "Private, Capt. Thomas Woolford's 6th Independent Maryland Company, enlisted Feb 23, 1776 at Cambridge, MD. Tradition: wounded at Bunker Hill; Germantown, Monmouth; NC militia at Eutaw Springs; Yorktown. Greeted Lafayette at Montgomery in 1825.",
+   "migration": [
+    "Maryland to Guilford County, North Carolina (narrative says 1795)",
+    "1817 moved to Montgomery County, Alabama"
+   ],
+   "marriages": [
+    {
+     "date": "1778",
+     "place": "Cambridge, Dorchester County, Maryland",
+     "spouse": "Mary Buchanan"
+    }
+   ],
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-MB",
+   "name": "Mary (Buchanan) Caffey",
+   "short": "Mary Buchanan",
+   "generation": 7,
+   "relation": "4th great-grandmother",
+   "branch": "spell",
+   "living": false,
+   "confidence": "probable",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [
+    "P-JC7"
+   ],
+   "children": [
+    "P-WHC"
+   ],
+   "bio": "Wife of the Revolutionary soldier John Caffey, whom she married in 1778 in Cambridge, Maryland. She was born December 18, 1755 in Virginia and died in 1817 in Guilford County, North Carolina.",
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "notes": [
+    "Father: John Buchanan (RootsWeb)"
+   ],
+   "questions": [],
+   "events": [
+    "E03",
+    "E08"
+   ],
+   "birth": {
+    "date": "Dec 18, 1755",
+    "place": "Virginia"
+   },
+   "death": {
+    "date": "1817",
+    "place": "Guilford County, North Carolina",
+    "note": null
+   },
+   "burial": null,
+   "years": "1755–1817",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-JC8",
+   "name": "John Caffey",
+   "short": "John Caffey",
+   "generation": 8,
+   "relation": "5th great-grandfather (per RootsWeb)",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "uncertain",
+   "inMainTree": false,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "bio": "Unconfirmed lead. RootsWeb makes this John Caffey (born about 1729, Dorchester County, Maryland) the father of the Revolutionary soldier, but an Alabama Archives extract quoted on the same site says the soldier was \"son of Michael and Mary (Hooper) Caffey\".",
+   "sources": [
+    "S-RW-JC8",
+    "S-RW-JC7"
+   ],
+   "notes": [
+    "Confidence: RootsWeb makes him father of the Rev. soldier, but the Alabama Archives extract quoted on the site says the Rev. soldier was 'son of Michael and Mary (Hooper) Caffey'. Unresolved."
+   ],
+   "questions": [],
+   "events": [],
+   "birth": {
+    "date": "abt 1729",
+    "place": "Dorchester County, Maryland"
+   },
+   "death": {
+    "date": "abt 1785",
+    "place": "Guilford County, North Carolina",
+    "note": null
+   },
+   "burial": null,
+   "years": "1729–1785",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-SOPHIA",
+   "name": "Suffiah (Sophia) Caffey",
+   "short": "Suffiah (Sophia)",
+   "generation": 8,
+   "relation": "5th great-grandmother (per RootsWeb)",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "uncertain",
+   "inMainTree": false,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "bio": "Unconfirmed lead. RootsWeb names Suffiah (Sophia) as the wife of John Caffey (born about 1729).",
+   "sources": [
+    "S-RW-JC8"
+   ],
+   "notes": [],
+   "questions": [],
+   "events": [],
+   "birth": {
+    "date": "abt 1730",
+    "place": null
+   },
+   "death": {
+    "date": "after 1777",
+    "place": null,
+    "note": null
+   },
+   "burial": null,
+   "years": "1730–1777",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-MC",
+   "name": "Michael Caffey",
+   "short": "Michael Caffey",
+   "generation": 9,
+   "relation": "6th great-grandfather (per RootsWeb)",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "uncertain",
+   "inMainTree": false,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "bio": "Unconfirmed lead on the RootsWeb chain (born about 1690, Ireland). The Alabama Archives extract instead names Michael and Mary (Hooper) Caffey as the Revolutionary soldier's parents, so the generations above the soldier remain unresolved.",
+   "sources": [
+    "S-RW-MC"
+   ],
+   "notes": [],
+   "questions": [],
+   "events": [],
+   "birth": {
+    "date": "abt 1690",
+    "place": "Ireland"
+   },
+   "death": {
+    "date": "1754",
+    "place": "Dorchester County, Maryland",
+    "note": null
+   },
+   "burial": null,
+   "years": "1690–1754",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-SE",
+   "name": "Sarah (Ennals) Caffey",
+   "short": "Sarah (Ennals) Caffey",
+   "generation": 9,
+   "relation": "6th great-grandmother (per RootsWeb)",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "uncertain",
+   "inMainTree": false,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "bio": "Unconfirmed lead. RootsWeb names Sarah (Ennals) Caffey as Michael Caffey's wife.",
+   "sources": [
+    "S-RW-MC"
+   ],
+   "notes": [
+    "Parents: Henry Ennals (1675-1734) and Mary Hooper (1674-1745)"
+   ],
+   "questions": [],
+   "events": [],
+   "birth": null,
+   "death": null,
+   "burial": null,
+   "years": "",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-JC10",
+   "name": "John Caffey (linen merchant, Ulster)",
+   "short": "John Caffey (linen merchant, Ulster)",
+   "generation": 10,
+   "relation": "7th great-grandfather (per RootsWeb)",
+   "branch": "caffey",
+   "living": false,
+   "confidence": "uncertain",
+   "inMainTree": false,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "bio": "Unconfirmed lead. RootsWeb describes him as \"Linen Merchant - Ulster Ireland\"; the Alabama Archives extract calls the Ulster linen merchant the grandfather of the Revolutionary soldier.",
+   "sources": [
+    "S-RW-JC10",
+    "S-RW-JC7"
+   ],
+   "notes": [
+    "'Linen Merchant - Ulster Ireland'"
+   ],
+   "questions": [],
+   "events": [],
+   "birth": {
+    "date": "abt 1650",
+    "place": "Ireland"
+   },
+   "death": null,
+   "burial": null,
+   "years": "1650–",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-RPK",
+   "name": "Robert Preston Kepley",
+   "short": "Robert P. Kepley",
+   "generation": 5,
+   "relation": "2nd great-grandfather (Myrtle's father)",
+   "branch": "kepley",
+   "living": false,
+   "confidence": "probable",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [
+    "P-EW"
+   ],
+   "children": [
+    "P-MYRTLE"
+   ],
+   "bio": "Myrtle's father. Robert Preston Kepley was born March 2, 1859 in Polk County, Missouri, and married Elizabeth Williams there in 1882. He moved from Missouri to Texas in 1889, then in 1894 to Allen, Oklahoma, and later homesteaded near Strong City, Roger Mills County. He was a charter member of the Odd Fellows lodge in Cheyenne. He died at his home in Elk City on October 18, 1961, aged 102, and is buried in Kiowa Cemetery, south of Hammon.",
+   "sources": [
+    "S-RW-KEP",
+    "S-MYRTLE"
+   ],
+   "notes": [
+    "Retired farmer-rancher; charter member of the Odd Fellows lodge in Cheyenne.",
+    "Confidence: RootsWeb quotes his obituary; Myrtle's obituary names 'Robert P. and Elizabeth Kepley'."
+   ],
+   "questions": [],
+   "events": [
+    "E17",
+    "E23",
+    "E25",
+    "E27",
+    "E44"
+   ],
+   "birth": {
+    "date": "Mar 2, 1859",
+    "place": "Polk County, Missouri"
+   },
+   "death": {
+    "date": "Oct 18, 1961",
+    "place": "his home, Elk City, Oklahoma, age 102",
+    "note": null
+   },
+   "burial": "Kiowa Cemetery, south of Hammon, Roger Mills County, Oklahoma",
+   "years": "1859–1961",
+   "migration": [
+    "Missouri to Texas, 1889",
+    "1894 to Allen, Oklahoma",
+    "later homesteaded near Strong City, Roger Mills County",
+    "moved to Elk City in 1960"
+   ],
+   "marriages": [
+    {
+     "date": "1882",
+     "place": "Polk County, Missouri",
+     "spouse": "Elizabeth (Estle) Williams (d. 1908-01-20)"
+    }
+   ],
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-EW",
+   "name": "Elizabeth Estle (Williams) Kepley",
+   "short": "Elizabeth Williams",
+   "generation": 5,
+   "relation": "2nd great-grandmother",
+   "branch": "kepley",
+   "living": false,
+   "confidence": "probable",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [
+    "P-RPK"
+   ],
+   "children": [
+    "P-MYRTLE"
+   ],
+   "bio": "Myrtle's mother, named \"Elizabeth Estle Williams\" on RootsWeb and \"Elizabeth Kepley\" in Myrtle's obituary. She married Robert Kepley in Polk County, Missouri, in 1882 and died January 20, 1908.",
+   "sources": [
+    "S-RW-KEP",
+    "S-MYRTLE"
+   ],
+   "notes": [],
+   "questions": [],
+   "events": [
+    "E33"
+   ],
+   "birth": null,
+   "death": {
+    "date": "Jan 20, 1908",
+    "place": null,
+    "note": null
+   },
+   "burial": null,
+   "years": "–1908",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-WSPELL",
+   "name": "William Spell",
+   "short": "William Spell",
+   "generation": 6,
+   "relation": "3rd great-grandfather (Alice's father)",
+   "branch": "spell",
+   "living": false,
+   "confidence": "probable",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "P-ALICE"
+   ],
+   "bio": "Alice Spell's father. Alice's Texas death record, quoted on RootsWeb, gives \"Father's name: William Spell, Father's birthplace: La.\"",
+   "sources": [
+    "S-RW-SPELL",
+    "S-RW-AJ"
+   ],
+   "notes": [
+    "Alice's death record quoted on RootsWeb: \"Father's name: William Spell, Father's birthplace: La.\""
+   ],
+   "questions": [],
+   "events": [],
+   "birth": null,
+   "death": null,
+   "burial": null,
+   "years": "",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-EDAVIS",
+   "name": "Eliza (Davis) Spell",
+   "short": "Eliza Davis",
+   "generation": 6,
+   "relation": "3rd great-grandmother (Alice's mother)",
+   "branch": "spell",
+   "living": false,
+   "confidence": "uncertain",
+   "inMainTree": false,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "bio": "Named as Alice Spell's mother only on a compiled RootsWeb family page. Unconfirmed.",
+   "sources": [
+    "S-RW-SPELL"
+   ],
+   "notes": [
+    "Confidence: Named only in compiled RootsWeb page."
+   ],
+   "questions": [],
+   "events": [],
+   "birth": null,
+   "death": null,
+   "burial": null,
+   "years": "",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-CAROL",
+   "name": "Carol Ann \"Rusty\" (Smith) Leach",
+   "short": "Carol Ann \"Rusty\" (Smith) Leach",
+   "generation": 2,
+   "relation": "mother",
+   "branch": "collateral",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": false,
+   "parents": [],
+   "spouses": [
+    "P-ROBERT"
+   ],
+   "children": [
+    "P-MAX",
+    "P-JENNIFER"
+   ],
+   "bio": "Max's mother and Robert's wife. Carol Ann \"Rusty\" Smith and Robert Andrew Leach were married on November 21, 1969. She died February 3, 2025.",
+   "sources": [
+    "S-CAROL"
+   ],
+   "notes": [
+    "Robert's wife of fifty-five years. Worked as an LPN at Hillcrest Medical Center in the burn center for many years; choir director for a few years at the Bristow First United Methodist Church."
+   ],
+   "questions": [],
+   "events": [
+    "E50"
+   ],
+   "birth": {
+    "date": "Oct 26, 1945",
+    "place": "Summit, New Jersey"
+   },
+   "death": {
+    "date": "Feb 3, 2025",
+    "place": "Bristow, Oklahoma",
+    "note": null
+   },
+   "burial": null,
+   "years": "1945–2025",
+   "nickname": "Rusty",
+   "siblings": [],
+   "halfSiblings": []
+  }
+ ],
+ "relationships": [
+  {
+   "parent": "P-ROBERT",
+   "child": "P-MAX",
+   "confidence": "verified",
+   "sources": [
+    "S-MAX",
+    "S-CAROL"
+   ]
+  },
+  {
+   "parent": "P-ROBERT",
+   "child": "P-JENNIFER",
+   "confidence": "verified",
+   "sources": [
+    "S-CAROL"
+   ]
+  },
+  {
+   "parent": "P-JOHN",
+   "child": "P-ROBERT",
+   "confidence": "verified",
+   "sources": [
+    "S-MAX",
+    "S-RW-JL",
+    "S-MYRTLE"
+   ]
+  },
+  {
+   "parent": "P-ORA",
+   "child": "P-ROBERT",
+   "confidence": "verified",
+   "sources": [
+    "S-MAX",
+    "S-RW-JL",
+    "S-MYRTLE"
+   ]
+  },
+  {
+   "parent": "P-JOHN",
+   "child": "P-FRED",
+   "confidence": "verified",
+   "sources": [
+    "S-RW-JL",
+    "S-SC-CEM2"
+   ]
+  },
+  {
+   "parent": "P-ORA",
+   "child": "P-FRED",
+   "confidence": "verified",
+   "sources": [
+    "S-RW-JL",
+    "S-SC-CEM2"
+   ]
+  },
+  {
+   "parent": "P-JOHN",
+   "child": "P-JYMAY",
+   "confidence": "verified",
+   "sources": [
+    "S-RW-JL",
+    "S-RW-DAVIS"
+   ]
+  },
+  {
+   "parent": "P-ORA",
+   "child": "P-JYMAY",
+   "confidence": "verified",
+   "sources": [
+    "S-RW-JL",
+    "S-RW-DAVIS"
+   ]
+  },
+  {
+   "parent": "P-JIM",
+   "child": "P-ORA",
+   "confidence": "verified",
+   "sources": [
+    "S-KB",
+    "S-RW-JIM",
+    "S-RW-JL"
+   ]
+  },
+  {
+   "parent": "P-MYRTLE",
+   "child": "P-ORA",
+   "confidence": "verified",
+   "sources": [
+    "S-MYRTLE",
+    "S-RW-JIM"
+   ]
+  },
+  {
+   "parent": "P-JIM",
+   "child": "P-ETHEL",
+   "confidence": "verified",
+   "sources": [
+    "S-KB",
+    "S-RW-JIM"
+   ]
+  },
+  {
+   "parent": "P-MYRTLE",
+   "child": "P-ETHEL",
+   "confidence": "verified",
+   "sources": [
+    "S-MYRTLE"
+   ]
+  },
+  {
+   "parent": "P-JIM",
+   "child": "P-INFANT",
+   "confidence": "verified",
+   "sources": [
+    "S-KB",
+    "S-MYRTLE",
+    "S-RW-JIM"
+   ]
+  },
+  {
+   "parent": "P-AJ",
+   "child": "P-JIM",
+   "confidence": "verified",
+   "sources": [
+    "S-KB",
+    "S-RW-AJ"
+   ]
+  },
+  {
+   "parent": "P-ALICE",
+   "child": "P-JIM",
+   "confidence": "verified",
+   "sources": [
+    "S-KB",
+    "S-RW-AJ"
+   ]
+  },
+  {
+   "parent": "P-WHC",
+   "child": "P-AJ",
+   "confidence": "probable",
+   "sources": [
+    "S-RW-WHC"
+   ]
+  },
+  {
+   "parent": "P-MS",
+   "child": "P-AJ",
+   "confidence": "probable",
+   "sources": [
+    "S-RW-WHC"
+   ]
+  },
+  {
+   "parent": "P-JC7",
+   "child": "P-WHC",
+   "confidence": "probable",
+   "sources": [
+    "S-RW-WHC",
+    "S-RW-JC7"
+   ]
+  },
+  {
+   "parent": "P-MB",
+   "child": "P-WHC",
+   "confidence": "probable",
+   "sources": [
+    "S-RW-WHC",
+    "S-RW-JC7"
+   ]
+  },
+  {
+   "parent": "P-JC8",
+   "child": "P-JC7",
+   "confidence": "uncertain",
+   "sources": [
+    "S-RW-JC8"
+   ]
+  },
+  {
+   "parent": "P-SOPHIA",
+   "child": "P-JC7",
+   "confidence": "uncertain",
+   "sources": [
+    "S-RW-JC8"
+   ]
+  },
+  {
+   "parent": "P-MC",
+   "child": "P-JC8",
+   "confidence": "uncertain",
+   "sources": [
+    "S-RW-MC",
+    "S-RW-JC8"
+   ]
+  },
+  {
+   "parent": "P-SE",
+   "child": "P-JC8",
+   "confidence": "uncertain",
+   "sources": [
+    "S-RW-MC"
+   ]
+  },
+  {
+   "parent": "P-JC10",
+   "child": "P-MC",
+   "confidence": "uncertain",
+   "sources": [
+    "S-RW-MC",
+    "S-RW-JC10"
+   ]
+  },
+  {
+   "parent": "P-RPK",
+   "child": "P-MYRTLE",
+   "confidence": "probable",
+   "sources": [
+    "S-MYRTLE",
+    "S-RW-KEP"
+   ]
+  },
+  {
+   "parent": "P-EW",
+   "child": "P-MYRTLE",
+   "confidence": "probable",
+   "sources": [
+    "S-MYRTLE",
+    "S-RW-KEP"
+   ]
+  },
+  {
+   "parent": "P-WSPELL",
+   "child": "P-ALICE",
+   "confidence": "probable",
+   "sources": [
+    "S-RW-AJ"
+   ]
+  },
+  {
+   "parent": "P-EDAVIS",
+   "child": "P-ALICE",
+   "confidence": "uncertain",
+   "sources": [
+    "S-RW-SPELL"
+   ]
+  },
+  {
+   "type": "spouse",
+   "a": "P-JOHN",
+   "b": "P-ORA",
+   "marriage": "1939, Roger Mills County, OK",
+   "confidence": "verified",
+   "sources": [
+    "S-RW-JL",
+    "S-MARR-G",
+    "S-MARR-B",
+    "S-WT-ORA"
+   ]
+  },
+  {
+   "type": "spouse",
+   "a": "P-JIM",
+   "b": "P-MYRTLE",
+   "marriage": "1904-12-08",
+   "confidence": "verified",
+   "sources": [
+    "S-KB",
+    "S-RW-JIM",
+    "S-MYRTLE"
+   ]
+  },
+  {
+   "type": "spouse",
+   "a": "P-AJ",
+   "b": "P-ALICE",
+   "marriage": "1865-10-17",
+   "confidence": "verified",
+   "sources": [
+    "S-KB",
+    "S-RW-AJ"
+   ]
+  },
+  {
+   "type": "spouse",
+   "a": "P-ROBERT",
+   "b": "Carol Ann 'Rusty' Smith",
+   "marriage": "1969-11-21",
+   "confidence": "verified",
+   "sources": [
+    "S-CAROL"
+   ],
+   "note": "Max's mother; not expanded"
+  },
+  {
+   "parent": "P-CAROL",
+   "child": "P-JENNIFER",
+   "confidence": "verified",
+   "sources": [
+    "S-CAROL"
+   ]
+  },
+  {
+   "parent": "P-CAROL",
+   "child": "P-MAX",
+   "confidence": "verified",
+   "sources": [
+    "S-CAROL"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "E01",
+   "date": "1752",
+   "sort": "1752",
+   "person": "P-JC7",
+   "type": "birth",
+   "description": "John Caffey born (Alabama archives extract: 1751 or 1752)",
+   "place": "Cambridge, Dorchester County, Maryland",
+   "placeId": "PL-CAMBRIDGE",
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-JC7"
+   ]
+  },
+  {
+   "id": "E02",
+   "date": "Feb 23, 1776",
+   "sort": "1776-02-23",
+   "person": "P-JC7",
+   "type": "military",
+   "description": "Enlisted as private, Capt. Thomas Woolford's 6th Independent Maryland Company",
+   "place": "Cambridge, Maryland",
+   "placeId": "PL-CAMBRIDGE",
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-JC7"
+   ]
+  },
+  {
+   "id": "E03",
+   "date": "1778",
+   "sort": "1778",
+   "person": "P-JC7",
+   "type": "marriage",
+   "description": "John Caffey married Mary Buchanan",
+   "place": "Cambridge, Dorchester County, Maryland",
+   "placeId": "PL-CAMBRIDGE",
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-JC7",
+    "P-MB"
+   ]
+  },
+  {
+   "id": "E04",
+   "date": "1793",
+   "sort": "1793",
+   "person": "P-WHC",
+   "type": "birth",
+   "description": "William Hooper Caffey born",
+   "place": "Rockingham, Guilford County, North Carolina",
+   "placeId": "PL-ROCKINGHAM",
+   "sources": [
+    "S-RW-WHC"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-WHC"
+   ]
+  },
+  {
+   "id": "E05",
+   "date": "1795",
+   "sort": "1795",
+   "person": "P-JC7",
+   "type": "migration",
+   "description": "Moved from Maryland to Guilford County, North Carolina (per the narrative on RootsWeb)",
+   "place": "Guilford County, North Carolina",
+   "placeId": "PL-GUILFORD",
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-JC7"
+   ]
+  },
+  {
+   "id": "E06",
+   "date": "1796",
+   "sort": "1796",
+   "person": "P-MS",
+   "type": "birth",
+   "description": "Mary (Shellcoat) Shelcott born",
+   "place": "Rockingham, Guilford County, North Carolina",
+   "placeId": "PL-ROCKINGHAM",
+   "sources": [
+    "S-RW-WHC"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-MS"
+   ]
+  },
+  {
+   "id": "E07",
+   "date": "1817",
+   "sort": "1817",
+   "person": "P-JC7",
+   "type": "migration",
+   "description": "Moved from Guilford County, NC to Montgomery County, AL",
+   "place": null,
+   "placeId": null,
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-JC7"
+   ]
+  },
+  {
+   "id": "E08",
+   "date": "1817",
+   "sort": "1817",
+   "person": "P-MB",
+   "type": "death",
+   "description": "Mary (Buchanan) Caffey died",
+   "place": "Guilford County, North Carolina",
+   "placeId": "PL-GUILFORD",
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-MB"
+   ]
+  },
+  {
+   "id": "E09",
+   "date": "1818",
+   "sort": "1818",
+   "person": "P-WHC",
+   "type": "marriage",
+   "description": "William Hooper Caffey married Mary (Shellcoat) Shelcott",
+   "place": "North Carolina",
+   "placeId": null,
+   "sources": [
+    "S-RW-WHC"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-WHC"
+   ]
+  },
+  {
+   "id": "E10",
+   "date": "1825",
+   "sort": "1825",
+   "person": "P-JC7",
+   "type": "other",
+   "description": "Among the Revolutionary veterans who greeted Lafayette on his visit to Montgomery",
+   "place": "Montgomery County, Alabama",
+   "placeId": "PL-MONTGOMERY",
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-JC7"
+   ]
+  },
+  {
+   "id": "E11",
+   "date": "1826",
+   "sort": "1826",
+   "person": "P-JC7",
+   "type": "death",
+   "description": "John Caffey died on August 19 (1826 per the family page; 1828 per the Alabama archives extract)",
+   "place": "Montgomery County, Alabama",
+   "placeId": "PL-MONTGOMERY",
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-JC7"
+   ]
+  },
+  {
+   "id": "E12",
+   "date": "Aug 21, 1826",
+   "sort": "1826-08-21",
+   "person": "P-AJ",
+   "type": "birth",
+   "description": "Andrew Jackson Caffey born",
+   "place": "Lowndesboro, Alabama",
+   "placeId": "PL-LOWNDESBORO",
+   "sources": [
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-AJ"
+   ]
+  },
+  {
+   "id": "E13",
+   "date": "Dec 30, 1836",
+   "sort": "1836-12-30",
+   "person": "P-WHC",
+   "type": "death",
+   "description": "William Hooper Caffey died",
+   "place": "Lowndesboro, Alabama",
+   "placeId": "PL-LOWNDESBORO",
+   "sources": [
+    "S-RW-WHC"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-WHC"
+   ]
+  },
+  {
+   "id": "E14",
+   "date": "Apr 18, 1844",
+   "sort": "1844-04-18",
+   "person": "P-ALICE",
+   "type": "birth",
+   "description": "Alice (Spell) Caffey born",
+   "place": "Keatchie, Louisiana (Max's note)",
+   "placeId": "PL-KEATCHIE",
+   "sources": [
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-ALICE"
+   ]
+  },
+  {
+   "id": "E15",
+   "date": "1849",
+   "sort": "1849",
+   "person": "P-AJ",
+   "type": "marriage",
+   "description": "A.J. Caffey married Caroline Cornelia Graves (Dec 6, 1849)",
+   "place": "Lowndes County, Alabama",
+   "placeId": "PL-LOWNDESBORO",
+   "sources": [
+    "S-RW-AJ1"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-AJ"
+   ]
+  },
+  {
+   "id": "E16",
+   "date": "1858",
+   "sort": "1858",
+   "person": "P-JDC",
+   "type": "birth",
+   "description": "John Durham Caffey born (Aug 8, 1858)",
+   "place": "Montgomery County, Alabama",
+   "placeId": "PL-MONTGOMERY",
+   "sources": [
+    "S-RW-AJ1"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JDC"
+   ]
+  },
+  {
+   "id": "E17",
+   "date": "1859",
+   "sort": "1859",
+   "person": "P-RPK",
+   "type": "birth",
+   "description": "Robert Preston Kepley born (Mar 2, 1859)",
+   "place": "Polk County, Missouri",
+   "placeId": "PL-BOLIVAR",
+   "sources": [
+    "S-RW-KEP"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-RPK"
+   ]
+  },
+  {
+   "id": "E18",
+   "date": "1860",
+   "sort": "1860",
+   "person": "P-SHELL",
+   "type": "birth",
+   "description": "James Rochelle \"Shell\" Caffey born (Aug 10, 1860)",
+   "place": "Louisiana",
+   "placeId": "PL-KEATCHIE",
+   "sources": [
+    "S-RW-AJ1"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-SHELL"
+   ]
+  },
+  {
+   "id": "E19",
+   "date": "1864",
+   "sort": "1864",
+   "person": "P-CAROLINE",
+   "type": "death",
+   "description": "Caroline Cornelia (Graves) Caffey died of a rattlesnake bite (Jul 10, 1864)",
+   "place": null,
+   "placeId": null,
+   "sources": [
+    "S-RW-AJ1"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-CAROLINE"
+   ]
+  },
+  {
+   "id": "E20",
+   "date": "Oct 17, 1865",
+   "sort": "1865-10-17",
+   "person": "P-AJ",
+   "type": "marriage",
+   "description": "A.J. Caffey married Alice Spell (second wife)",
+   "place": "Louisiana",
+   "placeId": "PL-KEATCHIE",
+   "sources": [
+    "S-KB",
+    "S-RW-AJ"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-AJ",
+    "P-ALICE"
+   ]
+  },
+  {
+   "id": "E21",
+   "date": "Aug 3, 1868",
+   "sort": "1868-08-03",
+   "person": "P-JIM",
+   "type": "birth",
+   "description": "Andrew Jackson \"Jim\" Caffey Jr. born",
+   "place": "Keatchie, DeSoto Parish, Louisiana",
+   "placeId": "PL-KEATCHIE",
+   "sources": [
+    "S-KB",
+    "S-RW-JIM"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JIM"
+   ]
+  },
+  {
+   "id": "E22",
+   "date": "c.1873",
+   "sort": "1873",
+   "person": "P-JIM",
+   "type": "migration",
+   "description": "Family moved from Louisiana to Comanche County, Texas (Jim age 5)",
+   "place": "Comanche County, Texas",
+   "placeId": "PL-MERCERSGAP",
+   "sources": [
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JIM"
+   ]
+  },
+  {
+   "id": "E23",
+   "date": "1882",
+   "sort": "1882",
+   "person": "P-RPK",
+   "type": "marriage",
+   "description": "Robert Kepley married Elizabeth Williams",
+   "place": "Polk County, Missouri",
+   "placeId": "PL-BOLIVAR",
+   "sources": [
+    "S-RW-KEP"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-RPK"
+   ]
+  },
+  {
+   "id": "E24",
+   "date": "Dec 4, 1882",
+   "sort": "1882-12-04",
+   "person": "P-MYRTLE",
+   "type": "birth",
+   "description": "Myrtle Mae (Kepley) Caffey born",
+   "place": "Bolivar, Polk County, Missouri",
+   "placeId": "PL-BOLIVAR",
+   "sources": [
+    "S-MYRTLE"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-MYRTLE"
+   ]
+  },
+  {
+   "id": "E25",
+   "date": "1889",
+   "sort": "1889",
+   "person": "P-RPK",
+   "type": "migration",
+   "description": "Moved from Missouri to Texas",
+   "place": null,
+   "placeId": null,
+   "sources": [
+    "S-RW-KEP"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-RPK"
+   ]
+  },
+  {
+   "id": "E26",
+   "date": "Apr 19, 1892",
+   "sort": "1892-04-19",
+   "person": "P-JIM",
+   "type": "migration",
+   "description": "Cheyenne-Arapaho Land Run; Jim claimed land between half-brothers John and Shell. OKGenWeb list: 'Caffey, Andrew Jackson, Jr., John Durham, Rochelle \"Shell\"'",
+   "place": "Roger Mills County, Oklahoma Territory",
+   "placeId": "PL-STRONGCITY",
+   "sources": [
+    "S-KB",
+    "S-RUN",
+    "S-JIM-OBIT"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JIM"
+   ]
+  },
+  {
+   "id": "E27",
+   "date": "1894",
+   "sort": "1894",
+   "person": "P-RPK",
+   "type": "migration",
+   "description": "Moved to Allen, Oklahoma",
+   "place": "Allen, Oklahoma",
+   "placeId": "PL-ALLEN",
+   "sources": [
+    "S-RW-KEP"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-RPK"
+   ]
+  },
+  {
+   "id": "E28",
+   "date": "1902",
+   "sort": "1902",
+   "person": "P-JIM",
+   "type": "travel",
+   "description": "Visited parents at Eden, Texas",
+   "place": "Eden, Texas",
+   "placeId": "PL-EDEN",
+   "sources": [
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JIM"
+   ]
+  },
+  {
+   "id": "E29",
+   "date": "1903-1904",
+   "sort": "1903",
+   "person": "P-JIM",
+   "type": "travel",
+   "description": "Trip to Argentina, South America",
+   "place": "Argentina",
+   "placeId": "PL-ARGENTINA",
+   "sources": [
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JIM"
+   ]
+  },
+  {
+   "id": "E30",
+   "date": "1904",
+   "sort": "1904",
+   "person": "P-JIM",
+   "type": "migration",
+   "description": "Returned to Oklahoma from the trip to Argentina (winter, early 1904)",
+   "place": "Roger Mills County, Oklahoma",
+   "placeId": "PL-CHEYENNE",
+   "sources": [
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JIM"
+   ]
+  },
+  {
+   "id": "E31",
+   "date": "Dec 8, 1904",
+   "sort": "1904-12-08",
+   "person": "P-JIM",
+   "type": "marriage",
+   "description": "Jim Caffey married Myrtle Mae Kepley",
+   "place": "Cheyenne, Roger Mills County, Oklahoma",
+   "placeId": "PL-CHEYENNE",
+   "sources": [
+    "S-KB",
+    "S-RW-JIM",
+    "S-MARR-K"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JIM",
+    "P-MYRTLE"
+   ]
+  },
+  {
+   "id": "E32",
+   "date": "1905",
+   "sort": "1905",
+   "person": "P-AJ",
+   "type": "death",
+   "description": "Andrew Jackson Caffey died (May 14 per Max's note, or Apr 14 per RootsWeb)",
+   "place": "Brownwood, Texas",
+   "placeId": "PL-BROWNWOOD",
+   "sources": [
+    "S-KB",
+    "S-RW-AJ"
+   ],
+   "confidence": "verified (year)",
+   "lead": false,
+   "people": [
+    "P-AJ"
+   ]
+  },
+  {
+   "id": "E33",
+   "date": "1908",
+   "sort": "1908",
+   "person": "P-EW",
+   "type": "death",
+   "description": "Elizabeth (Williams) Kepley died (Jan 20, 1908)",
+   "place": null,
+   "placeId": null,
+   "sources": [
+    "S-RW-KEP"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-EW"
+   ]
+  },
+  {
+   "id": "E34",
+   "date": "Oct 24, 1909",
+   "sort": "1909-10-24",
+   "person": "P-ETHEL",
+   "type": "birth",
+   "description": "Ethel Alice (Caffey) Horstkoetter born",
+   "place": null,
+   "placeId": null,
+   "sources": [
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-ETHEL"
+   ]
+  },
+  {
+   "id": "E35",
+   "date": "1913",
+   "sort": "1913",
+   "person": "P-SHELL",
+   "type": "death",
+   "description": "James Rochelle \"Shell\" Caffey died (Cheyenne Star obituary Oct 23, 1913)",
+   "place": "Roger Mills County, Oklahoma",
+   "placeId": "PL-CHEYENNE",
+   "sources": [
+    "S-SHELL"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-SHELL"
+   ]
+  },
+  {
+   "id": "E36",
+   "date": "Dec 3, 1920",
+   "sort": "1920-12-03",
+   "person": "P-ORA",
+   "type": "birth",
+   "description": "Ora Bell (Caffey) Leach born",
+   "place": "Strong City, Roger Mills County, Oklahoma",
+   "placeId": "PL-STRONGCITY",
+   "sources": [
+    "S-KB",
+    "S-WT-ORA",
+    "S-RW-JL"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-ORA"
+   ]
+  },
+  {
+   "id": "E37",
+   "date": "Jun 9, 1921",
+   "sort": "1921-06-09",
+   "person": "P-JOHN",
+   "type": "birth",
+   "description": "John S. Leach born",
+   "place": null,
+   "placeId": null,
+   "sources": [
+    "S-RW-JL",
+    "S-SC-CEM2"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JOHN"
+   ]
+  },
+  {
+   "id": "E38",
+   "date": "1934",
+   "sort": "1934",
+   "person": "P-ALICE",
+   "type": "death",
+   "description": "Alice (Spell) Caffey died (Oct 31, 1934)",
+   "place": "Hermleigh, Scurry County, Texas",
+   "placeId": "PL-HERMLEIGH",
+   "sources": [
+    "S-RW-AJ",
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-ALICE"
+   ]
+  },
+  {
+   "id": "E39",
+   "date": "1934",
+   "sort": "1934",
+   "person": "P-JDC",
+   "type": "death",
+   "description": "John Durham Caffey died (Jun 1, 1934)",
+   "place": "Strong City, Oklahoma",
+   "placeId": "PL-STRONGCITY",
+   "sources": [
+    "S-RW-AJ1"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JDC"
+   ]
+  },
+  {
+   "id": "E40",
+   "date": "1939",
+   "sort": "1939",
+   "person": "P-JOHN",
+   "type": "marriage",
+   "description": "John S. Leach and Ora Bell Caffey married (index: 'LEACH, John S. & CAFFEY, Ora Bell - 1939')",
+   "place": "Roger Mills County, Oklahoma",
+   "placeId": "PL-CHEYENNE",
+   "sources": [
+    "S-RW-JL",
+    "S-MARR-G",
+    "S-MARR-B"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JOHN",
+    "P-ORA"
+   ]
+  },
+  {
+   "id": "E41",
+   "date": "Jan 28, 1940",
+   "sort": "1940-01-28",
+   "person": "P-FRED",
+   "type": "birth",
+   "description": "Fred Spencer Leach born",
+   "place": null,
+   "placeId": null,
+   "sources": [
+    "S-SC-CEM2"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-FRED"
+   ]
+  },
+  {
+   "id": "E42",
+   "date": "1941-1945",
+   "sort": "1941",
+   "person": "P-JOHN",
+   "type": "military",
+   "description": "WW II veteran (cemetery listing)",
+   "place": "Strong City Cemetery, Roger Mills County, Oklahoma",
+   "placeId": "PL-STRONGCITY",
+   "sources": [
+    "S-SC-CEM2",
+    "S-SC-CEM"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JOHN"
+   ]
+  },
+  {
+   "id": "E43",
+   "date": "Apr 23, 1950",
+   "sort": "1950-04-23",
+   "person": "P-JIM",
+   "type": "death",
+   "description": "Andrew Jackson \"Jim\" Caffey Jr. died",
+   "place": "home near Strong City, Oklahoma",
+   "placeId": "PL-STRONGCITY",
+   "sources": [
+    "S-KB",
+    "S-JIM-OBIT"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JIM"
+   ]
+  },
+  {
+   "id": "E44",
+   "date": "1961",
+   "sort": "1961",
+   "person": "P-RPK",
+   "type": "death",
+   "description": "Robert Preston Kepley died at his home, aged 102 (Oct 18, 1961)",
+   "place": "Elk City, Oklahoma",
+   "placeId": "PL-ELKCITY",
+   "sources": [
+    "S-RW-KEP"
+   ],
+   "confidence": "probable",
+   "lead": false,
+   "people": [
+    "P-RPK"
+   ]
+  },
+  {
+   "id": "E45",
+   "date": "Jan 17, 1971",
+   "sort": "1971-01-17",
+   "person": "P-MYRTLE",
+   "type": "death",
+   "description": "Myrtle Mae (Kepley) Caffey died",
+   "place": "Elk City, Oklahoma",
+   "placeId": "PL-ELKCITY",
+   "sources": [
+    "S-MYRTLE"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-MYRTLE"
+   ]
+  },
+  {
+   "id": "E46",
+   "date": "1975",
+   "sort": "1975",
+   "person": "P-ETHEL",
+   "type": "death",
+   "description": "Ethel Alice (Caffey) Horstkoetter died (Sep 29, 1975)",
+   "place": "Strong City, Oklahoma",
+   "placeId": "PL-STRONGCITY",
+   "sources": [
+    "S-RW-JIM"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-ETHEL"
+   ]
+  },
+  {
+   "id": "E47",
+   "date": "Apr 2, 1984",
+   "sort": "1984-04-02",
+   "person": "P-JOHN",
+   "type": "death",
+   "description": "John S. Leach died; buried in Strong City Cemetery",
+   "place": "Strong City Cemetery, Roger Mills County, Oklahoma",
+   "placeId": "PL-STRONGCITY",
+   "sources": [
+    "S-RW-JL",
+    "S-SC-CEM2"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-JOHN"
+   ]
+  },
+  {
+   "id": "E48",
+   "date": "Mar 18, 2000",
+   "sort": "2000-03-18",
+   "person": "P-FRED",
+   "type": "death",
+   "description": "Fred Spencer Leach died",
+   "place": "Strong City Cemetery, Roger Mills County, Oklahoma",
+   "placeId": "PL-STRONGCITY",
+   "sources": [
+    "S-SC-CEM2"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-FRED"
+   ]
+  },
+  {
+   "id": "E49",
+   "date": "Nov 8, 2011",
+   "sort": "2011-11-08",
+   "person": "P-ORA",
+   "type": "death",
+   "description": "Ora Bell (Caffey) Leach died",
+   "place": "Wellston, Lincoln County, Oklahoma",
+   "placeId": "PL-WELLSTON",
+   "sources": [
+    "S-WT-ORA",
+    "S-MD-ORA"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-ORA"
+   ]
+  },
+  {
+   "id": "E50",
+   "date": "Feb 3, 2025",
+   "sort": "2025-02-03",
+   "person": "P-CAROL",
+   "type": "death",
+   "description": "Carol 'Rusty' Leach (Robert's wife, Max's mother) died; Bristow",
+   "place": "Bristow, Oklahoma",
+   "placeId": "PL-BRISTOW",
+   "sources": [
+    "S-CAROL"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-CAROL"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "PL-ULSTER",
+   "name": "Ulster, Ireland",
+   "short": "Ulster",
+   "region": "Ireland",
+   "lat": 54.6,
+   "lon": -6.7,
+   "people": [
+    "P-JC10"
+   ],
+   "lead": true
+  },
+  {
+   "id": "PL-CAMBRIDGE",
+   "name": "Cambridge, Dorchester County, Maryland",
+   "short": "Cambridge",
+   "region": "Maryland",
+   "lat": 38.5632,
+   "lon": -76.0788,
+   "people": [
+    "P-JC7",
+    "P-JC8",
+    "P-MC"
+   ]
+  },
+  {
+   "id": "PL-ROCKINGHAM",
+   "name": "Rockingham, Guilford County, North Carolina",
+   "short": "Rockingham",
+   "region": "North Carolina",
+   "lat": 36.27,
+   "lon": -79.75,
+   "people": [
+    "P-WHC",
+    "P-MS"
+   ],
+   "approx": true
+  },
+  {
+   "id": "PL-GUILFORD",
+   "name": "Guilford County, North Carolina",
+   "short": "Guilford Co.",
+   "region": "North Carolina",
+   "lat": 36.08,
+   "lon": -79.83,
+   "people": [
+    "P-JC7",
+    "P-MB"
+   ]
+  },
+  {
+   "id": "PL-LOWNDESBORO",
+   "name": "Lowndesboro, Alabama",
+   "short": "Lowndesboro",
+   "region": "Alabama",
+   "lat": 32.2746,
+   "lon": -86.6108,
+   "people": [
+    "P-AJ",
+    "P-WHC"
+   ]
+  },
+  {
+   "id": "PL-MONTGOMERY",
+   "name": "Montgomery County, Alabama",
+   "short": "Montgomery Co.",
+   "region": "Alabama",
+   "lat": 32.22,
+   "lon": -86.21,
+   "people": [
+    "P-JC7",
+    "P-JDC"
+   ]
+  },
+  {
+   "id": "PL-KEATCHIE",
+   "name": "Keatchie, DeSoto Parish, Louisiana",
+   "short": "Keatchie",
+   "region": "Louisiana",
+   "lat": 32.1907,
+   "lon": -93.9163,
+   "people": [
+    "P-ALICE",
+    "P-JIM"
+   ]
+  },
+  {
+   "id": "PL-MERCERSGAP",
+   "name": "Comanche County, Texas (Mercer's Gap, Caffey Cemetery)",
+   "short": "Mercer's Gap",
+   "region": "Texas",
+   "lat": 31.95,
+   "lon": -98.72,
+   "people": [
+    "P-AJ",
+    "P-JIM"
+   ],
+   "approx": true
+  },
+  {
+   "id": "PL-BROWNWOOD",
+   "name": "Brownwood, Brown County, Texas",
+   "short": "Brownwood",
+   "region": "Texas",
+   "lat": 31.7093,
+   "lon": -98.9912,
+   "people": [
+    "P-AJ"
+   ]
+  },
+  {
+   "id": "PL-EDEN",
+   "name": "Eden, Texas",
+   "short": "Eden",
+   "region": "Texas",
+   "lat": 31.2163,
+   "lon": -99.8459,
+   "people": [
+    "P-JIM"
+   ],
+   "note": "1902 visit to parents"
+  },
+  {
+   "id": "PL-HERMLEIGH",
+   "name": "Hermleigh, Scurry County, Texas",
+   "short": "Hermleigh",
+   "region": "Texas",
+   "lat": 32.6312,
+   "lon": -100.7504,
+   "people": [
+    "P-ALICE"
+   ]
+  },
+  {
+   "id": "PL-ARGENTINA",
+   "name": "Argentina",
+   "short": "Argentina",
+   "region": "South America",
+   "lat": -34.6,
+   "lon": -58.38,
+   "people": [
+    "P-JIM"
+   ],
+   "note": "1903-1904 trip"
+  },
+  {
+   "id": "PL-BOLIVAR",
+   "name": "Bolivar, Polk County, Missouri",
+   "short": "Bolivar",
+   "region": "Missouri",
+   "lat": 37.6145,
+   "lon": -93.4105,
+   "people": [
+    "P-MYRTLE",
+    "P-RPK"
+   ]
+  },
+  {
+   "id": "PL-STRONGCITY",
+   "name": "Strong City, Roger Mills County, Oklahoma",
+   "short": "Strong City",
+   "region": "Oklahoma",
+   "lat": 35.6701,
+   "lon": -99.6001,
+   "people": [
+    "P-JIM",
+    "P-MYRTLE",
+    "P-ORA",
+    "P-JOHN",
+    "P-FRED",
+    "P-ETHEL",
+    "P-JDC"
+   ]
+  },
+  {
+   "id": "PL-CHEYENNE",
+   "name": "Cheyenne, Roger Mills County, Oklahoma",
+   "short": "Cheyenne",
+   "region": "Oklahoma",
+   "lat": 35.6106,
+   "lon": -99.6709,
+   "people": [
+    "P-JIM",
+    "P-MYRTLE",
+    "P-JOHN"
+   ],
+   "note": "1904 marriage place; John sheriff here 'at one time'"
+  },
+  {
+   "id": "PL-HAMMON",
+   "name": "Kiowa Cemetery, south of Hammon, Roger Mills County, Oklahoma",
+   "short": "Kiowa Cem.",
+   "region": "Oklahoma",
+   "lat": 35.58,
+   "lon": -99.38,
+   "people": [
+    "P-RPK"
+   ],
+   "approx": true
+  },
+  {
+   "id": "PL-ELKCITY",
+   "name": "Elk City, Beckham County, Oklahoma",
+   "short": "Elk City",
+   "region": "Oklahoma",
+   "lat": 35.412,
+   "lon": -99.4043,
+   "people": [
+    "P-MYRTLE",
+    "P-RPK"
+   ]
+  },
+  {
+   "id": "PL-ALLEN",
+   "name": "Allen, Oklahoma",
+   "short": "Allen",
+   "region": "Oklahoma",
+   "lat": 34.8812,
+   "lon": -96.4142,
+   "people": [
+    "P-RPK"
+   ],
+   "note": "Kepley family moved here in 1894"
+  },
+  {
+   "id": "PL-HOLLIS",
+   "name": "Hollis, Harmon County, Oklahoma",
+   "short": "Hollis",
+   "region": "Oklahoma",
+   "lat": 34.6853,
+   "lon": -99.9126,
+   "people": [
+    "P-ORA"
+   ],
+   "note": "Residence 1971"
+  },
+  {
+   "id": "PL-WELLSTON",
+   "name": "Wellston, Lincoln County, Oklahoma",
+   "short": "Wellston",
+   "region": "Oklahoma",
+   "lat": 35.6901,
+   "lon": -97.0628,
+   "people": [
+    "P-ORA"
+   ],
+   "note": "Death place 2011"
+  },
+  {
+   "id": "PL-BRISTOW",
+   "name": "Bristow, Creek County, Oklahoma",
+   "short": "Bristow",
+   "region": "Oklahoma",
+   "lat": 35.8306,
+   "lon": -96.3911,
+   "people": [
+    "P-CAROL"
+   ]
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "S-KB",
+   "title": "Max's personal-kb note \"Family Tree\" (Caffey line)",
+   "type": "Personal Note",
+   "sourceType": "family note (Max's own records)",
+   "year": null,
+   "date": "Family note (split out July 13, 2026)",
+   "place": "Caffey line",
+   "excerpt": "Apr 19, 1892 - Cheyenne-Arapaho Land Run ... made claim on land in between John & Shell",
+   "text": "* Andrew Jackson Caffey\n    * born Aug 21, 1826 in Lowndesboro, AL\n    * farmed Commanche county, TX\n    * died May 14, 1905 in Brownwood, TX\n        * buried in Caffey Cemetery (Comanche county)\n* Alice (Spell) Caffey\n    * born Apr 18, 1844 in Keatchie, LA\n    * second wife to AJ Caffey\n        * married Oct 17, 1865\n    * died Oct 31, 1934 in Scurry county, TX\n        * buried in Hermleigh Cemetery\n* Andrew Jackson \"Jim\" Caffey\n    * born Aug 3, 1868 in Keatchie, LA\n    * ~ 1873 (age 5) - family moved to Comanche, TX\n    * ? - helped drive cattle to Texas panhandle\n    * 1891 (age 23) worked NVN Ranch\n    * ? - worked Turkey Track Ranch\n        * drove several herds to Montana\n    * Apr 19, 1892 - Cheyenne-Arapaho Land Run\n    * ? - decided to move to Indian Territory\n        * two (half) brothers already there (John & Shell)\n    * made claim on land in between John & Shell\n    * left for about six months to work on Adobe Ranch\n    * returned and stayed with John & family\n        * began working his own homestead\n    * 1902 - went to Eden, TX to visit parents awhile\n    * ? - worked again for Turkey Track Ranch\n    * ? - worked for N Bar N Ranch\n        * heard a story from a ranch boss about his trip to South America\n            * described to him as \"going to the break of hell and then jumping\"\n    * 1903-1904 - made a trip to South America into Argentina\n        * was winter (early 1903) in Oklahoma when he left\n        * was winter (mid 1903) while in Argentina\n        * was winter (early 1904) in Oklahoma when he returned\n    * Dec 8, 1904 - married Myrtle Mae Kepley\n    * developed their homestead\n        * first lived in a half dugout (sod) house\n        * later built a two room house\n    * Oct 24, 1909 - Ethel Alice Caffey born\n    * Dec 3, 1920 - Ora Bell Caffey born\n    * ? a son was born, but died in infancy\n    * April 23, 1950 - died at home (on the Caffey farm)\n        * had an illness for 4 1/2 years",
+   "url": null,
+   "archive": null,
+   "people": [
+    "P-AJ",
+    "P-ALICE",
+    "P-JIM",
+    "P-MYRTLE",
+    "P-ETHEL",
+    "P-ORA",
+    "P-INFANT"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-MAX",
+   "title": "Max Leach's request (Dec 22, 2026): Max -> Robert -> John Leach; Max -> Robert -> Ora Bell Caffey",
+   "type": "Personal Note",
+   "sourceType": "family statement",
+   "year": "2026",
+   "date": "Dec 22, 2026",
+   "place": null,
+   "excerpt": "Max Leach -> Robert Leach -> John Leach and Max Leach -> Robert Leach -> Ora Bell Caffey",
+   "text": "Max asked for a family tree of his father's line:\n\nMax Leach -> Robert Leach -> John Leach\n\nand\n\nMax Leach -> Robert Leach -> Ora Bell Caffey\n\nHe wants to share it with his dad and his dad's sister. He has paper records, stories and pictures that can be digitized into this archive after Christmas.",
+   "url": null,
+   "archive": null,
+   "people": [
+    "P-MAX",
+    "P-ROBERT",
+    "P-JOHN",
+    "P-ORA"
+   ],
+   "lead": false,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-CAROL",
+   "title": "Obituary: Carol \"Rusty\" Leach of Bristow, Oklahoma (Oct 26, 1945 - Feb 3, 2025), Matherly Funeral Homes",
+   "type": "Obituary",
+   "sourceType": "obituary",
+   "year": "2025",
+   "date": "Feb 3, 2025",
+   "place": "Bristow, Oklahoma",
+   "excerpt": "On November 21, 1969, Carol Ann Smith and Robert Andrew Leach were united in marriage. From this union were born two children, Jennifer Joan and Max Andrew.",
+   "text": "Carol Ann \"Rusty\" Leach was born October 26, 1945, to Robert Aloicious Cornelius and Florence Pearl Smith in Summit, New Jersey. She departed this life February 3, 2025, at the age of 79.\n\nOn November 21, 1969, Carol Ann Smith and Robert Andrew Leach were united in marriage. From this union were born two children, Jennifer Joan and Max Andrew.\n\nShe is survived by her husband of fifty-five years, Robert Leach; two children, Jennifer Joan Leach, Max Andrew Leach and wife Allison ...\n\n(Excerpt. The rest of the obituary is available at the source link.)",
+   "url": "https://www.matherlyfuneralhomes.com/obituary/carol-rusty-leach",
+   "archive": null,
+   "people": [
+    "P-CAROL",
+    "P-ROBERT",
+    "P-JENNIFER",
+    "P-MAX"
+   ],
+   "lead": false,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-JL",
+   "title": "EilandFamily (RootsWeb): John S. Leach Family",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "2015",
+   "date": "Revised Jun 6, 2015",
+   "place": "Strong City, Roger Mills Co., OK",
+   "excerpt": "Husband: John S. Leach. Born: 09 Jun 1921. Married: 1939 at: , Roger Mills Co, Ok. Died: 02 Apr 1984. Buried: Strong City Cemetery. About John S. Leach: Sheriff in Cheyenne, Ok, at one time",
+   "text": "John S. Leach Family (EilandFamily, RootsWeb)\n\nHusband: John S. Leach\nBorn: 09 Jun 1921\nMarried: 1939 at: , Roger Mills Co, Ok\nDied: 02 Apr 1984\nBuried: Strong City Cemetery, Roger Mills Co, Ok\nFather: (blank)\nMother: (blank)\n\nWife: Ora Bell Caffey\nBorn: 03 Dec 1920 at: Strong City, Roger Mills Co, Ok\nFather: Andrew Jackson (Jim) Caffey Jr.\nMother: Myrtle Mae Kepley\n\nChildren:\nFred Spencer Leach\nJymay Marie Leach (spouse: Billie Leroy Davis)\nRobert Andrew Leach\n\nAbout John S. Leach:\nSheriff in Cheyenne, Ok, at one time",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam12629.htm",
+   "archive": "http://web.archive.org/web/20250227235530/https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam12629.htm",
+   "people": [
+    "P-JOHN",
+    "P-ORA",
+    "P-FRED",
+    "P-JYMAY",
+    "P-ROBERT",
+    "P-JIM",
+    "P-MYRTLE"
+   ],
+   "lead": false,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-JIM",
+   "title": "EilandFamily (RootsWeb): Andrew Jackson (Jim) Caffey Jr. Family",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "1950",
+   "date": "RootsWeb family page",
+   "place": "Strong City, Roger Mills Co., OK",
+   "excerpt": "Husband: Andrew Jackson (Jim) Caffey Jr. Born: 03 Aug 1868 at: Keatchie, DeSoto Parish, La. Married: 08 Dec 1904 at: Cheyenne, Roger Mills Co, Ok. Died: 23 Apr 1950 at: Strong City.",
+   "text": "Andrew Jackson (Jim) Caffey Jr. Family\nEilandFamily\nAndrew Jackson (Jim) Caffey Jr. Family\nHusband: Andrew Jackson (Jim) Caffey Jr.\nBorn: 03 Aug 1868 at: Keatchie, DeSoto Parish, La\nMarried: 08 Dec 1904 at: Cheyenne, Roger Mills Co, Ok\nDied: 23 Apr 1950 at: Strong City, Roger Mills Co, Ok\nBuried: at: Strong City Cemetery, Roger Mills Co, Ok\nFather: Andrew Jackson Caffey\nMother: Alice Spell\nWife: Myrtle Mae Kepley\nBorn: 04 Dec 1882 at: Bolivar, Polk Co, Mo\nDied: 17 Jan 1971 at:\nBuried: at: Strong City Cemetery, Roger Mills Co, Ok\nFather: Robert Kepley\nMother: Elizabeth Estle Williams\nChildren:\nName: Infant Caffey\nBorn: Abt 1905 at: Strong City, Roger Mills Co, Ok\nDied: Abt 1905 at: Strong City, Roger Mills Co, Ok\nBuried: at:\nName: Ethel Alice Caffey\nBorn: 24 Oct 1909 at:\nDied: 29 Sep 1975 at: Strong City, Roger Mills Co, Ok\nBuried: at: Strong City Cemetery, Roger Mills Co, Ok\nSpouses: John Joseph Herman Horstkoetter\nName: Ora Bell Caffey\nBorn: 03 Dec 1920 at: Strong City, Roger Mills Co, Ok\nDied: at:\nBuried: at:\nSpouses: John S. Leach\nMore Information:\nAbout Andrew Jackson (Jim) Caffey Jr.:\nJim Caffey a pioneer resident of Roger Mills Co, passed away at his home near Strong City, Sunday April\n23, 1950 after an illness that lingered during the past 4 1/2 years. Funeral services for the deceased\nwere conducted from the Strong City church Tuesday afternoon with Rev. E.E. Hastey delivering the sermon.\nCommittal was in the Strong City cemetery, Strong City, Roger Mills Co. under the direction of the Scroggins\nFuneral Home of Cheyenne.\nMr. Caffey came to Roger Mills Co. in 1892 and had resided in this\nCo. most of the time since.\nAndrew Jackson Caffey was born August 3, 1868 in the state of Louisiana\nand died at his home near Strong City april 23, 1950. On December 8, 1904 he was married to Myrtle Kepley.\nTo this union three children were born. One son preceded him in death. His wife and two daughters survive.\nThey are Mrs. John Horstkeotter, Hammon, Oklahoma and Mrs. Johnny Leach, Strong City, Oklahoma.\nAbout Infant Caffey:\nThis baby only lived one hour and thirty minutes. He was not named.\nRevised: 06-Jun-15 12:08 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam11675.htm",
+   "archive": null,
+   "people": [
+    "P-JIM",
+    "P-MYRTLE",
+    "P-ETHEL",
+    "P-INFANT",
+    "P-ORA",
+    "P-RPK",
+    "P-EW"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-AJ",
+   "title": "EilandFamily (RootsWeb): Andrew Jackson Caffey Family (with Alice Spell)",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "1905",
+   "date": "RootsWeb family page",
+   "place": "Louisiana / Texas",
+   "excerpt": "Died: 14 Apr 1905 at: Brownwood, Brown Co, Tx. Buried: Caffey Cemetery Mercer's Gap, Comanche Co, Tx. Alice moved into her son William Spell Caffey's home in 1907.",
+   "text": "Andrew Jackson Caffey Family\nEilandFamily\nAndrew Jackson Caffey Family\nHusband: Andrew Jackson Caffey\nBorn: 21 Aug 1826 at: , , Al\nMarried: 17 Oct 1865 at: Louisiana\nDied: 14 Apr 1905 at: Brownwood, Brown Co, Tx\nBuried: at: Caffey Cemetery Mercer's Gap, Comanche Co, Tx\nFather: William Hooper Caffey\nMother: Mary (Shellcoat) Shelcott\nOther Spouses: Caroline Cornelia Graves\nWife: Alice Spell\nBorn: 18 Apr 1844 at: , , La\nDied: 31 Oct 1934 at: Hermleigh, Scurry Co, Tx\nBuried: at:\nFather: William Spell\nMother: Eliza Davis\nChildren:\nName: Mary Eugenia (Mollie) Caffey\nBorn: 04 Sep 1866 at: Keatchie, DeSoto Parish, La\nDied: 18 Apr 1950 at: Tuscola, Taylor Co, Tx\nBuried: at: Abilene, Taylor Co, Tx\nSpouses: Edward Allen Boles\nName: Andrew Jackson (Jim) Caffey Jr.\nBorn: 03 Aug 1868 at: Keatchie, DeSoto Parish, La\nDied: 23 Apr 1950 at: Strong City, Roger Mills Co, Ok\nBuried: at: Strong City Cemetery, Roger Mills Co, Ok\nSpouses: Myrtle Mae Kepley\nName: Edgar Caffey\nBorn: 1870 at: , , La\nDied: at:\nBuried: at:\nName: William Spell Caffey\nBorn: 05 Feb 1870 at: , , La\nDied: 17 Dec 1966 at: Hermleigh, Taylor Co, Tx\nBuried: at:\nSpouses: Ida Floy Wells\nName: Robert Preston Caffey\nBorn: 03 Feb 1874 at: Keatchie, DeSoto Parish, La\nDied: 14 Jan 1955 at: Sidney, Comanche Co, Tx\nBuried: at: Pendergrass Cemetery, Sidney, Tx\nSpouses: Mary Ina Weaver\nName: Earnest Lee Caffey\nBorn: 17 Jan 1876 at: , , La\nDied: 03 May 1880 at:\nBuried: at:\nName: Albert Sidney Caffey\nBorn: 13 Jan 1880 at: , Comanche Co, Tx\nDied: 20 Feb 1946 at: Pomona, Los Angeles Co, Ca\nBuried: at: Pomoma Cemetery, Los Angeles Co, Ca\nSpouses: Roxie Dora Jacoby\nName: Alice Minnie Caffey\nBorn: 13 Jan 1880 at: , Comanche Co, Tx\nDied: 29 Apr 1920 at: Fluvanna, , Tx\nBuried: at: Fluvanna, Tx, Scurry Co,\nSpouses: Thomas Jefferson Townsend William Samuel Boatman\nName: Jessie Maude Caffey\nBorn: 29 Mar 1882 at: , , Tx\nDied: at:\nBuried: at:\nSpouses: Lewis Jonothan (Laz) Layton\nName: Alex Rugely Caffey\nBorn: 1884 at:\nDied: at:\nBuried: at:\nMore Information:\nAbout Andrew Jackson Caffey:\nHome in 1850(City,County,State): Lowndes, Lowndes, Alabama\nA J Caffey 23\nCaroline Caffey 21\nAbout Alice Spell:\nName: Alice Spell Caffey\nDeath date: 31 Oct 1934\nDeath place: Hermliiigh, Scurry, Texas\nGender:\nFemale\nRace or color (on document): white\nAge at death: 90 years 6 months 13 days\nBirthdate:\n18 Apr 1844\nBirthplace: La.\nMarital status: Widowed\nFather's name: William Spell\nFather's\nbirthplace: La.\nOccupation: Retired Housewife\nResidence: Scurry Co, Texas\nBurial place: Hermliegh\nBurial\ndate: 01 Nov 1934\nWhen Alice Spell Caffey moved into the Caffey family home in 1865, after marrying\nMr. Caffey, she brought with her several negro servants to help take care of her ready- made family.\nHowever, shortly thereafter, she awakened one morning to find that all of her help had departed during\nthe night. Supposedly, Alice had never combed her own hair, dressed herself, cooked OR done any of\nthe household chores. These tasks had always been done for her by the family's negro servants. This\ninformation was supplied by Stewart Caffey.\nAlice moved into her son William Spell Caffey's home\nin 1907. She lived there until her death on October 31, 1934 at 90 years of age. Cody (grandson) remember's\nher rocking in her rocking chair, doing needle work and singing.\nCause of Death: senility and sudden\nheart failure\nAbout Earnest Lee Caffey:\nNotes from Stewart Caffey say: at the time of Earnst's death, the family was out in the field picking\ncotton and he was sent from the house to the field with a jug of cool water for those working in the\nfield. He was sick by the time he arrived, and died shortly thereafter. Family lore says that he stopped\nalong the way and ate some berries from a bush and that he probably swallowed a spider with the berries.\nRevised: 16-Aug-16 05:40 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam08581.htm",
+   "archive": null,
+   "people": [
+    "P-AJ",
+    "P-ALICE",
+    "P-JIM",
+    "P-WSPELL",
+    "P-EDAVIS"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-AJ1",
+   "title": "EilandFamily (RootsWeb): Andrew Jackson Caffey Family (with Caroline Cornelia Graves)",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "1864",
+   "date": "RootsWeb family page",
+   "place": "Alabama / Louisiana",
+   "excerpt": "Mrs. Caroline Caffey died of a rattlesnake bite on July 10, 1864. She was 35 years old.",
+   "text": "Andrew Jackson Caffey Family\nEilandFamily\nAndrew Jackson Caffey Family\nHusband: Andrew Jackson Caffey\nBorn: 21 Aug 1826 at: , , Al\nMarried: 06 Dec 1849 at: , Lowndes Co, Al\nDied: 14 Apr 1905 at: Brownwood, Brown Co, Tx\nBuried: at: Caffey Cemetery Mercer's Gap, Comanche Co, Tx\nFather: William Hooper Caffey\nMother: Mary (Shellcoat) Shelcott\nOther Spouses: Alice Spell\nWife: Caroline Cornelia Graves\nBorn: Abt 1829 at: , , Al\nDied: 10 Jul 1864 at:\nBuried: at:\nFather:\nMother:\nChildren:\nName: Henry Claudius Caffey\nBorn: 04 Nov 1850 at: Lowndesboro, Lowndes Co, Al\nDied: 10 May 1935 at: Charter Oaks, Los Angeles Co, Ca\nBuried: at: Oakdale Cemetery, Glendora, Ca\nSpouses: Emma Elizabeth Burns\nName: Hooper Caffey\nBorn: 15 Apr 1855 at: Lowndesboro, Lowndes Co, Al\nDied: 10 Jun 1855 at:\nBuried: at:\nName: Adella Harwick Caffey\nBorn: 04 Jul 1856 at: Lowndesboro, Lowndes Co, Al\nDied: 16 Jan 1874 at: Keatchie, DeSoto Parish, La\nBuried: at: Louisiana\nName: John Durham Caffey\nBorn: 08 Aug 1858 at: , Montgomery Co, Al\nDied: 01 Jun 1934 at: Strong City, Roger Mills Co, Ok\nBuried: at: Strong City Cemetery, Roger Mills Co, Oklahoma\nSpouses: Mary Elizabeth Cunningham\nName: James Rochelle (Shell) Caffey\nBorn: 10 Aug 1860 at: , , La\nDied: 1913 at:\nBuried: at: Snakey Bend Cemetery, Roger Mills Co, Ok\nSpouses: Lorena Winfred Hutton\nName: Sarah Whetstone Caffey\nBorn: 08 Feb 1862 at: Keatchie, DeSoto Parish, La\nDied: 04 Jun 1890 at: Mercer's Gap, , Tx\nBuried: at: Caffey Cemetery Mercer's Gap, Comanche Co, Tx\nSpouses: Robert Johnson Thomas\nName: Clarence Eugene Caffey\nBorn: 07 May 1864 at: Keatchie, DeSoto Parish, La\nDied: 05 Jun 1864 at: Keatchie, DeSoto Parish, La\nBuried: at:\nMore Information:\nAbout Andrew Jackson Caffey:\nHome in 1850(City,County,State): Lowndes, Lowndes, Alabama\nA J Caffey 23\nCaroline Caffey 21\nAbout Caroline Cornelia Graves:\nMrs. Caroline Caffey died of a rattlesnake bite on July 10, 1864. She was 35 years old. The month before\nher youngest son Clarence Eugene died on June 5, 1864. He was only 29 days old.\nAbout Adella Harwick Caffey:\nDied right before family came to Tx Was only 17 1/2 years of age.\nRevised: 16-Aug-16 05:40 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam08561.htm",
+   "archive": null,
+   "people": [
+    "P-AJ",
+    "P-CAROLINE",
+    "P-JDC",
+    "P-SHELL"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-WHC",
+   "title": "EilandFamily (RootsWeb): William Hooper Caffey Family",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "1836",
+   "date": "RootsWeb family page",
+   "place": "North Carolina / Alabama",
+   "excerpt": "both natives of North Carolina who removed to Montgomery County, the former a wealthy planter and owner of the paper that was afterwards merged into the \"Montgomery Advertiser\"",
+   "text": "William Hooper Caffey Family\nEilandFamily\nWilliam Hooper Caffey Family\nHusband: William Hooper Caffey\nBorn: 01 Jan 1793 at: Rockingham, Guilford Co, NC\nMarried: 1818 at: , , NC\nDied: 30 Dec 1836 at: Lowndesboro, Montgomery Co, Al\nBuried: at:\nFather: John Caffey\nMother: Mary Buchanan\nWife: Mary (Shellcoat) Shelcott\nBorn: 03 May 1796 at: Rockingham, Guilford Co, NC\nDied: at:\nBuried: at:\nFather:\nMother:\nChildren:\nName: Nancy Ann Caffey\nBorn: 01 Jun 1816 at: , Guilford Co, NC\nDied: 09 Nov 1850 at:\nBuried: at:\nSpouses: Dr Pleasant Washington Spear\nName: Hirom Caffey\nBorn: 01 Apr 1818 at:\nDied: at:\nBuried: at:\nName: Elizabeth (Eliza) Caffey\nBorn: 1819 at: , , SC\nDied: 1894 at: Pine Level, Montgomery Co, Al\nBuried: at:\nSpouses: William Thomas Adams\nName: Henry C. Caffey\nBorn: Abt 1820 at:\nDied: at:\nBuried: at:\nName: John Hooper Caffey\nBorn: 12 Dec 1821 at: , Montgomery Co, Al\nDied: Aft 1860 at:\nBuried: at:\nSpouses: Mary Elizabeth Ivey\nName: Sarah Eugenia Caffey\nBorn: 26 Jan 1824 at: , , Al\nDied: 11 Jul 1896 at:\nBuried: at:\nSpouses: William Henry Hardwick\nName: Andrew Jackson Caffey\nBorn: 21 Aug 1826 at: , , Al\nDied: 14 Apr 1905 at: Brownwood, Brown Co, Tx\nBuried: at: Caffey Cemetery Mercer's Gap, Comanche Co, Tx\nSpouses: Caroline Cornelia Graves Alice Spell\nMore Information:\nAbout William Hooper Caffey:\nHooper and Mary (Shelcott) Caffee, both natives of North Carolina who removed to Montgomery County,\nthe former a wealthy planter and owner of the paper that was afterwards merged into the \"Montgomery\nAdvertiser\nHooper Caffey's estate is recorded in the Record of Estates, Volume 3, pages 354-357,\nMontgomery Co, Al\nJohn Caffey, Hooper's brother was guardian to Hooper's children after he died.\nAbout Henry C. Caffey:\nHome in 1850(City,County,State): Macon, Bibb, Georgia\nName: H C Caffey\nAge: 30\nEstimated Birth\nYear: abt 1820\nBirth Place: Georgia\nGender: Male\nOccupation: Banker\nHome in 1860: Macon,\nBibb, Georgia\nHenry C Caffey 40\nSusan L Godwin 25\nOccupation: Sportsman\nSusan L Godwin\nis listed as having 2 female slaves, ages 13 & 27\nHome in 1870: New York Ward 21 District 13\n(2nd Enum), New York, New York\nHenry C Caffey 51, Al\nSusan, 31, Ga\nMarguerita, 3, NY\nOccupation:\nPhysician\nRevised: 16-Aug-16 05:40 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam02328.htm",
+   "archive": null,
+   "people": [
+    "P-WHC",
+    "P-MS",
+    "P-AJ",
+    "P-JC7",
+    "P-MB"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-JC7",
+   "title": "EilandFamily (RootsWeb): John Caffey Family (Revolutionary soldier, b. 1752)",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "1776",
+   "date": "RootsWeb family page",
+   "place": "Maryland / North Carolina / Alabama",
+   "excerpt": "show that John Caffey enlisted in that company as private at Cambridge, Maryland, on February 23, 1776.",
+   "text": "John Caffey Family\nEilandFamily\nJohn Caffey Family\nHusband: John Caffey\nBorn: 1752 at: Cambridge, Dorchester Co, Md\nMarried: 1778 at: Cambridge, Dorchester Co, Md\nDied: 19 Aug 1826 at: , Montgomery Co, Al\nBuried: at: Oakwood Cemetery, Montgomery Co, Al\nFather: John Caffey\nMother: Suffiah (Sophia) Unknown\nOther Spouses: Sarah Unknown\nWife: Mary Buchanan\nBorn: 18 Dec 1755 at: , , Va\nDied: 1817 at: , Guilford Co, NC\nBuried: at:\nFather: John Buchanan\nMother:\nChildren:\nName: Michael Caffey\nBorn: 1782 at: Rockingham, Guilford Co, NC\nDied: Bef 03 Mar 1859 at: , Montgomery Co, Al\nBuried: at:\nSpouses: Nancy Merritt Unknown Nixon Hannah Buchanan Christina Filing\nName: Henry Caffey\nBorn: Abt 1782 at: Rockingham, Guilford Co, NC\nDied: Abt 1859 at: , Choctaw Co, Ms\nBuried: at: Red Hill Cemetery, Duck Hills, Montgomery Co, Ms\nSpouses: Levina (Vina) Thompson\nName: Thomas Caffey\nBorn: 24 Jun 1784 at: Rockingham, Guilford Co, NC\nDied: 25 Oct 1878 at: Ramer, Montgomery Co, Al\nBuried: at:\nSpouses: Mary B. (Polly) Patrick\nName: John Caffey Jr\nBorn: 20 Sep 1786 at: Rockingham, Guilford Co, NC\nDied: 17 Jan 1873 at: , Montgomery Co, Al\nBuried: at:\nSpouses: Elizabeth (Betsy) Patrick Sarah J Hardeman\nName: Lindsey Caffey\nBorn: Aft 1788 at: Rockingham, Guilford Co, NC\nDied: at:\nBuried: at:\nName: Charles Caffey\nBorn: 1788 at: Rockingham, Guilford Co, NC\nDied: 1860 at: Ramer, Montgomery Co, Al\nBuried: at:\nSpouses: Nancy Lewis\nName: Elizabeth Nancy Caffey\nBorn: 14 Jul 1791 at: Rockingham, Guilford Co, NC\nDied: at:\nBuried: at:\nSpouses: Francis Bell\nName: William Hooper Caffey\nBorn: 01 Jan 1793 at: Rockingham, Guilford Co, NC\nDied: 30 Dec 1836 at: Lowndesboro, Montgomery Co, Al\nBuried: at:\nSpouses: Mary (Shellcoat) Shelcott\nMore Information:\nAbout John Caffey:\nRevolutionary War Service of John Caffey is briefly covered in the application of his great-great-grandson,\nEugene M. Caffey for membership in the Sons of the American Revolution in 1934. \"The muster rolls\nof Captain Thomas Woolford's 6th Independent Maryland Company (Dorchester Co.), published in the archives\nof Maryland, Volume 18, pages 27 and 643, show that John Caffey enlisted in that company as private\nat Cambridge, Maryland, on February 23, 1776. Tradition says that he was wounded at Bunker Hill and\ntook part in the battles of Germantown, Monmouth, and other engagements in the north and also that he\nsubsequently served in North Carolina militia, taking part in the battle at Eutaw Springs and other\nbattles and skirmishes in the south, including the siege and surrender at Yorktown.\nHis grave\nin the Woodley Road, six miles from , Montgomery Co, Al, is marked with a War Department stone showing\nthat he was a Revolutionary soldier. His name is borne on a memorial tablet to the soldiers of the Revolution\non the Federal Building at Montgomery. His history notices and other local publications concerning him\nat Montgomery likewise contain accounts of his services in the Revolution.\"\nBuried, first, in the\nfamily burial ground on Wooley Rd. near , Montgomery Co, Al Later remains were moved to Oakwood, Cemetery\nin Montgomery. Grave has a DAR marker, and is located in the Masonic Section, near Rosemont Garden.\nFrom\nthe AL Archives and History Department:\n\"CAFFEY, JOHN, soldier of the American Revolution, was born\nin 1751 OR 1752, on the eastern shores of Maryland, and died August 19, 1828, in Montgomery, his remains\ninterred in a family burying ground on the Woodly (sic) Road; son of Michael and Mary (Hooper) Caffey,\nboth natives of Ireland, who emigrated to America about 1740, located in New Jersey, later removing\nto the eastern shores of Maryland; grandson of John Caffey, a linen merchant of Ulster, Ireland, and\nof Bishop Hooper of Ireland. At an early period of the Revolution he enlisted under the command of Washington\nand La Fayette. After the struggle for independence was over, he settled in Guilford Co, N.C. but later\nremoved to Montgomery in 1817 and \"was esteemed for his peaceful and neighborly conduct.\" He was the\nfriend of La Fayette, and when that distinguished patriot visited Montgomery in 1825, was among the\nold veterans to greet him. Married: Mary Buchanan of Virginia. Children: 1. Thomas (q.v.); 2 John (q.v.);\n3. Hooper m. Mary Shelcott; 4. Henry; 5. Michael, m. five times, (4) Miss Merritt, (5) Miss Nixon;\n6. Charles, m. Nancy Lewis; 7. Nancy, m. ---- Bell. Last residence: Montgomery.\nHe was the son\nof Michael Caffey of North Ireland, who migrated to New Jersey early in the 18th century. His wife was\nMary Buchanan of Virginia.\nHe was wounded at Bunker's Hill and was in the battle of Eutaw Springs.\nAfter\nthe struggle for independence was over, John married Mary Buchanan in 1778. After living in Maryland\nfor awhile, in 1795 they moved to Guilford Co, North Carolina. He moved to , Montgomery Co, Al in 1817,\n(town called Ramer) and was esteemed for his peaceful and neighborly conduct. John Caffey had long\nbeen an exemplary member of the church, was sensible until his last moments, when he surrendered his\nspirit with praises of GOD on his lips and an entire possession of his understanding. He died on his\nplantation on August 19, 1826. He was buried in the old family burying ground on the Woodley road. Several\nyears ago, when the Woodley road was being developed, veterans remains were moved to Oakwood Cemetery-\nMasonic Section. A DAR marker was placed at his grave.\nHe was a friend of General LaFayette and\nwhen that distinguised patriot visited Montgomery in 1825, one of the old veterans to greet him was\nJohn Caffey. The reunion between the two men was said to be truly moving.\nHis will is on record.\nAt time of death, he owned 3 slaves.\nWife Mary died in 1817, in Guilford Court House, North Carolina,\nleaving behind 6 sons and 1 daughter. It was then that John, aged 66, left North Carolina with 4 of\nhis sons to pioneer in newly opened indian lands in AL and Ms. One son Michael and the daughter Nancie,\nremained behind, both settling in Maryland where their descendants live today. Henry Caffey by-passed\nAL to homestead in Ms. Charles Caffey chose to locate in , Autauga Co, Al Hooper and John Caffey, with\ntheir father joined Thomas Caffey in what is now , Montgomery Co, Al In 1826, John Caffey Sr. died\non the plantation of his son HOOPER Caffey and was buried there in the family graveyard. This burying\nplot later became part of the nursery of Rosemont Gardens, florist and flower growers of Montgomery.\nWhen Rosemont requested the area for planting some years ago, John's remains were removed to Oakwood\ncemetery in Montgomery.\nBattles in:: Germantown, Monmouth, Guliford Court house, Eutaw Springs3\nBurial:\nOakwood Cemetery, Montgomery,AL\nCause of Death: bilious fever, 75 years old\nMilitary service:\nFebruary 23, 1776, 6th Independent Maryland Line4\nMoved: 1795, Guilford Court House, North Carolina5\nMrs.\nFenn Caffey Alexander.\nDAR ID Number: 113416\nBorn in Pittsburg, Kans.\nWife of D. B. Alexander.\nDescendant\nof John Caffey, as follows:\n1. Thomas W. Caffey (b. 1862) m. 1887 Laura Josephine (b. 1865).\n2.\nHugh Madison Caffey (1812-76) m. 2nd 1852 Matilda Jane Fenn (1822-73).\n3. John Caffey, Jr. (1786-1873),\nm. Elizabeth Patrick (d. 1846).\n4. John Caffey m. Mary Buchanan.\nJohn Caffey (1751-1826) enlisted,\n1776, in the 6th company, Maryland Line. He was born in Maryland; died in , Montgomery Co, Ala.\nJanuary\n2002\nWill of John Caffey\nMontgomery,\nWill Book Volume 2, pages 35 - 36\nIn the name of\nGod, Amen. I, John Caffey, of the Co. of Montgomery and State of AL\nbeing in perfect health and\nthrough infinite mercy of sound mind and memory considering the\ncertainty of Death and yet the uncertainty\nof the time I may be Called upon to Lay this mortal\nbody down do make this my last will and testament\nin manner and form following (viz.)\nFirst: I recommend my soul to God who gave it and my body\nto the dust to be buried in hope\nof a joyful resurrection and as to my worldly estate where with\nit has pleased God to bless\nme, I give unto my loving wife, Sarah Caffey, the quarter section of\nland whereon I now live\nbeing the northwest quarter of number twenty eight in Township Sixteen and\nRange Eighteen.\nAlso I give to my said wife my Negro man named Jordan and my Negro woman named Rachael\nwith\nher son named EMs and her choice of three cows with their calves and one horse. All the\nforegoing\nI give unto my said wife only during her natural life and I also give unto my said\nwife and her heirs\nforever all my household and kitchen furniture of every description and\nher choice of twelve hogs\nand it is also my will that my said wife shall be allowed out of\nmy estate sufficient support of\nmeat and corn for her and her family for twelve months from\nthe time of my death and after the death\nof my said wife I give and bequeath unto my son\nHooper Caffey and to his heirs forever the aforesaid\nquarter section of land hereby given to\nmy wife during her natural life. But, if any money should\nremain due on unpaid to government\nfor the purchase of said quarter section of land at the time of\nmy death, it is to be paid by\nmy said son Hooper and not become a charge against my estate. And\nafter my decease all my\npersonal estate not otherwise disposed of is to be sold and the proceeds\nthereafter deducting\nmy just debts and funeral expenses shall be equally divided amongst my seven\nchildren (viz.)\nThomas Caffey, Elizabeth Caffey, Henry Caffey, Michael Caffey, John Caffey, Charles\nCaffey and\nHooper Caffey and after the death of my said wife the cows and horse to given to her during\nher\nnatural life are to be sold and the proceeds thereof equally divided amongst my aforesaid\nseven\nchildren. But, the negroes given to my wife during her natural life with their increase\nare to be\nsold and the proceeds there of to be disposed of as follows to wit: one hundred\ndollars is given\nto my son Hooper Caffey and whatever balance remains to be equally divided\namongst five of my sons\n(viz.) Henry Caffey, Michael Caffey, John Caffey, Charles Caffey and\nHooper Caffey. And lastly I\ndo hereby appoint and Constitute my son John Caffey and my son\nHooper Caffey to be Executors of this\nmy Last Will and testament hereby revoking any will OR\nwills by me heretofore made.\nIn witness\nwhereof I have hereunto set my hand and seal this second day of August in the year\nof our lord one\nthousand eight hundred and twenty one 1821\nJohn Caffey (SEAL)\nSigned sealed and\nAcknowledged\nby the\nTestator to be his last\nWill and Testament\nIn presence of\nHance Baker\nHance\nBaker, Jr.\nMoseley Baker\nCAFFEY, JOHN, The Alabama Journal, Montgomery, August 28, 1826, contains\nthe obituary of John Caffey:\n\"Died, at his plantation, in the vicinity of Montgomery, on Saturday,\nthe 19th, inst. (Aug. 19, 1826), of bilious fever, Mr. John Caffey, in seventy-fifth year of his age.\n\"Mr.\nCaffey was born on the eastern shore of Maryland. At an early period of the revolution he enlisted under\nthe command of Washington and La Fayette. After the struggle for independence was over he settled in\nGuilford County, N.C., where he had the confidence of his fellow citizens. He moved to this town in\n1817 and was esteemed for his peaceful and neighborly conduct. Mr. Caffey had long been an exemplary\nmember of the church, and when sensible his last moments were approaching, he surrendered his spirit\nwith praises of God on his lips and an entire possession of his understanding.\"\nHe was the son of\nMichael Caffey of North Ireland, who migrated to New Jersey early in the 18th century. His wife was\nMary Buchanan of Virginia. Mr. William Hardwick Ruth, a great-great-grandson now (1910) resides in Montgomery.\nHis\nremains lie in an old family burying ground on the Woodley road, near the city of Montgomery. He was\nthe friend of Lafayette, and when that distinguished patriot visited Montgomery in 1825, one of the\nold veterans to greet him was John Caffey.-See Blue's Montgomery Directory, 1878; and Archives of Maryland,\nVol. 18, p. 27 and 643.\nFrom The Gindrat family: a supplement to Some Huguenot families of South\nCarolina and Georgia\nIn 1825 on the visit of General Lafayette we learn from newspaper of the date\n. . . . \"The reunion between him (lafayette) and John Caffey, Sr., Issac Landale, John Griffin , Robert\nWare, Sr., and other revoluntionary soldiers was truly affecting . . . . General Lafayette retired\nform the ballroom at 11 o'clock and spend his last hour in the town at the residence of John Gindrat.\"\nAbout Mary Buchanan:\nAncestral Files at Mormon Church says Mary was daughter of John Buchanan b.1734 in Co Donegal, Ireland.\nJohn was the son of Thomas B. Buchanan b.1708 Co Donegal, Ireland\nRevised: 06-Jun-15 12:08 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam02137.htm",
+   "archive": null,
+   "people": [
+    "P-JC7",
+    "P-MB",
+    "P-WHC"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-JC8",
+   "title": "EilandFamily (RootsWeb): John Caffey Family (b. abt 1729)",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "1729",
+   "date": "RootsWeb family page",
+   "place": "Maryland / North Carolina",
+   "excerpt": "Husband: John Caffey. Born: Abt 1729 at: , Dorchester Co, Md. Wife: Suffiah (Sophia) Unknown.",
+   "text": "John Caffey Family\nEilandFamily\nJohn Caffey Family\nHusband: John Caffey\nBorn: Abt 1729 at: , Dorchester Co, Md\nMarried: Abt 1750 at: MD.\nDied: Abt 1785 at: , Guilford Co, NC\nBuried: at:\nFather: Michael Caffey\nMother: Sarah Ennals\nWife: Suffiah (Sophia) Unknown\nBorn: Abt 1730 at:\nDied: Aft 1777 at:\nBuried: at:\nFather:\nMother:\nChildren:\nName: Elizabeth Caffey\nBorn: Aft 1750 at: , , Md\nDied: at:\nBuried: at:\nSpouses: Unknown Milford\nName: Sophia Caffey\nBorn: Aft 1750 at: , , Md\nDied: at:\nBuried: at:\nSpouses: Unknown Barnes Baines\nName: Sarah Caffey\nBorn: Aft 1750 at: , , Md\nDied: at:\nBuried: at:\nSpouses: Unknown Beach\nName: Mary Caffey\nBorn: Aft 1750 at: , , Md\nDied: at:\nBuried: at:\nSpouses: Unknown Dimon\nName: Rebeccah Caffey\nBorn: Aft 1750 at: , , Md\nDied: at:\nBuried: at:\nSpouses: Unknown Norman\nName: Margaret Caffey\nBorn: Aft 1750 at: , , Md\nDied: at:\nBuried: at:\nName: Semy Lacey (Lucy) Caffey\nBorn: Aft 1750 at: , , Md\nDied: at:\nBuried: at:\nName: Thomas Caffey\nBorn: Aft 1750 at: , , Md\nDied: at:\nBuried: at:\nSpouses: Rody Norman\nName: John Caffey\nBorn: 1752 at: Cambridge, Dorchester Co, Md\nDied: 19 Aug 1826 at: , Montgomery Co, Al\nBuried: at: Oakwood Cemetery, Montgomery Co, Al\nSpouses: Mary Buchanan Sarah Unknown\nName: Michael Caffey\nBorn: Abt 1754 at: , , Md\nDied: Bef 1806 at:\nBuried: at:\nSpouses: Margaret Flowers\nMore Information:\nAbout John Caffey:\nGuilford Co. Wills, A046 - 19 July, 1783 John Caffey will\nOld Guilford NC Court Minutes 1781 - 1788,\nby Nanct Hawlick Slien\nGeneAlogy of Caffey, Iseley, & Ireland Families of Rockingham, Guilford,\nand Alamance Counties in North Carolina.\nJohn Caffe in 1774 bought part of a tract named \"Wright's\nVenture\" from James Wright and Nancy, his wife. In October 1777, John Caffey and Suffiah, his wife,\nsold the same tract to Daniel James Brooks.\nJohn Caffey probably married first about 1750 in\nMaryland, Suffiah OR Sophia, who died sometime after 1777. Estate papers of John Caffey in the North\nCarolina Archives refer to his widow Nancy and say she was the step-mother of Michael.\nAbout Margaret Caffey:\nMargaret was possibly deaf and dumb. Was at times a ward of James Barnes and nephews John, Michael and\nRobert Caffey.\nRevised: 06-Jun-15 12:08 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam01616.htm",
+   "archive": null,
+   "people": [
+    "P-JC8",
+    "P-SOPHIA",
+    "P-JC7"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-MC",
+   "title": "EilandFamily (RootsWeb): Michael Caffey Family",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "1690",
+   "date": "RootsWeb family page",
+   "place": "Ireland / Maryland",
+   "excerpt": "Husband: Michael Caffey. Born: Abt 1690 at: , , Ireland. Died: 1754 at: , Dorchester Co, Md.",
+   "text": "Michael Caffey Family\nEilandFamily\nMichael Caffey Family\nHusband: Michael Caffey\nBorn: Abt 1690 at: , , Ireland\nMarried: Bef 1720 at: MD.\nDied: 1754 at: , Dorchester Co, Md\nBuried: at:\nFather: John Caffey\nMother:\nWife: Sarah Ennals\nBorn: at: , , Md\nDied: at: , , Md\nBuried: at:\nFather: Henry Ennals\nMother: Mary Hooper\nChildren:\nName: William Caffey\nBorn: 1720 at: , Dorchester Co, Md\nDied: 1773 at:\nBuried: at:\nName: Charles Caffey\nBorn: 1723 at: , Dorchester Co, Md\nDied: 1773 at:\nBuried: at:\nName: John Caffey\nBorn: Abt 1729 at: , Dorchester Co, Md\nDied: Abt 1785 at: , Guilford Co, NC\nBuried: at:\nSpouses: Suffiah (Sophia) Unknown\nName: Henry Caffey\nBorn: at: , Dorchester Co, Md\nDied: at:\nBuried: at:\nMore Information:\nAbout Michael Caffey:\nLived in Dorchester Co, MD.\nRevised: 06-Jun-15 12:08 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam01623.htm",
+   "archive": null,
+   "people": [
+    "P-MC",
+    "P-SE",
+    "P-JC8"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-JC10",
+   "title": "EilandFamily (RootsWeb): John Caffey Family (linen merchant, Ulster)",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "1650",
+   "date": "RootsWeb family page",
+   "place": "Ulster, Ireland",
+   "excerpt": "About John Caffey: Linen Merchant - Ulster Ireland",
+   "text": "John Caffey Family\nEilandFamily\nJohn Caffey Family\nHusband: John Caffey\nBorn: Abt 1650 at: , , Ireland\nMarried: at:\nDied: at: , , Ireland\nBuried: at:\nFather:\nMother:\nWife:\nBorn: at:\nDied: at:\nBuried: at:\nFather:\nMother:\nChildren:\nName: John Caffey\nBorn: 1690 at: , Ulster, Ireland\nDied: at:\nBuried: at:\nName: Michael Caffey\nBorn: Abt 1690 at: , , Ireland\nDied: 1754 at: , Dorchester Co, Md\nBuried: at:\nSpouses: Sarah Ennals\nMore Information:\nAbout John Caffey:\nLinen Merchant - Ulster Ireland\nAbout John Caffey:\nJohn Caffey was a Linen Merchant\nRevised: 06-Jun-15 12:08 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam02675.htm",
+   "archive": null,
+   "people": [
+    "P-JC10",
+    "P-MC"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-KEP",
+   "title": "EilandFamily (RootsWeb): Robert Kepley Family",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "1961",
+   "date": "RootsWeb family page",
+   "place": "Missouri / Oklahoma",
+   "excerpt": "Services for Robert Preston Kepley, 102 year old retired farmer-rancher, Elk City ... Born March 2, 1859 in Polk Co, Mo",
+   "text": "Robert Kepley Family\nEilandFamily\nRobert Kepley Family\nHusband: Robert Kepley\nBorn: 02 Mar 1859 at: , Polk Co, Mo\nMarried: 1882 at: , Polk Co, Mo\nDied: 18 Oct 1961 at: Strong City, Roger Mills Co, Oklahoma\nBuried: at:\nFather:\nMother:\nWife: Elizabeth Estle Williams\nBorn: at:\nDied: 20 Jan 1908 at:\nBuried: at:\nFather:\nMother:\nChildren:\nName: Myrtle Mae Kepley\nBorn: 04 Dec 1882 at: Bolivar, Polk Co, Mo\nDied: 17 Jan 1971 at:\nBuried: at: Strong City Cemetery, Roger Mills Co, Ok\nSpouses: Andrew Jackson (Jim) Caffey Jr.\nMore Information:\nAbout Robert Kepley:\nServices for Robert Preston Kepley, 102 year old retired farmer-rancher, Elk City, were held at 2:30\np.m. Saturday from the Revival Center Church with Rev. Albert Trent, pastor, officiating.\nBorn March\n2, 1859 in Polk Co, Mo Mr. Kepley died at his home, Wednesday, October 18, 1961. He had been in ill\nhealth for the past 2 1/2 years, but seriously ill since July, this year.\nHe was married to Elizabeth\nWilliams in Polk Co, Mo, in 1882. She preceded him in death January 20, 1908. Mr. Kepley was a charter\nmember of the Odd Fellows lodge in Cheyenne.\nMr. Kepley moved from Missouri to Tx in 1889, then in\n1894 moved to Allen, Ok, where he lived until moving to Roger Mills Co. where he homesteaded near Strong\nCity. He lived there until moving to Elk City in 1960.\nSurvivors include a daughter, Mrs. Myrtle\nCaffey, Strong City; a son, Henry S. Kepley, Elk City; a sister-in-law, Mrs. Alice Garrett, Elk City,\na brother, A.P. Kepley, Clovis, Calif.; five grandchildren, 12 great grandchildren and 11 great great\ngrandchildren.\nBurial was in the Kiowa Cemetery, south of Hammon, Roger Mills Co, Ok under the direction\nof Martin Funeral Home, Elk City.\nRevised: 06-Jun-15 12:08 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam12591.htm",
+   "archive": null,
+   "people": [
+    "P-RPK",
+    "P-EW",
+    "P-MYRTLE"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-SPELL",
+   "title": "EilandFamily (RootsWeb): William Spell Family",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": null,
+   "date": "RootsWeb family page",
+   "place": "Louisiana",
+   "excerpt": "Husband: William Spell. Wife: Eliza Davis. Children: Alice Spell, born 18 Apr 1844 at: , , La.",
+   "text": "William Spell Family\nEilandFamily\nWilliam Spell Family\nHusband: William Spell\nBorn: at:\nMarried: at:\nDied: at:\nBuried: at:\nFather:\nMother:\nWife: Eliza Davis\nBorn: at:\nDied: at:\nBuried: at:\nFather:\nMother:\nChildren:\nName: Alice Spell\nBorn: 18 Apr 1844 at: , , La\nDied: 31 Oct 1934 at: Hermleigh, Scurry Co, Tx\nBuried: at:\nSpouses: Andrew Jackson Caffey\nRevised: 06-Jun-15 12:08 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam11559.htm",
+   "archive": null,
+   "people": [
+    "P-WSPELL",
+    "P-EDAVIS",
+    "P-ALICE"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RW-DAVIS",
+   "title": "EilandFamily (RootsWeb): Billie Leroy Davis Family",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": null,
+   "date": "RootsWeb family page",
+   "place": null,
+   "excerpt": "Wife: Jymay Marie Leach. Father: John S. Leach. Mother: Ora Bell Caffey.",
+   "text": "Billie Leroy Davis Family\nEilandFamily\nBillie Leroy Davis Family\nHusband: Billie Leroy Davis\nBorn: at:\nMarried: at:\nDied: at:\nBuried: at:\nFather: Walter Davis\nMother: Sarah Davis\nWife: Jymay Marie Leach\nBorn: at:\nDied: at:\nBuried: at:\nFather: John S. Leach\nMother: Ora Bell Caffey\nChildren:\nName: John Patrick Davis\nBorn: at:\nDied: at:\nBuried: at:\nRevised: 06-Jun-15 12:08 PM\n| Home | Surname List |\n| Search this site |",
+   "url": "https://freepages.rootsweb.com/~eilandfamily/genealogy/html/fam14078.htm",
+   "archive": null,
+   "people": [
+    "P-JYMAY",
+    "P-JOHN",
+    "P-ORA"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-MYRTLE",
+   "title": "Myrtle Mae Kepley Caffey obituary (Cheyenne Star, 1971), Strong City Cemetery page",
+   "type": "Obituary",
+   "sourceType": "obituary transcription",
+   "year": "1971",
+   "date": "Jan 1971 (Cheyenne Star)",
+   "place": "Strong City, Oklahoma",
+   "excerpt": "\"Myrtle was a pioneer of Roger Mills County which she and her husband helped develop.\" Born December 4, 1882 in Bolivar, Polk County, Missouri, to Robert P. and Elizabeth Kepley.",
+   "text": "Myrtle Mae Kepley Caffey obituary (Cheyenne Star, 1971), as summarized in the Phase 1 research notes:\n\n- Born December 4, 1882 in Bolivar, Polk County, Missouri, to Robert P. and Elizabeth Kepley.\n- Died January 17, 1971 at Community Hospital, Elk City, Oklahoma, age 88.\n- Buried in Strong City Cemetery.\n- Charter member of the Cheyenne Rebekah Lodge for 69 years.\n- \"Myrtle was a pioneer of Roger Mills County which she and her husband helped develop.\"\n- Funeral at the Baptist Church, Strong City, Jan 19, 1971.\n- Survivors named include \"Ora Bell Leach of Hollis\", son-in-law \"John Leach\", and grandchildren \"Fred and Robert Leach\".\n\n(The full transcription was summarized rather than saved during research.)",
+   "url": "https://www.okcemeteries.net/rogermills/strongcity/caffeymmk.htm",
+   "archive": null,
+   "people": [
+    "P-MYRTLE",
+    "P-JIM",
+    "P-ORA",
+    "P-JOHN",
+    "P-RPK",
+    "P-EW",
+    "P-FRED",
+    "P-ROBERT"
+   ],
+   "lead": false,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-JIM-OBIT",
+   "title": "Andrew Jackson \"Jim\" Caffey obituary (Cheyenne Star, 1950), Strong City Cemetery page",
+   "type": "Obituary",
+   "sourceType": "obituary transcription",
+   "year": "1950",
+   "date": "Apr 1950 (Cheyenne Star)",
+   "place": "Strong City, Oklahoma",
+   "excerpt": "Jim Caffey, a pioneer resident of Roger Mills County, passed away at his home near Strong City, Sunday, April 23, 1950 after an illness that lingered during the past 4 1/2 years.",
+   "text": "Andrew Jackson \"Jim\" Caffey Obit\nAndrew Jackson \"Jim\" Caffey\n© Cheyenne Star\nSubmitted by: Wanda Purcell\nJim Caffey, a pioneer resident of Roger Mills County, passed away at his\nhome near Strong City, Sunday, April 23, 1950 after an illness that\nlingered during the past 4 1/2 years.\nFuneral services for the deceased\nwere conducted from the Strong City church Tuesday afternoon with Rev.\nE. E. Hastey delivering the sermon.\nCommittal was in the Strong City\ncemetery, Strong City, Roger Mills County under the direction of the\nScroggins Funeral Home of Cheyenne.\nMr. Caffey came to Roger Mills County in 1892 and had resided in this\ncounty most of the time since.\nAndrew Jackson Caffey was born August 3, 1868 in the state of Louisiana\nand died at his home near Strong City April 23, 1950.\nOn December 8, 1904\nhe was married to Myrtle Kepley. To this union three children were born.\nOne son preceded him in death.\nHis wife and two daughters survive. They\nare Mrs. John Horstkeotter of Hammon, Oklahoma; and Mrs. Johnny Leach of Strong\nCity, Oklahoma.\n| Strong City Cemetery | | Roger Mills County Cemetery Page | | Home |",
+   "url": "https://okcemeteries.net/rogermills/strongcity/caffeyaj.htm",
+   "archive": null,
+   "people": [
+    "P-JIM",
+    "P-MYRTLE",
+    "P-ETHEL",
+    "P-ORA"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-SC-CEM",
+   "title": "Strong City Cemetery, Roger Mills County, Oklahoma (okcemeteries.net transcription)",
+   "type": "Cemetery",
+   "sourceType": "cemetery transcription",
+   "year": null,
+   "date": "Cemetery transcription",
+   "place": "Strong City Cemetery, Roger Mills Co., OK",
+   "excerpt": "CAFFEY, Myrtle Mae Kepley 04 Dec 1882 - 17 Jan 1971. LEACH, Fred Spencer 28 Jan 1940 - 18 Mar 2000. LEACH, John S. 09 Jun 1921 - 02 Apr 1984.",
+   "text": "Strong City Cemetery listings for the Caffey, Horstkoetter and Leach families:\n\nJames Mark \"Jim\"\nJames \"Jimmy\" Dean\nCAFFEY\nAndrew Jackson \"Jim\"\nCAFFEY\nCAFFEY\nCAFFEY\nCAFFEY\nCAFFEY\nJohn Durham\nCAFFEY\nMyrtle Mae Kepley\nJim Joshua\nDoris Myrtle Hitt\nMyrtle Maude Minor\nMyrtle Laua Hayden\nJames Albert \"Jim\"\nHorstkoetter\nEthel A. Caffey\nHorstkoetter\nLEACH\nFred Spencer\nLEACH\nJohn S.\nCarrie Ethel Champlin\nEthel M. Bowles",
+   "url": "https://okcemeteries.net/rogermills/strongcity/strongcity.htm",
+   "archive": null,
+   "people": [
+    "P-JIM",
+    "P-MYRTLE",
+    "P-INFANT",
+    "P-ETHEL",
+    "P-JDC",
+    "P-FRED",
+    "P-JOHN"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-SC-CEM2",
+   "title": "Strong City cemetery listing, Roger Mills County Genealogy (OKGenWeb)",
+   "type": "Cemetery",
+   "sourceType": "cemetery transcription",
+   "year": null,
+   "date": "Cemetery listing",
+   "place": "Strong City Cemetery, Roger Mills Co., OK",
+   "excerpt": "LEACH, John S. 09JUN1921 - 04-02-1984 Hus of Ora Belle Vet WW II / LEACH, Fred Spencer 28JAN1940 - 18MAR2000 Son of John & Ora Bell",
+   "text": "Strong City Cemetery listings for the Caffey, Horstkoetter and Leach families:\n\nIn 1914 a plot of land was set aside for the Strong City Cemetery. On October 9, 1923 a deed was given by F.E. and Mollie L. HERRING making this plot forever a cemetery. On April 23, 1941 Andy C. and Lula M. PRESTRIDGE sold, to the Cemetery Board, a tract of land directly east of the first part to be used as an addition. Some of the earlier board members were: W.M. CRABB, W..M. BROOKS, D.N. HUNT, Mrs. John CAFFEY, H.V. JOBE, J.A. RAGAN, William H. ANDERSON, Guy MCCLELLAN, Delphia BURNS, Paul HUNT and Teresa HENSLEY, The present board is Earl ARCHER, Nelda DAVIS and Alene ROBINSON.\nALLEN, James Mark “Jim” 11OCT1960 – 06NOV1980 Son of Raymond and Frances HENDERSHOT ALLEN\nBRUTON, Jimmy Dean 06JUN1959 – 14MAY1993 U.S. Navy\nCAFFEY, Andrew JACKSON “Jim” 03AUG1868 – 23APR1950\nCAFFEY, Baby No date – No date Son of Jim and Myrtle\nCAFFEY, Elizabeth “Lizzie” Born 1873 – Died 1949 w/o John Durham Caffey\nCAFFEY, Jessie 1989 – 1900 Son of John and Elizabeth\nCAFFEY, John D. 1858 – 1934\nCAFFEY, Myrtle Mae Kepley 04DEC1882 – 17JAN1971 Wife of Jim\nCAFFEY, Paulyne 1901 – 1918 Dau of John and Elizabeth\nCOFER, Jim Joshua 01APR1890 – 09MAR1961 Pvt. 158 Inf. Co. K WW I\nDONALDSON, Myrtle Maude Minor 17NOV1906 – 20JAN1995\nDONALDSON, R. L. “Bob” 11JUL1896 – 26OCT1981 Hus of Myrtle Minor\nDONALDSON, Robert E. L. 19JAN1921 – 08JAN1952 Son of Bob and Myrtle Lt. Air Force WW II\nGOODE, Jessie Luther 31OCT1884 – 03JAN1959 Hus of Myrtle\nGOODE, Myrtle Laua HAYDEN 22NOV1894 – 27DEC1961\nGOODE, Rexford F. 1918 – 1986 Son of Luther and Myrtle\nHENDERSHOT, James Albert “Jim” 01SEP1922 – 29APR1991 Hus of Dora U.S. Army WW II\nHORSTKOETTER, Ethel A. CAFFEY 24OCT1909 – 29SEP1975 Wife of John\nHORSTKOETTER, John 28DEC1902 – 11MAY1992\nHUNT, Baby 1933 – 1933 Dau of Judson and Ethel\nLEACH, Fred Spencer 28JAN1940 – 18MAR2000 Son of John & Ora Bell\nLEACH, John S. 09JUN1921 – 04-02-1984 Hus of Ora Belle Vet WW II\nUNDERWOOD, Ethel M. 1883 – 1970 Wife of George\nUNDERWOOD, Orval L. 1916 – 1934 Son of George and Ethel\nVANKIRK, Edward F. 1861 – 1933 Father of Ethel ROBINSON",
+   "url": "https://okrogerm.org/cemeteries/strongcity/",
+   "archive": null,
+   "people": [
+    "P-JIM",
+    "P-MYRTLE",
+    "P-INFANT",
+    "P-ETHEL",
+    "P-JDC",
+    "P-FRED",
+    "P-JOHN"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-WT-ORA",
+   "title": "WikiTree: Ora Bell (Caffey) Leach (1920-2011), Caffey-224",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled genealogy",
+   "year": "2011",
+   "date": "WikiTree profile",
+   "place": "Strong City / Wellston, Oklahoma",
+   "excerpt": "Ora Bell (Caffey) Leach (1920-2011); died Nov 8, 2011, Wellston, Lincoln County, Oklahoma.",
+   "text": "WikiTree profile Caffey-224: Ora Bell (Caffey) Leach (1920-2011).\n\nBorn Dec 3, 1920, Strong City, Roger Mills County, Oklahoma. Died Nov 8, 2011, Wellston, Lincoln County, Oklahoma. WikiTree calls her husband \"John Spencer Leach\" (John's middle name is not confirmed by a primary record).",
+   "url": "https://www.wikitree.com/wiki/Caffey-224",
+   "archive": null,
+   "people": [
+    "P-ORA",
+    "P-JOHN"
+   ],
+   "lead": false,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-MD-ORA",
+   "title": "Martin-Dugger Funeral Home: Obituary information for Ora Bell Leach (Dec 3, 1920 - Nov 8, 2011)",
+   "type": "Obituary",
+   "sourceType": "funeral home record (dates only; obituary text not rendered)",
+   "year": "2011",
+   "date": "Nov 8, 2011",
+   "place": "Oklahoma",
+   "excerpt": "Official Obituary of Ora Bell Leach, December 3, 1920 - November 8, 2011",
+   "text": "Martin-Dugger Funeral Home and Cremation Services: Official Obituary of Ora Bell Leach, December 3, 1920 - November 8, 2011.\n\nOnly the dates were rendered when the page was read; the obituary text itself was not available. If the family has a copy of Ora's obituary, it can be added here.",
+   "url": "https://www.martin-duggerfuneralhome.com/obituaries/Ora-Bell-Leach?obId=687947",
+   "archive": null,
+   "people": [
+    "P-ORA"
+   ],
+   "lead": false,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-FAG-ORA",
+   "title": "Find a Grave memorial 102823291, Ora Bell Leach (cited by WikiTree; returned 403 to our fetch, not read directly)",
+   "type": "Cemetery",
+   "sourceType": "memorial (not directly read)",
+   "year": "2011",
+   "date": "Find a Grave memorial",
+   "place": null,
+   "excerpt": "Find a Grave memorial 102823291, Ora Bell Leach (cited by WikiTree; not read directly).",
+   "text": "Find a Grave memorial 102823291 for Ora Bell Leach, cited by WikiTree. The page could not be read during research, so no burial details are taken from it.",
+   "url": "https://www.findagrave.com/memorial/102823291/ora-bell-leach",
+   "archive": null,
+   "people": [
+    "P-ORA"
+   ],
+   "lead": false,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-MARR-G",
+   "title": "Roger Mills County Marriages, Grooms \"L\" (OKGenWeb)",
+   "type": "Marriage",
+   "sourceType": "marriage index",
+   "year": "1939",
+   "date": "County marriage index",
+   "place": "Roger Mills County, Oklahoma",
+   "excerpt": "LEACH, John S. & CAFFEY, Ora Bell - 1939",
+   "text": "Roger Mills County marriage index entries:\n\nLEACH, Fredie O. & PRICE, Maggie – 1900\nLEACH, John S. & CAFFEY, Ora Bell – 1939",
+   "url": "https://okrogerm.org/marriages/grooms/l/",
+   "archive": null,
+   "people": [
+    "P-JOHN",
+    "P-ORA"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-MARR-GC",
+   "title": "Roger Mills County Marriages, Grooms \"C\" (OKGenWeb)",
+   "type": "Marriage",
+   "sourceType": "marriage index",
+   "year": "1904",
+   "date": "County marriage index",
+   "place": "Roger Mills County, Oklahoma",
+   "excerpt": "CAFFEY, James J. & KEPLEY, Myrtle - 1904",
+   "text": "Roger Mills County marriage index entries:\n\nCAFFEY, A. J. & YELL, Luetty – 1900\nCAFFEY, J. R. & HUTTON, Lorena W. – 1894\nCAFFEY, James J. & KEPLEY, Myrtle – 1904\nCALDER, Dwight & LEACH, Anna – 1912",
+   "url": "https://okrogerm.org/marriages/grooms/c/",
+   "archive": null,
+   "people": [
+    "P-JIM",
+    "P-MYRTLE"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-MARR-B",
+   "title": "Roger Mills County Marriages, Brides \"C\" (OKGenWeb)",
+   "type": "Marriage",
+   "sourceType": "marriage index",
+   "year": "1939",
+   "date": "County marriage index",
+   "place": "Roger Mills County, Oklahoma",
+   "excerpt": "CAFFEY, Ora Bell & LEACH, John S. - 1939",
+   "text": "Roger Mills County marriage index entries:\n\nCAFFEY, Ethel & HORSTKOETTER, John H. – 1928\nCAFFEY, Ora Bell & LEACH, John S. – 1939\nCAFFEY, Viola & SING, James – 1911",
+   "url": "https://okrogerm.org/marriages/brides/c-2/",
+   "archive": null,
+   "people": [
+    "P-ORA",
+    "P-JOHN",
+    "P-ETHEL"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-MARR-K",
+   "title": "Roger Mills County Marriages, Brides \"K\" (OKGenWeb)",
+   "type": "Marriage",
+   "sourceType": "marriage index",
+   "year": "1904",
+   "date": "County marriage index",
+   "place": "Roger Mills County, Oklahoma",
+   "excerpt": "KEPLEY, Myrtle & CAFFEY, James J. - 1904",
+   "text": "Roger Mills County marriage index entries:\n\nKEPLEY, Eula & VIAN, Ben – 1915\nKEPLEY, Myrtle & CAFFEY, James J. – 1904",
+   "url": "https://okrogerm.org/marriages/brides/k-2/",
+   "archive": null,
+   "people": [
+    "P-MYRTLE",
+    "P-JIM"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-BLOG",
+   "title": "Who is my granddaddy? blog (Jim Lee Anderson): \"MEMORIAL DAY IN STRONG CITY\", May 28, 2012",
+   "type": "Personal Note",
+   "sourceType": "family memoir blog",
+   "year": "2012",
+   "date": "May 28, 2012",
+   "place": "Strong City, Oklahoma",
+   "excerpt": "Each time I went to Strong City on Memorial Day I was surprised to find our family graves (Guernseys and Andersons) already decorated with flowers and American flags for our veteran kinsfolk.",
+   "text": "\"MEMORIAL DAY IN STRONG CITY\", posted May 28, 2012 by whoismygrandaddy.\n\nEach time I went to Strong City on Memorial Day I was surprised to find our family graves (Guernseys and Andersons) already decorated with flowers and American flags for our veteran kinsfolk. It was a few years ago I discovered who the nice ...\n\nPer the Phase 1 research notes, the post goes on to identify Ora Bell, and records a story from her family: at \"one small country cemetery, where her grandfather was buried, she could not find his stone, so she just decorated every grave there\". Per Nelda Davis (quoted in the blog), Ora Bell \"had placed three stones for persons who did not have a marker.\" A photo is captioned \"Ora Bells family grave stones\".",
+   "url": "https://whoismygranddaddy.com/2012/05/28/memorial-day-in-strong-city/",
+   "archive": null,
+   "people": [
+    "P-ORA"
+   ],
+   "lead": false,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-FRED",
+   "title": "FindGrave.org: Fred Spencer Leach (1940-2000), Strong City Cemetery",
+   "type": "Cemetery",
+   "sourceType": "grave record",
+   "year": "2000",
+   "date": "Grave record",
+   "place": "Strong City Cemetery, Oklahoma",
+   "excerpt": "Fred Spencer Leach is recorded as buried at Strong City Cemetery in Cheyenne, Oklahoma. Military branch: US NAVY. Birth: Jan 28 1940. Death: Mar 18 2000.",
+   "text": "Fred Spencer Leach (1940 - 2000) - Strong City Cemetery | Find Grave Records\nMilitary Grave Search\nFind a Military Grave\nOklahoma Graves\nCheyenne\nFred Spencer Leach\nFred Spencer Leach\nCheyenne, Oklahoma\nFred Spencer Leach is recorded as buried at Strong City Cemetery in Cheyenne, Oklahoma. Military branch: US NAVY.\nStrong City Cemetery\nCheyenne , OK 73628\nBirth:\nJan 28 1940\nDeath:\nMar 18 2000\nAge:\n60\nBranch:\nUS NAVY\nFred\nLeach\nCheyenne, OK\ntop of page © FindGrave.org 2026 • Search • Privacy Policy • Disclaimer • Contact • ver. p8.2 db",
+   "url": "https://findgrave.org/fred-leach-oklahoma-5697114/",
+   "archive": null,
+   "people": [
+    "P-FRED"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-ROB-OBIT",
+   "title": "Obituary: Mrs. Margaret Louise Robinson (Cheyenne Star, 11 Sep 1968), Roger Mills County Genealogy",
+   "type": "Obituary",
+   "sourceType": "obituary transcription",
+   "year": "1968",
+   "date": "Sep 11, 1968 (Cheyenne Star)",
+   "place": "Cheyenne, Oklahoma",
+   "excerpt": "Survivors are her step-daughters ... a son, John Leach, Hollis; stepsons ...",
+   "text": "Survivors are her step-daughters ... a son, John Leach, Hollis; stepsons ...",
+   "url": "https://okrogerm.org/obituaries/robinson-margaret-louise-leach-3/",
+   "archive": null,
+   "people": [
+    "P-JOHN"
+   ],
+   "lead": true,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-CHEY-L",
+   "title": "Cheyenne Cemetery \"L\" listing (OKGenWeb)",
+   "type": "Cemetery",
+   "sourceType": "cemetery transcription",
+   "year": "1935",
+   "date": "Cemetery listing",
+   "place": "Cheyenne Cemetery, Roger Mills Co., OK",
+   "excerpt": "LEACH, Frederick O. \"Daddy\" 1850 - 1935 / LEACH, Maggie Callahan 02OCT1878 - 11SEP1968 Wife of Frederick O.",
+   "text": "Cheyenne Cemetery \"L\" listing (OKGenWeb):\n\nLEACH, Frederick O. \"Daddy\" 1850 - 1935\nLEACH, Maggie Callahan 02OCT1878 - 11SEP1968 Wife of Frederick O.",
+   "url": "https://okrogerm.org/cemeteries/cheyenne_l/",
+   "archive": null,
+   "people": [],
+   "lead": true,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-CHEY2",
+   "title": "Cheyenne Cemetery, Roger Mills County, Oklahoma (okcemeteries.net, G-L)",
+   "type": "Cemetery",
+   "sourceType": "cemetery transcription",
+   "year": "1968",
+   "date": "Cemetery transcription",
+   "place": "Cheyenne Cemetery, Roger Mills Co., OK",
+   "excerpt": "Leach-Robinson, Margaret Louise \"Maggie\" Callahan 10/2/1878 - 9/11/1968, W of Frederick Leach, W of William Robinson",
+   "text": "Cheyenne Cemetery, Roger Mills County (okcemeteries.net):\n\nLeach-Robinson, Margaret Louise \"Maggie\" Callahan 10/2/1878 - 9/11/1968, W of Frederick Leach, W of William Robinson\nLEACH, Frederick Osburn 9/24/1850 - 5/19/1935",
+   "url": "https://www.okcemeteries.net/rogermills/cheyenne/cheyenne2.htm",
+   "archive": null,
+   "people": [],
+   "lead": true,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-RUN",
+   "title": "Land Runners/Sooners, Cheyenne-Arapaho Land Run (OKGenWeb)",
+   "type": "RootsWeb/Genealogy",
+   "sourceType": "compiled list",
+   "year": "1892",
+   "date": "Land Runners/Sooners list",
+   "place": "Roger Mills County, Oklahoma Territory",
+   "excerpt": "Caffey, Andrew Jackson, Jr., John Durham, Rochelle \"Shell\" ... Leach, F.O.",
+   "text": "Land Runners/Sooners, Cheyenne-Arapaho Land Run (OKGenWeb), family entries:\n\nCaffey, Andrew Jackson, Jr., John Durham, Rochelle “Shell”\nLeach, F.O.",
+   "url": "https://okrogerm.org/land-runners/",
+   "archive": null,
+   "people": [
+    "P-JIM",
+    "P-JDC",
+    "P-SHELL"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-NEWS",
+   "title": "Cheyenne Star / Sunbeam newspaper transcriptions 1901-1918 (OKGenWeb), mentions of F.O. / Fredrick O. Leach",
+   "type": "Historical",
+   "sourceType": "newspaper transcriptions",
+   "year": "1911",
+   "date": "Cheyenne Star / Sunbeam 1901-1918",
+   "place": "Cheyenne, Oklahoma",
+   "excerpt": "Mentions of F.O. / Fredrick O. Leach as a Cheyenne-area homesteader, juror, Mason, township clerk and county assessor (appointed 1911).",
+   "text": "Cheyenne Star / Sunbeam newspaper transcriptions, 1901-1918 (OKGenWeb). Mentions of F.O. / Fredrick O. Leach show him as a Cheyenne-area homesteader, juror, Mason, township clerk and county assessor (appointed 1911). Relevant only to the unconfirmed lead about John S. Leach's parents.",
+   "url": "https://okrogerm.org/newspapers/cheyennestar/chey1904/",
+   "archive": null,
+   "people": [],
+   "lead": true,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-GANTZ",
+   "title": "Gantz Family / Boy Scout Troop #108 photo list, Roger Mills County Genealogy",
+   "type": "Historical",
+   "sourceType": "photo caption transcription",
+   "year": "1934",
+   "date": "Oct 2, 1934",
+   "place": "Scout Circus, Weatherford, Oklahoma",
+   "excerpt": "Second - Bobbie Higgins, Lloyd Martin, J.E. Taylor, Johnny Leach, J.N. Cross, Orval Watson",
+   "text": "Mounted Boy Scout Troop #108 photo list, Scout Circus, Weatherford, Oklahoma, October 2, 1934:\n\nTop Row-John Dunn, Brian Wesner, Jack Drake, Salyer Horton, Mickey Hall, Perry Bradshaw, C.E. Pyatt, Scout Master\nSecond - Bobbie Higgins, Lloyd Martin, J.E. Taylor, Johnny Leach, J.N. Cross, Orval Watson\n...\n\nThe \"Johnny Leach\" listed could be John S. Leach (age 13) but this is not confirmed.",
+   "url": "https://okrogerm.org/biographical-sketches/gantz-family/",
+   "archive": null,
+   "people": [
+    "P-JOHN"
+   ],
+   "lead": true,
+   "provenance": "Cited during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-SHELL",
+   "title": "Obituary: Shell Caffey (Cheyenne Star, 23 Oct 1913), Roger Mills County Genealogy",
+   "type": "Obituary",
+   "sourceType": "obituary transcription",
+   "year": "1913",
+   "date": "Oct 23, 1913 (Cheyenne Star)",
+   "place": "Roger Mills County, Oklahoma",
+   "excerpt": "He leaves a wife and seven children and two brothers, John and Jim Caffey besides his many friends to mourn his loss.",
+   "text": "Caffey, Shell – Roger Mills County Genealogy\nSkip to content\nRoger Mills County Genealogy\nHome Obituaries Cemeteries County Contacts Family Research\nCaffey, Shell\nSep 28, 2015\n—\nin Obituaries\nLast Saturday, the people of this city were shocked by the report that Shell Caffey of Hammon, was at the hotel in an unconscious condition. He was met in the road about two miles east of town by F.E. Coble who lives in the Square top Community. He told Mr. Coble that he was very sick and wanted to get out of the buggy and lay down, but instead of letting him get out of the buggy, he drove him to town. By the time he reached this city, Mt. Caffey was pracically dead.\nDr. Wallace was immediately summoned but to no avail within a few minutes he had passed away. When Mr. Caffey left Hammon early Saturday morning, he was not feeling well and Mrs. Caffey prevailed on him not to attempt the trip, but he insisted on coming on business connected with the Assessor’s office.\nMr. Caffey was among the early settlers in Roger Mills County and has been a resident of this county ever since the opening. And being his long residence has built up a legion of friends who deeply regret to learn of his sudden demise. He was a man who was outspoken, expressing his sentiments at all times in his typical western manner.\nMr. Caffey wsas a member of the I.O.O.F. Lodge at Hammon and always proved himself to be a true and loyal brother.\nThe funeral services were conducted at the Custer Bend Cemetery Sunday by Rev. J.B. McCombs, pastor of the ME Church at this place, after which the members of the Odd Fellows lodge at this place assisted by a number of Hammon brothers conducted the ceremony. Mr. Caffey was 54 years old at the time of his death. He leaves a wife and seven children and two brothers, John and Jim Caffey besides his many friends to mourn his loss.\nCheyenne Star, Cheyenne, OK 23OCT1913\nSearch Whole Site\nSearch Search\nAll Categories Berlin Brides Brookside Cemeteries Cheyenne Cheyenne Star Cremations Day County Brides Day County Grooms Dempsey Grooms Hammon Lone Star Marriages Newspapers Obituaries Old Settlers Schools Silent Home Sunbeam\nHome What’s New Books/Media Cemeteries Marriages Early Schools Newspapers LandRunners/Sooners Family Research Towns Obituaries County Contacts Biographical Sketches Creeks/Rivers Cheyenne Businesses Photos Old Settlers Horse Races Cattle Brands County Facts\nRoger Mills County Genealogy\nSearch Search\nOur Team\nJudy Tracy | County Coordinator\nAaron Lockwood | Webmaster\nDesigned with WordPress\n©2025 OKGenWeb.net",
+   "url": "https://okrogerm.org/obituaries/caffey-shell-2/",
+   "archive": null,
+   "people": [
+    "P-SHELL",
+    "P-JDC",
+    "P-JIM"
+   ],
+   "lead": false,
+   "provenance": "Saved during Phase 1 research, Dec 2026."
+  }
+ ],
+ "stories": [
+  {
+   "year": "1752",
+   "title": "A Maryland birth",
+   "people": [
+    "P-JC7"
+   ],
+   "places": [
+    "PL-CAMBRIDGE"
+   ],
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "text": "John Caffey was born in 1752 (an Alabama archives extract says 1751 or 1752) in Cambridge, Dorchester County, Maryland, on the eastern shore. Five generations later his descendants would be among the Caffeys of Strong City, Oklahoma."
+  },
+  {
+   "year": "1776",
+   "title": "A private in the Maryland Line",
+   "people": [
+    "P-JC7"
+   ],
+   "places": [
+    "PL-CAMBRIDGE"
+   ],
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "text": "On February 23, 1776, John enlisted as a private in Capt. Thomas Woolford's 6th Independent Maryland Company at Cambridge. Tradition says he was wounded at Bunker Hill, fought at Germantown and Monmouth, and later served with the North Carolina militia at Eutaw Springs and at Yorktown."
+  },
+  {
+   "year": "1778",
+   "title": "Marriage to Mary Buchanan",
+   "people": [
+    "P-JC7",
+    "P-MB"
+   ],
+   "places": [
+    "PL-CAMBRIDGE"
+   ],
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "text": "John married Mary Buchanan of Virginia in 1778 at Cambridge, Maryland. After living in Maryland for a while, the family moved to Guilford County, North Carolina; the narrative dates the move to 1795."
+  },
+  {
+   "year": "1817",
+   "title": "North Carolina to Alabama",
+   "people": [
+    "P-JC7",
+    "P-MB",
+    "P-WHC"
+   ],
+   "places": [
+    "PL-GUILFORD",
+    "PL-MONTGOMERY"
+   ],
+   "sources": [
+    "S-RW-JC7"
+   ],
+   "confidence": "probable",
+   "text": "Mary died in 1817 in Guilford County, North Carolina. That year John, then aged 66, left North Carolina with sons to pioneer in newly opened lands in Alabama. In 1825 he was among the old veterans who greeted Lafayette in Montgomery; the reunion was said to be \"truly moving\"."
+  },
+  {
+   "year": "1826",
+   "title": "A planter's family in Lowndesboro",
+   "people": [
+    "P-WHC",
+    "P-MS",
+    "P-AJ"
+   ],
+   "places": [
+    "PL-LOWNDESBORO"
+   ],
+   "sources": [
+    "S-RW-WHC",
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "text": "William Hooper Caffey and Mary (Shellcoat) Shelcott, \"both natives of North Carolina\", had removed to Montgomery County, Alabama. Their son Andrew Jackson Caffey was born August 21, 1826 in Lowndesboro. Hooper died there on December 30, 1836."
+  },
+  {
+   "year": "1865",
+   "title": "Louisiana and Alice Spell",
+   "people": [
+    "P-AJ",
+    "P-ALICE",
+    "P-CAROLINE"
+   ],
+   "places": [
+    "PL-KEATCHIE"
+   ],
+   "sources": [
+    "S-KB",
+    "S-RW-AJ",
+    "S-RW-AJ1"
+   ],
+   "confidence": "verified",
+   "text": "A.J.'s first wife, Caroline Cornelia Graves, died in 1864. On October 17, 1865 he married Alice Spell in Louisiana. Their son Andrew Jackson \"Jim\" Caffey Jr. was born August 3, 1868 in Keatchie, DeSoto Parish, Louisiana."
+  },
+  {
+   "year": "1873",
+   "title": "West to Comanche County, Texas",
+   "people": [
+    "P-JIM",
+    "P-AJ",
+    "P-ALICE"
+   ],
+   "places": [
+    "PL-KEATCHIE",
+    "PL-MERCERSGAP"
+   ],
+   "sources": [
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "text": "Around 1873, when Jim was five, the family moved from Louisiana to Comanche County, Texas, where his father farmed. As a young man Jim worked as a cowboy on the NVN, Turkey Track, Adobe and N Bar N ranches and helped drive herds to the Texas panhandle and to Montana."
+  },
+  {
+   "year": "1892",
+   "title": "The Cheyenne-Arapaho Land Run",
+   "people": [
+    "P-JIM",
+    "P-JDC",
+    "P-SHELL"
+   ],
+   "places": [
+    "PL-STRONGCITY"
+   ],
+   "sources": [
+    "S-KB",
+    "S-RUN",
+    "S-JIM-OBIT"
+   ],
+   "confidence": "verified",
+   "text": "On April 19, 1892, Jim took part in the Cheyenne-Arapaho Land Run and made his claim in Roger Mills County on land between his half-brothers John Durham and Shell, who were already there. His obituary says he \"came to Roger Mills County in 1892 and had resided in this county most of the time since.\""
+  },
+  {
+   "year": "1903",
+   "title": "Jim's trip to Argentina",
+   "people": [
+    "P-JIM"
+   ],
+   "places": [
+    "PL-ARGENTINA"
+   ],
+   "sources": [
+    "S-KB"
+   ],
+   "confidence": "verified",
+   "text": "In 1903-1904 Jim made a trip to South America, into Argentina. It was winter in Oklahoma when he left in early 1903 and winter again when he returned in early 1904."
+  },
+  {
+   "year": "1904",
+   "title": "Jim and Myrtle marry in Cheyenne",
+   "people": [
+    "P-JIM",
+    "P-MYRTLE",
+    "P-RPK"
+   ],
+   "places": [
+    "PL-CHEYENNE",
+    "PL-BOLIVAR"
+   ],
+   "sources": [
+    "S-KB",
+    "S-RW-JIM",
+    "S-MARR-GC"
+   ],
+   "confidence": "verified",
+   "text": "On December 8, 1904, Jim married Myrtle Mae Kepley, who had been born December 4, 1882 in Bolivar, Polk County, Missouri. They developed their homestead, first living in a half-dugout (sod) house and later building a two-room house."
+  },
+  {
+   "year": "1920",
+   "title": "Ora Bell is born in Strong City",
+   "people": [
+    "P-ORA",
+    "P-JIM",
+    "P-MYRTLE",
+    "P-ETHEL"
+   ],
+   "places": [
+    "PL-STRONGCITY"
+   ],
+   "sources": [
+    "S-KB",
+    "S-WT-ORA",
+    "S-RW-JL"
+   ],
+   "confidence": "verified",
+   "text": "Ora Bell Caffey was born December 3, 1920 in Strong City, the youngest daughter of Jim and Myrtle. Her sister Ethel had been born in 1909; a baby brother died in infancy."
+  },
+  {
+   "year": "1939",
+   "title": "John and Ora Bell marry",
+   "people": [
+    "P-JOHN",
+    "P-ORA"
+   ],
+   "places": [
+    "PL-CHEYENNE"
+   ],
+   "sources": [
+    "S-MARR-G",
+    "S-MARR-B",
+    "S-RW-JL"
+   ],
+   "confidence": "verified",
+   "text": "The Roger Mills County marriage index lists \"LEACH, John S. & CAFFEY, Ora Bell - 1939\". John had been born June 9, 1921. Their children were Fred Spencer, Jymay Marie and Robert Andrew."
+  },
+  {
+   "year": "1941",
+   "title": "A World War II veteran",
+   "people": [
+    "P-JOHN",
+    "P-FRED"
+   ],
+   "places": [
+    "PL-STRONGCITY"
+   ],
+   "sources": [
+    "S-SC-CEM2",
+    "S-FRED"
+   ],
+   "confidence": "verified",
+   "text": "John's stone in Strong City Cemetery reads \"Hus of Ora Belle Vet WW II\". His son Fred Spencer Leach later served in the US Navy."
+  },
+  {
+   "year": "1950",
+   "title": "Jim Caffey dies at home",
+   "people": [
+    "P-JIM",
+    "P-ORA",
+    "P-MYRTLE"
+   ],
+   "places": [
+    "PL-STRONGCITY"
+   ],
+   "sources": [
+    "S-JIM-OBIT"
+   ],
+   "confidence": "verified",
+   "text": "Jim died at his home near Strong City on April 23, 1950, after an illness of 4 1/2 years. His obituary names his surviving daughters, including \"Mrs. Johnny Leach of Strong City\"."
+  },
+  {
+   "year": "1984",
+   "title": "John S. Leach",
+   "people": [
+    "P-JOHN"
+   ],
+   "places": [
+    "PL-STRONGCITY"
+   ],
+   "sources": [
+    "S-SC-CEM2",
+    "S-RW-JL"
+   ],
+   "confidence": "verified",
+   "text": "John S. Leach died April 2, 1984 and is buried in Strong City Cemetery. A RootsWeb family page notes he was \"Sheriff in Cheyenne, Ok, at one time.\""
+  },
+  {
+   "year": "2011",
+   "title": "Ora Bell remembered",
+   "people": [
+    "P-ORA"
+   ],
+   "places": [
+    "PL-WELLSTON",
+    "PL-STRONGCITY"
+   ],
+   "sources": [
+    "S-MD-ORA",
+    "S-WT-ORA",
+    "S-BLOG"
+   ],
+   "confidence": "verified",
+   "text": "Ora Bell (Caffey) Leach died November 8, 2011 in Wellston, Lincoln County, Oklahoma. A 2012 blog recalls how she decorated family graves at Strong City every Memorial Day, and tells of one small country cemetery where, unable to find her grandfather's stone, \"she just decorated every grave there\"."
+  }
+ ],
+ "leads": [
+  {
+   "id": "U-FO",
+   "title": "Possible parents of John S. Leach: Frederick Osburn \"F.O.\" Leach (1850-1935) and Margaret Louise \"Maggie\" (Price/Callahan) Leach Robinson (1878-1968)",
+   "confidence": "uncertain",
+   "evidence_for": [
+    "Margaret's 1968 obituary: 'preceded in death by both husbands, her first husband, F.O. Leach, in 1935 ... Survivors are her step-daughters ... a son, John Leach, Hollis; stepsons ...'",
+    "Myrtle Caffey's 1971 obituary lists 'Ora Bell Leach of Hollis' and son-in-law 'John Leach', so Ora's husband John lived in Hollis in 1971.",
+    "Cheyenne Cemetery: 'LEACH, Frederick Osburn 9/24/1850 - 5/19/1935' and 'Leach-Robinson, Margaret Louise \"Maggie\" Callahan 10/2/1878 - 9/11/1968, W of Frederick Leach, W of William Robinson'.",
+    "Roger Mills marriage index: 'LEACH, Fredie O. & PRICE, Maggie - 1900'.",
+    "F.O. Leach is on the OKGenWeb Cheyenne-Arapaho Land Run list; Cheyenne Star items 1901-1918 show him as a Cheyenne-area homesteader, juror, Mason, township clerk and county assessor (appointed 1911).",
+    "Son named 'Fred Spencer' could echo Frederick (speculation only)."
+   ],
+   "evidence_against_or_missing": [
+    "No record read names John S. Leach (1921-1984) as the Hollis 'John Leach', or names his parents.",
+    "F.O. would have been about 70 when John was born in 1921; possible but late.",
+    "Maggie's name differs across sources (Price in the 1900 marriage index; Callahan on the cemetery listing)."
+   ],
+   "sources": [
+    "S-ROB-OBIT",
+    "S-CHEY-L",
+    "S-CHEY2",
+    "S-MARR-G",
+    "S-RUN",
+    "S-NEWS",
+    "S-MYRTLE"
+   ],
+   "next_steps": [
+    "John S. Leach's 1984 obituary or death certificate (parents' names)",
+    "1930/1940 census household of F.O. and Maggie Leach",
+    "Ask Robert"
+   ]
+  },
+  {
+   "id": "U-CAFFEY-DEEP",
+   "title": "Caffey generations 8-10 (John abt 1729, Michael abt 1690, John the Ulster linen merchant)",
+   "confidence": "uncertain",
+   "detail": "RootsWeb chain conflicts with the Alabama Archives statement that the Revolutionary soldier John Caffey was 'son of Michael and Mary (Hooper) Caffey ... grandson of John Caffey, a linen merchant of Ulster'.",
+   "sources": [
+    "S-RW-JC7",
+    "S-RW-JC8",
+    "S-RW-MC",
+    "S-RW-JC10"
+   ]
+  },
+  {
+   "id": "U-AJ-DEATH",
+   "title": "A.J. Caffey death day: May 14, 1905 (Max's note) vs Apr 14, 1905 (RootsWeb)",
+   "confidence": "unresolved",
+   "sources": [
+    "S-KB",
+    "S-RW-AJ"
+   ]
+  },
+  {
+   "id": "U-JOHNNY-1934",
+   "title": "'Johnny Leach' listed in Cheyenne's Mounted Boy Scout Troop #108 photo, Oct 2, 1934",
+   "confidence": "uncertain",
+   "detail": "Could be John S. (age 13) but not confirmed.",
+   "sources": [
+    "S-GANTZ"
+   ]
+  },
+  {
+   "id": "U-NOT-SAME",
+   "title": "Do not merge: WikiTree Leach-6355 'John Spencer Leach (1823-1916)' of Lanark, Ontario; and the 1951 Oklahoma court case 'Johnnie Leach' of Catoosa (father Ray Leach)",
+   "confidence": "different people",
+   "sources": []
+  }
+ ],
+ "gaps": [
+  "John S. Leach's birthplace and parents (is F.O. Leach his father?)",
+  "John's middle name (Spencer?) and his WW II service details",
+  "Ora Bell's burial place confirmation and her obituary text",
+  "Robert's birth date/place and his military service",
+  "Confirm whether 'his sister' is Jymay (Leach) Davis",
+  "Any Leach-side family Bible, obituaries, or photos the family holds"
+ ],
+ "summary": {
+  "title": "The Leach & Caffey Family",
+  "subtitle": "From Colonial Maryland & the 1892 Land Run to Oklahoma",
+  "chapters": [
+   {
+    "id": "intro",
+    "title": "Introduction & How to Use This Archive",
+    "blocks": [
+     "This archive traces one line of the Leach family: Max Leach, his father Robert, and Robert's parents, John S. Leach and Ora Bell Caffey. From Ora Bell it follows the Caffey family back through Louisiana, Texas, Alabama and North Carolina to colonial Maryland, and the Kepley family back to Missouri.",
+     "Use the tabs at the bottom to move between five views. **Tree** shows the ancestors as a fan chart; click any name to open that person's card, with their story, family, sources and notes. **Artifacts** collects the records behind the tree. **Timeline** lays out the story in order. **Places** maps where the family lived. **Summary** is this chapter-by-chapter history.",
+     "Every fact here comes from a cited record. A solid **Verified** badge marks facts supported by family records, obituaries or county indexes. A lighter **Probable** badge marks links that rest on compiled genealogies only. **Unconfirmed leads** are kept apart, in the Research Leads panel and in each person's Notes tab, and are never shown as proven.",
+     "Living relatives appear by name and family relationship only, with no dates or personal details.",
+     "**After Christmas.** Max has paper records, stories and pictures that are not yet digitized. When they are scanned, they can be added to data.json as new artifacts, photos and stories, and will appear in the gallery, on person cards and in the timeline. Answers from Robert and his sister can fill the open questions in the last chapter."
+    ]
+   },
+   {
+    "id": "john-ora",
+    "title": "John S. Leach & Ora Bell Caffey",
+    "blocks": [
+     "John S. Leach was born June 9, 1921.[^S-RW-JL][^S-SC-CEM2] Ora Bell Caffey was born December 3, 1920 in Strong City, Roger Mills County, Oklahoma.[^S-KB][^S-WT-ORA] They married in 1939; the county marriage index lists \"LEACH, John S. & CAFFEY, Ora Bell - 1939\".[^S-MARR-G][^S-MARR-B]",
+     "John was a World War II veteran. His stone in Strong City Cemetery reads \"LEACH, John S. 09JUN1921 - 04-02-1984 Hus of Ora Belle Vet WW II\".[^S-SC-CEM2] A RootsWeb family page adds that he was \"Sheriff in Cheyenne, Ok, at one time\".[^S-RW-JL] He was called Johnny: Jim Caffey's 1950 obituary names a daughter as \"Mrs. Johnny Leach of Strong City\".[^S-JIM-OBIT]",
+     "John and Ora Bell had three children: Fred Spencer Leach (1940-2000), who served in the US Navy and is buried at Strong City; Jymay Marie (Leach) Davis; and Robert Andrew Leach.[^S-RW-JL][^S-FRED][^S-SC-CEM2] Robert married Carol Ann \"Rusty\" Smith on November 21, 1969, and they had two children, Jennifer Joan and Max Andrew.[^S-CAROL]",
+     "Ora lived in Strong City in 1950 and in Hollis in 1971, when her mother's obituary listed \"Ora Bell Leach of Hollis\".[^S-JIM-OBIT][^S-MYRTLE] She died November 8, 2011 in Wellston, Lincoln County, Oklahoma.[^S-MD-ORA][^S-WT-ORA] A Strong City cousin's 2012 blog remembers her decorating family graves every Memorial Day.[^S-BLOG]",
+     "**The open trail for John's parents.** No record read so far names John's parents or birthplace; the RootsWeb page leaves both blank.[^S-RW-JL] One unconfirmed lead is described in the last chapter. John's 1984 obituary or death certificate would likely settle it."
+    ]
+   },
+   {
+    "id": "caffey",
+    "title": "The Caffey Line: Maryland to the 1892 Cheyenne-Arapaho Land Run",
+    "blocks": [
+     "Ora Bell's father was Andrew Jackson \"Jim\" Caffey Jr., born August 3, 1868 in Keatchie, DeSoto Parish, Louisiana.[^S-KB][^S-RW-JIM] Around 1873, at age five, he moved with his family to Comanche County, Texas. He worked as a cowboy on several ranches and helped drive cattle to the Texas panhandle and herds to Montana.[^S-KB]",
+     "On April 19, 1892, Jim made the Cheyenne-Arapaho Land Run.[^S-KB] His half-brothers John Durham and Shell were already in the territory, and Jim made his claim on land between them. The OKGenWeb list of land runners names \"Caffey, Andrew Jackson, Jr., John Durham, Rochelle 'Shell'\".[^S-RUN] In 1903-1904 he made a trip to Argentina.[^S-KB]",
+     "Jim married Myrtle Mae Kepley on December 8, 1904 in Cheyenne.[^S-KB][^S-MARR-GC] They developed their homestead, first living in a half-dugout (sod) house and later building a two-room house.[^S-KB] Their children were a son who died in infancy, Ethel Alice (1909-1975), and Ora Bell.[^S-RW-JIM] Jim died at home near Strong City on April 23, 1950.[^S-JIM-OBIT]",
+     "Jim's parents were Andrew Jackson Caffey, born August 21, 1826 in Lowndesboro, Alabama, and Alice Spell, born April 18, 1844 in Louisiana, who married on October 17, 1865.[^S-KB] A.J. farmed in Comanche County, Texas, died in 1905 in Brownwood, and is buried in Caffey Cemetery at Mercer's Gap. Alice died October 31, 1934 in Hermleigh, Texas.[^S-KB][^S-RW-AJ]",
+     "Going further back, a compiled RootsWeb genealogy names A.J.'s parents as William Hooper Caffey (1793-1836), born in Rockingham, Guilford County, North Carolina, and Mary (Shellcoat) Shelcott, and Hooper's parents as the Revolutionary soldier John Caffey (born 1752, Cambridge, Maryland) and Mary Buchanan.[^S-RW-WHC][^S-RW-JC7] These links are marked Probable because no record image was read. John enlisted as a private in Capt. Thomas Woolford's 6th Independent Maryland Company on February 23, 1776.[^S-RW-JC7]"
+    ]
+   },
+   {
+    "id": "kepley",
+    "title": "The Kepley Line: Missouri to Roger Mills County",
+    "blocks": [
+     "Myrtle's father was Robert Preston Kepley, born March 2, 1859 in Polk County, Missouri. He married Elizabeth Williams there in 1882.[^S-RW-KEP] Myrtle was born December 4, 1882 in Bolivar, Polk County, Missouri, \"to Robert P. and Elizabeth Kepley\".[^S-MYRTLE]",
+     "Robert moved from Missouri to Texas in 1889, then in 1894 to Allen, Oklahoma, and later homesteaded near Strong City, Roger Mills County. He was a charter member of the Odd Fellows lodge in Cheyenne. He died at his home in Elk City on October 18, 1961, aged 102, and was buried in Kiowa Cemetery, south of Hammon.[^S-RW-KEP] Elizabeth died January 20, 1908.[^S-RW-KEP]",
+     "Myrtle died January 17, 1971 in Elk City. Her obituary calls her \"a pioneer of Roger Mills County which she and her husband helped develop.\"[^S-MYRTLE] The Kepley link is marked Probable because it rests on RootsWeb's transcription of Robert's obituary together with Myrtle's obituary."
+    ]
+   },
+   {
+    "id": "questions",
+    "title": "Open Questions for the Family & Unconfirmed Research Leads",
+    "blocks": [
+     "These questions are for Robert, his sister, and anyone who holds family papers:",
+     {
+      "list": [
+       "John S. Leach's birthplace and parents (is F.O. Leach his father?)",
+       "John's middle name (Spencer?) and his WW II service details",
+       "Ora Bell's burial place confirmation and her obituary text",
+       "Robert's birth date/place and his military service",
+       "Confirm whether 'his sister' is Jymay (Leach) Davis",
+       "Any Leach-side family Bible, obituaries, or photos the family holds"
+      ]
+     },
+     "**Unconfirmed leads** (not part of the proven tree):",
+     {
+      "leads": true
+     },
+     "Date discrepancy: Max's family note gives A.J. Caffey's death as May 14, 1905, while RootsWeb gives April 14, 1905. The year is certain; the day is not.[^S-KB][^S-RW-AJ]"
+    ]
+   }
+  ]
+ }
+}
