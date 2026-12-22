@@ -1,3 +1,6 @@
+# NOTE (Dec 22, 2026): data.json was updated directly to add Max's mother's side (Carol Ann (Smith) Leach,
+# Robert Aloicious Cornelius Smith, Florence Pearl (Schroeder) Smith). Re-running this script would overwrite
+# those additions, so update data.json by hand or port the changes here first.
 # Builds /workspace/family-tree-site/data.json from the verified Phase 1 research.
 # Re-run after editing:  python3 build_data.py
 # Privacy: anyone living (or living status unknown) keeps ONLY name + family links.

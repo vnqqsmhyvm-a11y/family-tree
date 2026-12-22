@@ -1,6 +1,6 @@
 {
  "meta": {
-  "title": "Leach & Caffey Family Tree",
+  "title": "Leach Family Tree",
   "root": "P-MAX",
   "generated": "2026-12-22",
   "privacy": "Living relatives (and relatives whose living status is unknown) appear by name and family relationship only.",
@@ -26,6 +26,12 @@
   },
   "collateral": {
    "label": "Family members"
+  },
+  "smith": {
+   "label": "Smith (Carol's father)"
+  },
+  "schroeder": {
+   "label": "Schroeder (Carol's mother)"
   }
  },
  "fan": {
@@ -45,18 +51,16 @@
    "42": "P-WSPELL",
    "43": "P-EDAVIS",
    "80": "P-JC7",
-   "81": "P-MB"
+   "81": "P-MB",
+   "3": "P-CAROL",
+   "6": "P-RACS",
+   "7": "P-FPS"
   },
   "leadSlots": {
    "160": "P-JC8",
    "161": "P-SOPHIA"
   },
-  "unknownSlots": {
-   "8": "Parents of John S. Leach unknown",
-   "9": "Parents of John S. Leach unknown",
-   "6": "Max's mother's line (not traced)",
-   "7": "Max's mother's line (not traced)"
-  }
+  "unknownSlots": {}
  },
  "people": [
   {
@@ -1429,15 +1433,18 @@
   {
    "id": "P-CAROL",
    "name": "Carol Ann \"Rusty\" (Smith) Leach",
-   "short": "Carol Ann \"Rusty\" (Smith) Leach",
+   "short": "Carol \"Rusty\" Leach",
    "generation": 2,
    "relation": "mother",
-   "branch": "collateral",
+   "branch": "smith",
    "living": false,
    "confidence": "verified",
    "inMainTree": true,
-   "ancestor": false,
-   "parents": [],
+   "ancestor": true,
+   "parents": [
+    "P-RACS",
+    "P-FPS"
+   ],
    "spouses": [
     "P-ROBERT"
    ],
@@ -1445,16 +1452,22 @@
     "P-MAX",
     "P-JENNIFER"
    ],
-   "bio": "Max's mother and Robert's wife. Carol Ann \"Rusty\" Smith and Robert Andrew Leach were married on November 21, 1969. She died February 3, 2025.",
+   "bio": "Max's mother and Robert's wife. Carol Ann \"Rusty\" Leach was born October 26, 1945 in Summit, New Jersey, to Robert Aloicious Cornelius Smith and Florence Pearl (Schroeder) Smith. She grew up in Michigan and graduated from Grosse Ile High School. Carol Ann Smith and Robert Andrew Leach were married on November 21, 1969, and had two children, Jennifer Joan and Max Andrew. She worked as a licensed practical nurse in the burn center at Hillcrest Medical Center for many years, served as choir director at the Bristow First United Methodist Church, sang in a trio, and began the church's prayer shawl ministry. She died February 3, 2025 and is buried in Bristow City Cemetery.",
    "sources": [
-    "S-CAROL"
+    "S-CAROL",
+    "S-MAX-SMITH",
+    "S-MAX-MOM",
+    "S-BRISTOW-CEM"
    ],
    "notes": [
     "Robert's wife of fifty-five years. Worked as an LPN at Hillcrest Medical Center in the burn center for many years; choir director for a few years at the Bristow First United Methodist Church."
    ],
    "questions": [],
    "events": [
-    "E50"
+    "E51",
+    "E52",
+    "E50",
+    "E53"
    ],
    "birth": {
     "date": "Oct 26, 1945",
@@ -1465,9 +1478,80 @@
     "place": "Bristow, Oklahoma",
     "note": null
    },
-   "burial": null,
+   "burial": "Bristow City Cemetery, Bristow, Creek County, Oklahoma",
    "years": "1945–2025",
    "nickname": "Rusty",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-RACS",
+   "name": "Robert Aloicious Cornelius Smith",
+   "short": "Robert A. C. Smith",
+   "generation": 3,
+   "relation": "maternal grandfather (Carol's father)",
+   "branch": "smith",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [
+    "P-FPS"
+   ],
+   "children": [
+    "P-CAROL"
+   ],
+   "bio": "Max's maternal grandfather and Carol's father. Carol's obituary names her parents as \"Robert Aloicious Cornelius and Florence Pearl Smith\"; Max confirmed that the father's full name was Robert Aloicious Cornelius Smith, with Cornelius as a middle name and Smith as the surname. His birth and death dates, birthplace, and his own parents have not been found in the records read so far.",
+   "sources": [
+    "S-CAROL",
+    "S-MAX-SMITH"
+   ],
+   "notes": [
+    "Spelling: the obituary spells the middle name \"Aloicious\". The usual English spelling is \"Aloysius\"; \"Aloysious\", \"Aloisius\" and \"Aloysuis\" also occur. No other record of this man was found to confirm the spelling, so the obituary spelling is kept.",
+    "The Bristow City Cemetery transcription of Carol's obituary lists \"Cornelius\" above her name where a maiden name would go, which fits Cornelius being a family name of her father's."
+   ],
+   "questions": [
+    "Robert A. C. Smith's birth and death dates and places, and his parents",
+    "Which spelling of Aloicious the family uses"
+   ],
+   "events": [],
+   "years": "",
+   "siblings": [],
+   "halfSiblings": []
+  },
+  {
+   "id": "P-FPS",
+   "name": "Florence Pearl (Schroeder) Smith",
+   "short": "Florence Schroeder",
+   "generation": 3,
+   "relation": "maternal grandmother (Carol's mother)",
+   "branch": "schroeder",
+   "living": false,
+   "confidence": "verified",
+   "inMainTree": true,
+   "ancestor": true,
+   "parents": [],
+   "spouses": [
+    "P-RACS"
+   ],
+   "children": [
+    "P-CAROL"
+   ],
+   "bio": "Max's maternal grandmother and Carol's mother. Carol's obituary names her mother as \"Florence Pearl Smith\"; Max confirmed that her maiden name was Schroeder, so she was Florence Pearl (Schroeder) Smith. Her birth and death dates, birthplace, and her own parents have not been found in the records read so far.",
+   "sources": [
+    "S-CAROL",
+    "S-MAX-SMITH"
+   ],
+   "notes": [
+    "Spelling: Max gives the maiden name as \"Schroeder\". Variants include \"Schroder\", \"Schrader\", \"Schraeder\" and \"Shrader\". No other record of this woman was found to confirm the spelling, so Schroeder is kept."
+   ],
+   "questions": [
+    "Florence Pearl (Schroeder) Smith's birth and death dates and places, and her parents",
+    "Which spelling of Schroeder her family used"
+   ],
+   "events": [],
+   "years": "",
    "siblings": [],
    "halfSiblings": []
   }
@@ -1781,6 +1865,24 @@
    "confidence": "verified",
    "sources": [
     "S-CAROL"
+   ]
+  },
+  {
+   "parent": "P-RACS",
+   "child": "P-CAROL",
+   "confidence": "verified",
+   "sources": [
+    "S-CAROL",
+    "S-MAX-SMITH"
+   ]
+  },
+  {
+   "parent": "P-FPS",
+   "child": "P-CAROL",
+   "confidence": "verified",
+   "sources": [
+    "S-CAROL",
+    "S-MAX-SMITH"
    ]
   }
  ],
@@ -2694,11 +2796,70 @@
    "sort": "2025-02-03",
    "person": "P-CAROL",
    "type": "death",
-   "description": "Carol 'Rusty' Leach (Robert's wife, Max's mother) died; Bristow",
+   "description": "Carol Ann \"Rusty\" (Smith) Leach, Max's mother, died",
    "place": "Bristow, Oklahoma",
    "placeId": "PL-BRISTOW",
    "sources": [
     "S-CAROL"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-CAROL"
+   ]
+  },
+  {
+   "id": "E51",
+   "date": "Oct 26, 1945",
+   "sort": "1945-10-26",
+   "person": "P-CAROL",
+   "type": "birth",
+   "description": "Carol Ann \"Rusty\" Smith born, daughter of Robert Aloicious Cornelius Smith and Florence Pearl (Schroeder) Smith",
+   "place": "Summit, New Jersey",
+   "placeId": "PL-SUMMIT",
+   "sources": [
+    "S-CAROL",
+    "S-MAX-SMITH"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-CAROL",
+    "P-RACS",
+    "P-FPS"
+   ]
+  },
+  {
+   "id": "E52",
+   "date": "Nov 21, 1969",
+   "sort": "1969-11-21",
+   "person": "P-CAROL",
+   "type": "marriage",
+   "description": "Carol Ann Smith and Robert Andrew Leach married",
+   "place": null,
+   "placeId": null,
+   "sources": [
+    "S-CAROL"
+   ],
+   "confidence": "verified",
+   "lead": false,
+   "people": [
+    "P-CAROL",
+    "P-ROBERT"
+   ]
+  },
+  {
+   "id": "E53",
+   "date": "Feb 7, 2025",
+   "sort": "2025-02-07",
+   "person": "P-CAROL",
+   "type": "burial",
+   "description": "Carol \"Rusty\" Leach buried after funeral services at the Bristow First United Methodist Church",
+   "place": "Bristow City Cemetery, Bristow, Creek County, Oklahoma",
+   "placeId": "PL-BRISTOW",
+   "sources": [
+    "S-CAROL",
+    "S-BRISTOW-CEM"
    ],
    "confidence": "verified",
    "lead": false,
@@ -2966,6 +3127,30 @@
    "people": [
     "P-CAROL"
    ]
+  },
+  {
+   "id": "PL-SUMMIT",
+   "name": "Summit, Union County, New Jersey",
+   "short": "Summit, NJ",
+   "region": "New Jersey",
+   "lat": 40.7157,
+   "lon": -74.3647,
+   "people": [
+    "P-CAROL",
+    "P-RACS",
+    "P-FPS"
+   ]
+  },
+  {
+   "id": "PL-GROSSEILE",
+   "name": "Grosse Ile, Wayne County, Michigan",
+   "short": "Grosse Ile, MI",
+   "region": "Michigan",
+   "lat": 42.1292,
+   "lon": -83.1444,
+   "people": [
+    "P-CAROL"
+   ]
   }
  ],
  "artifacts": [
@@ -3023,14 +3208,16 @@
    "date": "Feb 3, 2025",
    "place": "Bristow, Oklahoma",
    "excerpt": "On November 21, 1969, Carol Ann Smith and Robert Andrew Leach were united in marriage. From this union were born two children, Jennifer Joan and Max Andrew.",
-   "text": "Carol Ann \"Rusty\" Leach was born October 26, 1945, to Robert Aloicious Cornelius and Florence Pearl Smith in Summit, New Jersey. She departed this life February 3, 2025, at the age of 79.\n\nOn November 21, 1969, Carol Ann Smith and Robert Andrew Leach were united in marriage. From this union were born two children, Jennifer Joan and Max Andrew.\n\nShe is survived by her husband of fifty-five years, Robert Leach; two children, Jennifer Joan Leach, Max Andrew Leach and wife Allison ...\n\n(Excerpt. The rest of the obituary is available at the source link.)",
+   "text": "Carol Ann \"Rusty\" Leach was born October 26, 1945, to Robert Aloicious Cornelius and Florence Pearl Smith in Summit, New Jersey. She departed this life February 3, 2025, at the age of 79.\n\nShe graduated from Grosse Ile High School in Michigan and later attended Central Area Vo Tech to complete her certification to become a licensed practical nurse.\n\nOn November 21, 1969, Carol Ann Smith and Robert Andrew Leach were united in marriage. From this union were born two children, Jennifer Joan and Max Andrew.\n\nRusty worked as a LPN for Hillcrest Medical Center in the burn center for many years. She was a member of the Bristow First United Methodist Church where she served as the choir director for a few years. ...\n\nShe was preceded in death by her parents, and one sister, Sandra Rigabar.\n\nFuneral services ... at the Bristow First United Methodist Church. Interment will follow at the Bristow City Cemetery.\n\n(Excerpt.)\n\nReading confirmed by Max Leach (Dec 22, 2026): her father was Robert Aloicious Cornelius Smith (Cornelius is a middle name, Smith the surname) and her mother was Florence Pearl Smith (Schroeder) (Schroeder her maiden name).",
    "url": "https://www.matherlyfuneralhomes.com/obituary/carol-rusty-leach",
    "archive": null,
    "people": [
     "P-CAROL",
     "P-ROBERT",
     "P-JENNIFER",
-    "P-MAX"
+    "P-MAX",
+    "P-RACS",
+    "P-FPS"
    ],
    "lead": false,
    "provenance": "Cited during Phase 1 research, Dec 2026."
@@ -3672,6 +3859,65 @@
    ],
    "lead": false,
    "provenance": "Saved during Phase 1 research, Dec 2026."
+  },
+  {
+   "id": "S-MAX-SMITH",
+   "title": "Max Leach's family statement (Dec 22, 2026): Carol's parents were Robert Aloicious Cornelius Smith and Florence Pearl Smith (Schroeder)",
+   "type": "Personal Note",
+   "sourceType": "family statement",
+   "year": "2026",
+   "date": "Dec 22, 2026",
+   "place": null,
+   "excerpt": "Her father was Robert Aloicious Cornelius Smith (Cornelius is a middle name, Smith the surname); her mother was Florence Pearl Smith (Schroeder), Schroeder being her maiden name.",
+   "text": "Max asked to add his mother and her tree: \"Add my mom and her tree. Carol Ann Leach (Smith)\".\n\nMax confirmed that the Bristow obituary names the right family, and explained how to read it: Carol Ann (Smith) Leach's father was Robert Aloicious Cornelius Smith, where Cornelius is a middle name and Smith is the surname; her mother was Florence Pearl Smith (Schroeder), where Schroeder is her maiden name.\n\nMax asked that the spellings be checked. No other public record found so far spells either parent's name, so the obituary spellings \"Aloicious\" and \"Schroeder\" are kept, with the common variants noted on each parent's card.",
+   "url": null,
+   "archive": null,
+   "people": [
+    "P-CAROL",
+    "P-RACS",
+    "P-FPS",
+    "P-MAX"
+   ],
+   "lead": false,
+   "provenance": "Family statement from Max Leach, Dec 22, 2026."
+  },
+  {
+   "id": "S-MAX-MOM",
+   "title": "Max's notes \"Mom\": memories and words from Carol's funeral",
+   "type": "Personal Note",
+   "sourceType": "family note (Max's own records)",
+   "year": "2025",
+   "date": "Family note, 2025",
+   "place": null,
+   "excerpt": "If it wasn't for my mom, I would not have the faith I have in Jesus today.",
+   "text": "From Max's notes about his mother:\n\n- She was there for me always my entire life.\n- She loved the snow - how peaceful it made the world, and it will forever remind me of her.\n- Her sense of humor remained intact to the end, even through the tough physical trials she faced.\n\nFrom Max's words at her service:\n\n\"If it wasn't for my mom, I would not have the faith I have in Jesus today. She insured, through my youth and teen life, that I would be in church to worship and to hear the Word of God shared. She probably knew that I was going to be a hard case, so she persisted, even when I protested. So I can stand here today, fully confident that she is now with Jesus, and one day I will see her again.\"",
+   "url": null,
+   "archive": null,
+   "people": [
+    "P-CAROL",
+    "P-MAX",
+    "P-JENNIFER"
+   ],
+   "lead": false,
+   "provenance": "Max's personal-kb note \"Mom\"."
+  },
+  {
+   "id": "S-BRISTOW-CEM",
+   "title": "Bristow City Cemetery, Creek County, Oklahoma: Leach listing and obituary transcription for Carol Ann \"Rusty\" Leach",
+   "type": "Cemetery",
+   "sourceType": "cemetery transcription",
+   "year": "2025",
+   "date": "2025",
+   "place": "Bristow, Creek County, Oklahoma",
+   "excerpt": "LEACH, Carol Ann \"Rusty\" - 26 Oct 1945 - 03 Feb 2025 - W/O Robert m 11/21/1969",
+   "text": "Bristow City Cemetery (aka Oaklawn Cemetery), Creek County, Oklahoma, surname listing L:\n\nLEACH | Carol Ann \"Rusty\" | 26 Oct 1945 | 03 Feb 2025 | Obit | W/O Robert m 11/21/1969\n\nThe linked obituary transcription repeats the Matherly Funeral Home obituary, including \"born October 26, 1945, to Robert Aloicious Cornelius and Florence Pearl Smith in Summit, New Jersey\" and \"Interment will follow at the Bristow City Cemetery.\"",
+   "url": "https://www.okcemeteries.net/creek/bristow/l/leach-c-a.htm",
+   "archive": null,
+   "people": [
+    "P-CAROL"
+   ],
+   "lead": false,
+   "provenance": "Read Dec 22, 2026."
   }
  ],
  "stories": [
@@ -3953,6 +4199,54 @@
    ],
    "confidence": "verified",
    "text": "Ora Bell (Caffey) Leach died November 8, 2011 in Wellston, Lincoln County, Oklahoma. A 2012 blog recalls how she decorated family graves at Strong City every Memorial Day, and tells of one small country cemetery where, unable to find her grandfather's stone, \"she just decorated every grave there\"."
+  },
+  {
+   "year": "1945",
+   "title": "Carol is born in Summit, New Jersey",
+   "people": [
+    "P-CAROL",
+    "P-RACS",
+    "P-FPS"
+   ],
+   "places": [
+    "PL-SUMMIT"
+   ],
+   "sources": [
+    "S-CAROL",
+    "S-MAX-SMITH"
+   ],
+   "confidence": "verified",
+   "text": "Carol Ann \"Rusty\" Smith was born October 26, 1945 in Summit, New Jersey, the daughter of Robert Aloicious Cornelius Smith and Florence Pearl (Schroeder) Smith."
+  },
+  {
+   "year": "1969",
+   "title": "Carol and Robert marry",
+   "people": [
+    "P-CAROL",
+    "P-ROBERT"
+   ],
+   "places": [],
+   "sources": [
+    "S-CAROL"
+   ],
+   "confidence": "verified",
+   "text": "On November 21, 1969, Carol Ann Smith and Robert Andrew Leach were united in marriage. They had two children, Jennifer Joan and Max Andrew."
+  },
+  {
+   "year": "2025",
+   "title": "Carol \"Rusty\" Leach",
+   "people": [
+    "P-CAROL"
+   ],
+   "places": [
+    "PL-BRISTOW"
+   ],
+   "sources": [
+    "S-CAROL",
+    "S-MAX-MOM"
+   ],
+   "confidence": "verified",
+   "text": "Carol died February 3, 2025, aged 79, and was buried in Bristow City Cemetery. Max wrote of her: \"If it wasn't for my mom, I would not have the faith I have in Jesus today.\""
   }
  ],
  "leads": [
@@ -4031,17 +4325,20 @@
   "Ora Bell's burial place confirmation and her obituary text",
   "Robert's birth date/place and his military service",
   "Confirm whether 'his sister' is Jymay (Leach) Davis",
-  "Any Leach-side family Bible, obituaries, or photos the family holds"
+  "Any Leach-side family Bible, obituaries, or photos the family holds",
+  "Carol's parents, Robert Aloicious Cornelius Smith and Florence Pearl (Schroeder) Smith: dates, birthplaces and parents; spelling of Aloicious and Schroeder",
+  "Carol's Smith and Schroeder grandparents and earlier generations",
+  "Any Smith or Schroeder family papers, obituaries, Bible records or photos"
  ],
  "summary": {
-  "title": "The Leach & Caffey Family",
-  "subtitle": "From Colonial Maryland & the 1892 Land Run to Oklahoma",
+  "title": "The Leach Family",
+  "subtitle": "Leach, Caffey & Smith · Schroeder lines",
   "chapters": [
    {
     "id": "intro",
     "title": "Introduction & How to Use This Archive",
     "blocks": [
-     "This archive traces one line of the Leach family: Max Leach, his father Robert, and Robert's parents, John S. Leach and Ora Bell Caffey. From Ora Bell it follows the Caffey family back through Louisiana, Texas, Alabama and North Carolina to colonial Maryland, and the Kepley family back to Missouri.",
+     "This archive traces the Leach family from Max Leach through both of his parents. On his father's side it follows Robert, Robert's parents John S. Leach and Ora Bell Caffey, and from Ora Bell the Caffey family back through Louisiana, Texas, Alabama and North Carolina to colonial Maryland, and the Kepley family back to Missouri. On his mother's side it shows Carol Ann \"Rusty\" (Smith) Leach and her Smith and Schroeder branches.",
      "Use the tabs at the bottom to move between five views. **Tree** shows the ancestors as a fan chart; click any name to open that person's card, with their story, family, sources and notes. **Artifacts** collects the records behind the tree. **Timeline** lays out the story in order. **Places** maps where the family lived. **Summary** is this chapter-by-chapter history.",
      "Every fact here comes from a cited record. A solid **Verified** badge marks facts supported by family records, obituaries or county indexes. A lighter **Probable** badge marks links that rest on compiled genealogies only. **Unconfirmed leads** are kept apart, in the Research Leads panel and in each person's Notes tab, and are never shown as proven.",
      "Living relatives appear by name and family relationship only, with no dates or personal details.",
@@ -4080,6 +4377,19 @@
     ]
    },
    {
+    "id": "carol",
+    "title": "Carol Ann \"Rusty\" (Smith) Leach & Her Smith and Schroeder Lines",
+    "blocks": [
+     "Carol Ann \"Rusty\" (Smith) Leach was Max's mother. She was born October 26, 1945 in Summit, New Jersey, and grew up in Michigan, where she graduated from Grosse Ile High School. She later trained as a licensed practical nurse.[^S-CAROL]",
+     "Carol Ann Smith and Robert Andrew Leach were united in marriage on November 21, 1969, and they had two children, Jennifer Joan and Max Andrew.[^S-CAROL]",
+     "She worked as a licensed practical nurse at Hillcrest Medical Center in the burn center for many years, and was a member of the Bristow First United Methodist Church, where she served as choir director for a few years. She loved music and sang in a trio, and one of her greatest passions was the prayer shawl ministry she began at the church. She also enjoyed knitting, sewing, baking, swimming and watching birds, and was remembered for her sense of humor and her love of people, especially her family.[^S-CAROL]",
+     "Max remembers her faith and her steady presence: \"If it wasn't for my mom, I would not have the faith I have in Jesus today.\" He also remembers that she loved the snow, \"how peaceful it made the world.\"[^S-MAX-MOM] Carol died February 3, 2025 and is buried in Bristow City Cemetery.[^S-CAROL][^S-BRISTOW-CEM]",
+     "**Her father: Robert Aloicious Cornelius Smith.** Carol's obituary says she was born \"to Robert Aloicious Cornelius and Florence Pearl Smith\". Max confirmed the reading: her father was Robert Aloicious Cornelius Smith, with Cornelius as a middle name and Smith as the surname.[^S-CAROL][^S-MAX-SMITH] The obituary spells his middle name \"Aloicious\"; the usual spelling is \"Aloysius\". No other record of him has been found yet to settle the spelling, so the obituary spelling is kept and the variants are noted on his card.",
+     "**Her mother: Florence Pearl (Schroeder) Smith.** The obituary names Carol's mother as Florence Pearl Smith, and Max confirmed that her maiden name was Schroeder.[^S-CAROL][^S-MAX-SMITH] Variants such as Schroder, Schrader and Schraeder are noted on her card; no other record has been found yet to confirm the spelling.",
+     "**The Smith and Schroeder lines.** Both lines currently stop at Carol's parents. No record read so far names Robert's or Florence's parents, birthplaces or dates. The fan chart marks the generations beyond them as \"not yet known\" rather than guessing. Max's paper records, stories and pictures, to be digitized after Christmas, are the best next source."
+    ]
+   },
+   {
     "id": "questions",
     "title": "Open Questions for the Family & Unconfirmed Research Leads",
     "blocks": [
@@ -4091,7 +4401,10 @@
        "Ora Bell's burial place confirmation and her obituary text",
        "Robert's birth date/place and his military service",
        "Confirm whether 'his sister' is Jymay (Leach) Davis",
-       "Any Leach-side family Bible, obituaries, or photos the family holds"
+       "Any Leach-side family Bible, obituaries, or photos the family holds",
+       "Carol's Smith and Schroeder grandparents and earlier generations",
+       "Carol's parents, Robert Aloicious Cornelius Smith and Florence Pearl (Schroeder) Smith: their birth and death dates, birthplaces, and parents",
+       "Spellings: \"Aloicious\" or \"Aloysius\"? \"Schroeder\" or another variant?"
       ]
      },
      "**Unconfirmed leads** (not part of the proven tree):",

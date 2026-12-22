@@ -19,14 +19,15 @@
 
   const isDark = () => document.documentElement.getAttribute('data-theme') === 'dark';
   const BRANCH_COLORS = {
-    light: { leach: '#cfdcc8', caffey: '#cbd8e6', kepley: '#ecdfc4', spell: '#dcd4ea', collateral: '#e4e2de' },
-    dark: { leach: '#3f5a44', caffey: '#34495f', kepley: '#6a5732', spell: '#4a4266', collateral: '#34343a' }
+    light: { leach: '#cfdcc8', caffey: '#cbd8e6', kepley: '#ecdfc4', spell: '#dcd4ea', smith: '#efd3d3', schroeder: '#cfe3e1', collateral: '#e4e2de' },
+    dark: { leach: '#3f5a44', caffey: '#34495f', kepley: '#6a5732', spell: '#4a4266', smith: '#6b4248', schroeder: '#2f5654', collateral: '#34343a' }
   };
   const branchColor = (b) => (BRANCH_COLORS[isDark() ? 'dark' : 'light'][b] || BRANCH_COLORS.light.collateral);
 
   function confBadge(p) {
     if (p.confidence === 'verified') return '<span class="badge verified">✓ Verified</span>';
     if (p.confidence === 'probable') return '<span class="badge probable">Probable</span>';
+    if (p.confidence === 'placeholder') return '<span class="badge uncertain">Unknown · placeholder</span>';
     return '<span class="badge uncertain">Unconfirmed lead</span>';
   }
   function initials(p) {
@@ -149,34 +150,44 @@
   }
 
   // Custom pedigree layout (angles in degrees, 180 = left, 0 = right).
-  // Gen 1 Max and Gen 2 Robert span the full half-disk; from Gen 3 the left half is
-  // John S. Leach's side (parents unknown) and the right half is Ora Bell Caffey's side.
+  // Two-sided fan: the left half is Max's father's side (Robert; from Gen 3 John S. Leach's
+  // side, parents unknown, and Ora Bell Caffey's side). The right half is Max's mother's side
+  // (Carol Ann (Smith) Leach; from Gen 3 her father, a Smith, and her mother, a Schroeder).
   const LAYOUT = [
     { slot: 1, g: 1, a0: 180, a1: 0 },
-    { slot: 2, g: 2, a0: 180, a1: 0 },
-    { slot: 4, g: 3, a0: 180, a1: 90 },
-    { slot: 5, g: 3, a0: 90, a1: 0 },
-    { slot: 8, g: 4, a0: 180, a1: 135, unknown: "John's parents unknown" },
-    { slot: 9, g: 4, a0: 135, a1: 90, unknown: "John's parents unknown" },
-    { slot: 10, g: 4, a0: 90, a1: 45 },
-    { slot: 11, g: 4, a0: 45, a1: 0 },
-    { g: 5, a0: 180, a1: 90, unknown: "Unknown", merge: true },
-    { slot: 20, g: 5, a0: 90, a1: 67.5 },
-    { slot: 21, g: 5, a0: 67.5, a1: 45 },
-    { slot: 22, g: 5, a0: 45, a1: 22.5 },
-    { slot: 23, g: 5, a0: 22.5, a1: 0 },
-    { g: 6, a0: 180, a1: 90, unknown: "Unknown", merge: true },
-    { slot: 40, g: 6, a0: 90, a1: 78.75 },
-    { slot: 41, g: 6, a0: 78.75, a1: 67.5 },
-    { slot: 42, g: 6, a0: 67.5, a1: 56.25 },
-    { slot: 43, g: 6, a0: 56.25, a1: 45 },
-    { g: 6, a0: 45, a1: 0, unknown: "", merge: true },
-    { g: 7, a0: 180, a1: 90, unknown: "Unknown", merge: true },
-    { slot: 80, g: 7, a0: 90, a1: 84.375 },
-    { slot: 81, g: 7, a0: 84.375, a1: 78.75 },
-    { g: 7, a0: 78.75, a1: 0, unknown: "", merge: true },
-    { slot: 160, g: 8, a0: 90, a1: 87.1875, lead: true },
-    { slot: 161, g: 8, a0: 87.1875, a1: 84.375, lead: true }
+    { slot: 3, g: 2, a0: 90, a1: 0 },
+    { slot: 2, g: 2, a0: 180, a1: 90 },
+    { slot: 4, g: 3, a0: 180, a1: 135 },
+    { slot: 5, g: 3, a0: 135, a1: 90 },
+    { slot: 8, g: 4, a0: 180, a1: 157.5, unknown: "John's parents unknown" },
+    { slot: 9, g: 4, a0: 157.5, a1: 135, unknown: "John's parents unknown" },
+    { slot: 10, g: 4, a0: 135, a1: 112.5 },
+    { slot: 11, g: 4, a0: 112.5, a1: 90 },
+    { g: 5, a0: 180, a1: 135, unknown: "Unknown", merge: true },
+    { slot: 20, g: 5, a0: 135, a1: 123.75 },
+    { slot: 21, g: 5, a0: 123.75, a1: 112.5 },
+    { slot: 22, g: 5, a0: 112.5, a1: 101.25 },
+    { slot: 23, g: 5, a0: 101.25, a1: 90 },
+    { g: 6, a0: 180, a1: 135, unknown: "Unknown", merge: true },
+    { slot: 40, g: 6, a0: 135, a1: 129.375 },
+    { slot: 41, g: 6, a0: 129.375, a1: 123.75 },
+    { slot: 42, g: 6, a0: 123.75, a1: 118.125 },
+    { slot: 43, g: 6, a0: 118.125, a1: 112.5 },
+    { g: 6, a0: 112.5, a1: 90, unknown: "", merge: true },
+    { g: 7, a0: 180, a1: 135, unknown: "Unknown", merge: true },
+    { slot: 80, g: 7, a0: 135, a1: 132.188 },
+    { slot: 81, g: 7, a0: 132.188, a1: 129.375 },
+    { g: 7, a0: 129.375, a1: 90, unknown: "", merge: true },
+    { slot: 160, g: 8, a0: 135, a1: 133.594, lead: true },
+    { slot: 161, g: 8, a0: 133.594, a1: 132.188, lead: true },
+    { slot: 6, g: 3, a0: 90, a1: 45 },
+    { slot: 7, g: 3, a0: 45, a1: 0 },
+    { g: 4, a0: 90, a1: 67.5, unknown: "Parents of Carol's father not yet known", side: "smith" },
+    { g: 4, a0: 67.5, a1: 45, unknown: "Parents of Carol's father not yet known", side: "smith" },
+    { g: 4, a0: 45, a1: 22.5, unknown: "Parents of Carol's mother not yet known", side: "schroeder" },
+    { g: 4, a0: 22.5, a1: 0, unknown: "Parents of Carol's mother not yet known", side: "schroeder" },
+    { g: 5, a0: 90, a1: 45, unknown: "Smith line", side: "smith", merge: true },
+    { g: 5, a0: 45, a1: 0, unknown: "Schroeder line", side: "schroeder", merge: true },
   ];
   const RAD = Math.PI / 180;
   function fanSlots() {
@@ -222,7 +233,7 @@
           const rr = s.g === 4 ? (r0 + RINGS[4]) / 2 : (RINGS[4] + r1) / 2;
           const [tx, ty] = pt(rr, mid);
           const t = el('text', { x: tx, y: ty, 'text-anchor': 'middle', 'dominant-baseline': 'middle', 'font-size': 11.5 });
-          t.textContent = s.g === 4 ? 'Unknown' : (s.gEnd > 5 ? "John's ancestry unknown" : '');
+          t.textContent = s.side ? (s.g === 4 ? 'Not yet known' : (s.gEnd > 5 ? s.unknown + ': not yet traced' : '')) : s.g === 4 ? 'Unknown' : (s.gEnd > 5 ? "John's ancestry unknown" : '');
           if (s.g === 4) { const tt = el('title'); tt.textContent = s.unknown; grp.appendChild(tt); }
           labels.appendChild(t);
         }
@@ -231,13 +242,13 @@
       }
       const p = P[s.pid];
       const conf = s.lead ? 'uncertain' : p.confidence;
-      if (conf === 'probable') grp.classList.add('probable');
+      if (conf === 'probable' || conf === 'placeholder') grp.classList.add('probable');
       if (conf === 'uncertain') grp.classList.add('uncertain');
       if (state.highlight && state.highlight !== p.id) grp.classList.add('dim');
       if (state.highlight === p.id) grp.classList.add('hl');
       grp.dataset.pid = p.id;
       const path = el('path', { d: sector(r0, r1, a0, a1), fill: branchColor(p.branch) });
-      if (conf === 'probable' || conf === 'uncertain') path.setAttribute('fill-opacity', isDark() ? '0.62' : '0.72');
+      if (conf === 'probable' || conf === 'uncertain' || conf === 'placeholder') path.setAttribute('fill-opacity', isDark() ? '0.62' : '0.72');
       grp.appendChild(path);
 
       const mid = (a0 + a1) / 2;
@@ -247,8 +258,19 @@
       if (s.g === 1) {
         labels.appendChild(el('text', { x: 0, y: -36, 'text-anchor': 'middle', 'font-size': 13.5 }, esc(name)));
       } else if (s.g === 2) {
-        const m2 = 135 * RAD; const [x, y] = pt((r0 + r1) / 2, m2);
+        const m2 = mid; const [x, y] = pt((r0 + r1) / 2, m2);
         labels.appendChild(el('text', { x: x, y: y, 'text-anchor': 'middle', 'dominant-baseline': 'middle', 'font-size': 14 }, esc(name)));
+      } else if (s.g === 3 && s.slot >= 6) {
+        // Carol's parents: curved labels along the ring, so longer names stay inside the wedge
+        const rm = (r0 + r1) / 2 + 5;
+        const id = 'fanArc' + (pathId++);
+        const [sx, sy] = pt(rm, a0), [ex, ey] = pt(rm, a1);
+        defs.appendChild(el('path', { id: id, d: 'M ' + sx + ' ' + sy + ' A ' + rm + ' ' + rm + ' 0 0 1 ' + ex + ' ' + ey, fill: 'none' }));
+        const t = el('text', { 'font-size': 13, 'text-anchor': 'middle' });
+        const tp = el('textPath', { startOffset: '50%' }, esc(name));
+        tp.setAttribute('href', '#' + id);
+        t.appendChild(tp);
+        labels.appendChild(t);
       } else if (s.g <= 4) {
         // radial labels, reading outward
         const [x, y] = pt(r0 + 9, mid);
@@ -342,7 +364,7 @@
   function showTip(p, e) {
     const t = $('#fanTip');
     const yrs = p.living ? '' : (p.years || '');
-    t.innerHTML = '<b>' + esc(p.name) + (yrs ? ' <span style="font-weight:400">' + esc(yrs) + '</span>' : '') + '</b><span>' + esc(relationLabel(p)) + (p.confidence !== 'verified' ? ' · ' + (p.confidence === 'probable' ? 'Probable' : 'Unconfirmed lead') : '') + '</span>';
+    t.innerHTML = '<b>' + esc(p.name) + (yrs ? ' <span style="font-weight:400">' + esc(yrs) + '</span>' : '') + '</b><span>' + esc(relationLabel(p)) + (p.confidence !== 'verified' ? ' · ' + (p.confidence === 'probable' ? 'Probable' : p.confidence === 'placeholder' ? 'Unknown placeholder' : 'Unconfirmed lead') : '') + '</span>';
     t.hidden = false; moveTip(e);
   }
   function moveTip(e) { const t = $('#fanTip'); const r = $('#treeCanvas').getBoundingClientRect(); t.style.left = Math.min(e.clientX - r.left + 14, r.width - 270) + 'px'; t.style.top = (e.clientY - r.top + 16) + 'px'; }
@@ -351,7 +373,7 @@
   function renderLegend() {
     if (!D) return;
     const L = $('#fanLegend');
-    const items = [['leach', 'Leach'], ['caffey', 'Caffey'], ['kepley', 'Kepley'], ['spell', 'Spell / Buchanan']];
+    const items = [['leach', 'Leach'], ['caffey', 'Caffey'], ['kepley', 'Kepley'], ['spell', 'Spell / Buchanan'], ['smith', "Smith (Carol's father)"], ['schroeder', "Schroeder (Carol's mother)"]];
     L.innerHTML = items.map(([k, n]) => '<div class="lg"><i style="background:' + branchColor(k) + '"></i>' + n + '</div>').join('') +
       '<div class="sep"></div><div class="lg"><i class="dash"></i>Probable link</div>' +
       (state.showLeads ? '<div class="lg"><i class="dash" style="border-style:dotted"></i>Unconfirmed lead</div>' : '');
@@ -407,7 +429,7 @@
   function famCard(id, label) {
     const p = P[id]; if (!p) return '';
     const yrs = p.living ? '' : (p.years || '');
-    return '<button class="fam-card" data-person="' + esc(id) + '"><span class="avatar" style="background:' + branchColor(p.branch) + '">' + esc(initials(p)) + '</span><span><span class="n">' + esc(p.name) + '</span><br><span class="m">' + esc(label) + (yrs ? ' · ' + esc(yrs) : '') + (p.confidence === 'uncertain' ? ' · Unconfirmed lead' : p.confidence === 'probable' ? ' · Probable' : '') + '</span></span></button>';
+    return '<button class="fam-card" data-person="' + esc(id) + '"><span class="avatar" style="background:' + branchColor(p.branch) + '">' + esc(initials(p)) + '</span><span><span class="n">' + esc(p.name) + '</span><br><span class="m">' + esc(label) + (yrs ? ' · ' + esc(yrs) : '') + (p.confidence === 'uncertain' ? ' · Unconfirmed lead' : p.confidence === 'probable' ? ' · Probable' : p.confidence === 'placeholder' ? ' · Unknown placeholder' : '') + '</span></span></button>';
   }
 
   function openPerson(id, tab) {
