@@ -827,7 +827,28 @@
       if (!footIndex[id]) { footIndex[id] = ++fn; footnotes.push(id); }
       return '<sup><a href="#fn-' + footIndex[id] + '" data-fn="' + id + '" title="' + esc(A[id].title) + '">' + footIndex[id] + '</a></sup>';
     });
-    let h = '<div class="kicker">Family Archive · Summary</div><h1>' + esc(S.title) + '</h1><p class="sub">' + esc(S.subtitle) + '</p>';
+    // Editorial split (hero layout 01): title and subtitle left, decorative lineage graphic right,
+    // then a three-column strip of chapter links. Buttons, not hash links, because the hash selects the view.
+    const lineage = '<svg class="lineage" viewBox="0 0 320 260" role="img" aria-label="Decorative lineage diagram">'
+      + '<g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">'
+      + '<path d="M160 222 V176"/><path d="M96 176 H224"/><path d="M96 176 V140"/><path d="M224 176 V140"/>'
+      + '<path d="M64 140 H128"/><path d="M192 140 H256"/><path d="M64 140 V104"/><path d="M128 140 V104"/><path d="M192 140 V104"/><path d="M256 140 V104"/>'
+      + '<path d="M48 104 H80"/><path d="M112 104 H144"/><path d="M176 104 H208"/><path d="M240 104 H272"/>'
+      + '<path d="M48 104 V76"/><path d="M80 104 V76"/><path d="M112 104 V76"/><path d="M144 104 V76"/><path d="M176 104 V76"/><path d="M208 104 V76"/><path d="M240 104 V76"/><path d="M272 104 V76"/>'
+      + '</g>'
+      + '<g class="ln-node" fill="var(--bg)" stroke="currentColor" stroke-width="1.4">'
+      + '<circle cx="160" cy="232" r="10"/>'
+      + '<circle cx="96" cy="140" r="8"/><circle cx="224" cy="140" r="8"/>'
+      + '<circle cx="64" cy="104" r="6.5"/><circle cx="128" cy="104" r="6.5"/><circle cx="192" cy="104" r="6.5"/><circle cx="256" cy="104" r="6.5"/>'
+      + '<circle cx="48" cy="70" r="5.5"/><circle cx="80" cy="70" r="5.5"/><circle cx="112" cy="70" r="5.5"/><circle cx="144" cy="70" r="5.5"/>'
+      + '<circle cx="176" cy="70" r="5.5"/><circle cx="208" cy="70" r="5.5"/><circle cx="240" cy="70" r="5.5"/><circle cx="272" cy="70" r="5.5"/>'
+      + '</g>'
+      + '<path d="M40 246 H280" stroke="currentColor" stroke-width="1" opacity=".35"/>'
+      + '</svg>';
+    const chapters = S.chapters.map((c, i) => '<li><button type="button" class="ch-link" data-ch="ch-' + c.id + '"><span class="num">Chapter ' + (i + 1) + '</span><span class="cht">' + esc(c.title) + '</span></button></li>').join('');
+    let h = '<header class="sum-hero"><div class="sum-hero-text"><div class="kicker">Family Archive · Summary</div><h1>' + esc(S.title) + '</h1><p class="sub">' + esc(S.subtitle) + '</p></div>'
+      + '<div class="sum-hero-art" aria-hidden="false">' + lineage + '</div></header>'
+      + '<nav class="chapter-strip" aria-label="Chapters"><ol>' + chapters + '</ol></nav>';
     S.chapters.forEach((c, i) => {
       h += '<h2 id="ch-' + c.id + '"><span class="num">Chapter ' + (i + 1) + '</span>' + esc(c.title) + '</h2>';
       c.blocks.forEach((b) => {
@@ -844,6 +865,10 @@
     const root = $('#summary');
     root.innerHTML = h;
     wireLinks(root);
+    $$('.ch-link', root).forEach((b) => b.addEventListener('click', () => {
+      const t = document.getElementById(b.dataset.ch);
+      if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }));
     $$('sup a', root).forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); openViewer(a.dataset.fn); }));
     // progress rail ticks
     const rail = $('#progressRail');
